@@ -72,6 +72,143 @@ The KJV preserves “and fasting” in Mark 9:29 and includes Matthew 17:21. Som
 
 ---
 
+
+## **P002 — Children as Aspects of the Disciple**
+
+**Core principle**
+
+When scripture speaks of children, it generally refers, in its inward spiritual meaning, to aspects of the disciple himself.
+
+**Spiritual mechanics**
+
+The relationships, circumstances, conditions, and experiences of the children portrayed in scripture may reveal what is happening among the various aspects of the disciple.
+
+When a child is healed, lost, restored, blessed, or brought into bondage, we should investigate what aspect of the disciple is undergoing that experience.
+
+**Scriptural passages to investigate**
+
+- **Genesis 29–30** — The birth of Jacob's children.
+- **Genesis 49** — Jacob addresses each of his children according to their distinct characteristics.
+- **Luke 15:11–32** — The father and his two sons.
+- **Mark 9:17–29** — The father whose son is afflicted by a spirit.
+- **Matthew 18:3** — Becoming as little children.
+
+**BKV application**
+
+When encountering children, sons, or daughters in scripture, first consider whether the passage is describing aspects within the disciple. Allow the circumstances and characteristics of each child to reveal its particular spiritual significance.
+
+I've saved this as **P002** for use across conversations.
+
+I'm deliberately retaining your word **aspects**, rather than prematurely defining children as thoughts, beliefs, faculties, or states of consciousness. Those may be particular kinds of aspects, but the principle you've articulated is broader.
+
+There is also a potentially significant relationship between P001 and P002 in Mark 9. The father whose child is afflicted says:
+
+> Lord, I believe; help thou mine unbelief.
+>
+> — Mark 9:24, KJV
+
+Read through both principles, this becomes an interesting account of a disciple whose faith is emerging while an aspect of himself remains afflicted.
+
+I'll preserve that as a connection worth investigating rather than making it part of the established principle just yet. The Markdown file itself has not yet been updated.
+
+---  
+
+
+## **P003 — The Name Reveals the Subject**
+
+**Core principle**
+
+When a book of the Bible bears the name of its author, that name generally reveals the character, nature, or essential spiritual idea that the book develops.
+
+**Spiritual mechanics**
+
+The name provides a key to understanding the book as a whole. Its meaning can help us recognize why certain events, teachings, expressions, and images recur throughout the book.
+
+When approaching a new book, we should investigate the meaning of the author's name and examine how that meaning is expressed throughout the text. This may reveal an underlying unity that would otherwise escape our attention.
+
+### **Examples**
+
+**Isaiah — The LORD Saves**
+
+The name Isaiah (*Yeshayahu*) expresses the salvation of the LORD. Throughout Isaiah, we encounter the inability of man to save himself, the futility of placing confidence in worldly powers, and the revelation of God as Saviour.
+
+> I, even I, am the LORD; and beside me there is no saviour.
+>
+> — Isaiah 43:11, KJV
+
+**James — The Heel Grabber**
+
+James and Jacob are forms of the same underlying Hebrew name, *Yaʿaqov*, associated in Genesis with taking hold of the heel.
+
+The epistle of James repeatedly brings the disciple face to face with his own divided nature, his desires, his attachment to the world, and the difference between professed faith and actual faith.
+
+> A double minded man is unstable in all his ways.
+>
+> — James 1:8, KJV
+
+**Luke — Light and Illumination**
+
+Luke contains a remarkable concentration of imagery involving light, sight, illumination, and the opening of the eyes.
+
+| Passage       | Expression                                 |
+| ------------- | ------------------------------------------ |
+| Luke 1:79     | To give light to them that sit in darkness |
+| Luke 2:32     | A light to lighten the Gentiles            |
+| Luke 4:18     | Recovering of sight to the blind           |
+| Luke 8:16     | That they which enter in may see the light |
+| Luke 9:29     | His raiment was white and glistering       |
+| Luke 10:18    | Satan as lightning fall from heaven        |
+| Luke 11:34    | The light of the body is the eye           |
+| Luke 11:36    | Thy whole body therefore be full of light  |
+| Luke 17:24    | As the lightning, that lighteneth          |
+| Luke 23:44–45 | Darkness over all the earth                |
+| Luke 24:4     | Two men stood by them in shining garments  |
+| Luke 24:31    | And their eyes were opened                 |
+| Luke 24:45    | Then opened he their understanding         |
+
+Notice how Luke culminates in the opening of the eyes and, ultimately, the opening of the understanding.
+
+### **BKV application**
+
+When beginning research on a biblical book bearing an author's name:
+
+1. Investigate the name in its original language, including biblical wordplay and associations.
+2. Identify the essential nature or idea expressed by the name.
+3. Look for recurring expressions, imagery, teachings, and events that develop that idea throughout the book.
+4. Examine what this nature represents within the disciple.
+5. Confirm the understanding through the teaching of Jesus.
+
+The name becomes an initial research key. The book itself supplies the evidence.
+
+### **Research distinction**
+
+There are three kinds of evidence we can use without necessarily treating them as identical:
+
+- **Etymological meaning:** Isaiah and the salvation of the LORD.
+- **Scripturally established meaning:** Jacob and the taking hold of the heel, explicitly established in Genesis.
+- **Thematic association:** Luke and illumination. The traditional lexical gloss is “light-giving,” although the historical derivation of the name is generally traced to Lucanus. The recurring imagery within Luke remains significant in its own right.&#x20;
+
+  [image](https://www.google.com/s2/favicons?domain=https://www.studylight.org\&sz=32)
+
+  StudyLight.org+2
+
+
+
+I've also reviewed our [James 1 — The Forgotten Face](https://thebkv.github.io/bkv/james01/?utm_source=chatgpt.com) page. What is particularly interesting is that James repeatedly exposes the activity of the man's own nature. We should carry the heel-grabber association through all five chapters and examine what emerges.
+
+## **Principles Foundation — Current Register**
+
+| ID   | Principle                           | Domain                                           |
+| ---- | ----------------------------------- | ------------------------------------------------ |
+| P001 | The Authority of Awakened Faith     | Spiritual authority and consciousness            |
+| P002 | Children as Aspects of the Disciple | Inward identity and biblical symbolism           |
+| P003 | The Name Reveals the Subject        | Names and the essential nature of biblical books |
+
+P003 is now saved in memory for use across conversations. The Markdown file has not yet been updated.
+
+This principle should become a standing step in our **Book 00 research process**, particularly when establishing the spiritual purpose of a book before writing its individual chapters.
+
+___  
 ## Maintenance
 
 - Assign subsequent principles P002, P003, and so on.
