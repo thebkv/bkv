@@ -19,6 +19,7 @@ These are interpretive principles of the BKV, to be tested against scripture, pa
 - [P001 — The Authority of Awakened Faith](#p001--the-authority-of-awakened-faith)
 - [P002 — Children as Aspects of the Disciple](#p002--children-as-aspects-of-the-disciple)
 - [P003 — The Name Reveals the Subject](#p003--the-name-reveals-the-subject)
+
 ---
 
 ## P001 — The Authority of Awakened Faith
