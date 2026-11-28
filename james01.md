@@ -2,7 +2,7 @@
 ---
 book: James
 chapter: 1
-title: "The Man in the Mirror"
+title: "The Forgotten Face"
 focus:
   - Trials reveal where the disciple's faith still needs patience and maturity.
   - Temptation exposes desires that can draw the heart away from God.
@@ -14,7 +14,7 @@ permalink: /james01/
 
 # JAMES 1
 
-## 01 — THE MAN IN THE MIRROR
+## 01 — THE FORGOTTEN FACE
 
 ## The Natural Reading
 
