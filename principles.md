@@ -1,3 +1,9 @@
+---
+layout: default
+title: Foundational Principles
+permalink: /principles/
+---
+
 # BKV Principles Foundation
 
 A living record of fundamental spiritual principles discovered through scripture and the teaching of Jesus Christ. These principles inform the Bible Key Vision (BKV), particularly its reading of scripture in relation to the kingdom within and the life of the sincere disciple.
