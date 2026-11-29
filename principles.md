@@ -154,6 +154,73 @@ This principle may also help explain passages in which the outward action appear
 
 The KJV preserves “and fasting” in Mark 9:29 and includes Matthew 17:21. Some early Greek manuscript witnesses omit “and fasting” in Mark and omit Matthew 17:21. The interpretation of fasting as inward withdrawal is a BKV functional reading; it is not a claim that the Greek word for fasting literally means withdrawal from worldly belief. The principle should continue to be tested through Jesus' teaching on faith and abiding in God.
 
+### The Scriptural Pattern of Fasting
+
+The earliest biblical accounts of fasting reveal an important
+pattern. In Exodus 34:28, Moses neither eats nor drinks while
+abiding in the presence of the LORD. His attention is given
+entirely to God.
+
+In Deuteronomy 9:9 and 9:18, Moses recounts these periods
+of fasting in connection with receiving divine instruction
+and interceding following Israel's worship of the golden calf.
+
+The first explicit occurrence of the Hebrew word for fasting
+appears in Judges 20:26. Having suffered repeated defeats,
+the children of Israel withdraw from the conflict and sit
+before the LORD.
+
+The second occurrence, in 1 Samuel 7:6, is preceded by
+Samuel's instruction:
+
+> If ye do return unto the LORD with all your hearts,
+> then put away the strange gods and Ashtaroth from among
+> you, and prepare your hearts unto the LORD, and serve
+> him only.
+>
+> — 1 Samuel 7:3, KJV
+
+Here Scripture describes the inward activity accompanying
+the fast. The people withdraw their allegiance from false
+gods, prepare their hearts, and return their attention to God.
+
+Isaiah further reveals the spiritual nature of fasting:
+
+> Is not this the fast that I have chosen? to loose the
+> bands of wickedness, to undo the heavy burdens, and to
+> let the oppressed go free, and that ye break every yoke?
+>
+> — Isaiah 58:6, KJV
+
+These passages help us understand what Jesus is teaching
+when he speaks of prayer and fasting in connection with
+casting out demons.
+
+The disciple must withdraw his belief in the apparent
+authority of the world. As he ceases to give his attention
+and allegiance to that which has no authority of its own,
+he can resume the practice of the presence of God.
+
+We can abstain from physical food for forty days and still
+remain entirely absorbed in the world and its appearances.
+The essential spiritual function of fasting is the withdrawal
+of our belief from those appearances and the return of our
+attention to God.
+
+### The Savior Test
+
+> But thou, when thou fastest, anoint thine head, and
+> wash thy face; That thou appear not unto men to fast,
+> but unto thy Father which is in secret: and thy Father,
+> which seeth in secret, shall reward thee openly.
+>
+> — Matthew 6:17–18, KJV
+
+Jesus directs the disciple away from the outward recognition
+of fasting and toward the Father who is in secret. The
+essential activity takes place within the disciple, where
+his attention, belief, and allegiance are given to God.
+
 ---
 
 
