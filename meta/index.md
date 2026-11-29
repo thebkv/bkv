@@ -5,7 +5,13 @@ permalink: /meta/
 
 # Reference Library
 
-Use these tools to follow names, places, words, symbols, structures, and recurring patterns across Scripture. Always use a reliable word-for-word Bible as your foundation and definitive reference.
+Use these tools to explore names, places, words, symbols, structures, and recurring patterns throughout Scripture.
+
+The materials gathered here represent many years of research by individuals from different backgrounds, traditions, and periods of history. One of the remarkable things we have found in studying their work is how often their findings complement and confirm one another, despite their differing approaches to Scripture.
+
+These resources are offered to assist the disciple in his own investigation of the Bible. The definitions, symbolic associations, and conclusions presented here remain open to examination, discussion, and refinement. None should be regarded as infallible or accepted without testing it against Scripture.
+
+For a truly perfect concordance, see the Bible itself.
 
 <h2 id="search-all">Search all three sources</h2>
 <form id="reference-search"
