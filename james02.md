@@ -238,7 +238,7 @@ James shows us this principle in action through Abraham and Rahab. Their circums
 
 The disciple is being taught to allow the life of Christ to become active within him, so that the Word he has received begins governing his conduct.
 
-His faith should appear in the way he speaks, the mercy he shows, the people he helps, and the decisions he makes when obedience becomes costly.
+His faith should appear in the way he speaks, the mercy he shows, the people he helps, and the decisions he makes when even when obedience costly.
 
 James gives us the example of the empty blessing, the man who wishes peace and provision upon someone but provides no help.
 
