@@ -2,7 +2,7 @@
 book: James
 chapter: 1
 title: "The Forgotten Face"
-version: 2.0
+version: 2.1
 focus:
   - Trials expose the condition of the disciple's faith and allow patience to develop.
   - The double-minded man is divided between the wisdom of God and the desires of his former nature.
