@@ -7,6 +7,10 @@ permalink: /symbolics/
 
 Biblical symbols develop their meaning through the way they function across Scripture. This library follows those recurring uses and records the symbolic patterns that emerge.
 
+Where Scripture explicitly identifies or explains a symbol, we give that evidence priority. We then examine its recurring use throughout the Bible and test our understanding against the teachings of Jesus.
+
+These entries are living research documents, subject to expansion and refinement.
+
 <div style="margin-top:2rem;">
 
 {% assign symbolic_pages = site.pages | where_exp: "p", "p.url contains '/symbolics/'" | sort: "title" %}
