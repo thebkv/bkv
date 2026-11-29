@@ -16,11 +16,87 @@ These are interpretive principles of the BKV, to be tested against scripture, pa
 
 ## Index
 
+- [P000 — The Savior Test](#p000--the-savior-test)
 - [P001 — The Authority of Awakened Faith](#p001--the-authority-of-awakened-faith)
 - [P002 — Children as Aspects of the Disciple](#p002--children-as-aspects-of-the-disciple)
 - [P003 — The Name Reveals the Subject](#p003--the-name-reveals-the-subject)
 
 ---
+
+## P000 — The Savior Test
+
+### Core Principle
+
+The teachings of Jesus are the standard by which we test our understanding of all Scripture. If we believe we have discovered the spiritual meaning of a passage, we should be able to recognize that same truth in what Jesus taught, demonstrated, or revealed.
+
+### Spiritual Mechanics
+
+Jesus reveals the spiritual reality toward which Scripture directs the disciple. Through him we can begin to understand what the earlier Scriptures are showing us about ourselves, our relationship with God, and the kingdom within.
+
+Rather than beginning with an interpretation of Scripture and then looking for something Jesus said to support it, we begin with Jesus and work backward.
+
+What did Jesus reveal about the nature of God, the nature of man, faith, sin, salvation, and the kingdom? With this understanding, we return to the passage and examine what is taking place.
+
+The people, places, events, laws, and relationships described in Scripture may then become recognizable as aspects and experiences of the disciple's own spiritual life.
+
+### Scriptural Foundation
+
+> Search the scriptures; for in them ye think ye have
+> eternal life: and they are they which testify of me.
+>
+> — John 5:39, KJV
+
+> And beginning at Moses and all the prophets,
+> he expounded unto them in all the scriptures
+> the things concerning himself.
+>
+> — Luke 24:27, KJV
+
+> Then opened he their understanding,
+> that they might understand the scriptures.
+>
+> — Luke 24:45, KJV
+
+> Neither shall they say, Lo here! or, lo there!
+> for, behold, the kingdom of God is within you.
+>
+> — Luke 17:21, KJV
+
+### Application
+
+When examining a passage of Scripture:
+
+1. Begin with what Jesus has revealed.
+2. Identify the essential spiritual function taking place
+   in the passage.
+3. Examine what this reveals within the disciple himself.
+4. Apply the Minimum Sufficient Functional Rule,
+   assigning only as much meaning as the text requires.
+5. Return to the natural reading of the passage and
+   verify that it supports the understanding.
+6. Identify the teaching or demonstration of Jesus
+   that confirms the spiritual function.
+
+If the natural reading cannot support the interpretation,
+or if the interpretation contradicts what Jesus revealed,
+we must reconsider our understanding.
+
+### Governing Role
+
+The Savior Test governs all other BKV principles,
+interpretations, symbolic associations, and research
+methods.
+
+No established principle is exempt from this test.
+As our understanding of the teachings of Jesus deepens,
+we may discover that an earlier principle requires
+refinement.
+
+The purpose of this method is to help the sincere disciple
+recognize what Scripture is revealing within himself and
+live according to what Jesus taught.
+
+---  
 
 ## P001 — The Authority of Awakened Faith
 
