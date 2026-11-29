@@ -5,7 +5,7 @@ permalink: /meta/
 
 # Reference Library
 
-Use these tools to follow names, places, words, symbols, structures, and recurring patterns across Scripture.
+Use these tools to follow names, places, words, symbols, structures, and recurring patterns across Scripture. Always use a reliable word-for-word Bible as your foundation and definitive reference.
 
 <h2 id="search-all">Search all three sources</h2>
 <form id="reference-search"
