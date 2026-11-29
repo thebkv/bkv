@@ -206,6 +206,43 @@ He has looked into the mirror.
 
 Now he must follow Christ.
 
+
+## Verse-by-Verse (VBV)
+
+James 1 examines the disciple's divided nature and the new life being brought forth through God's Word. Trials reveal what governs him, desires expose the workings of his former nature, and the Word shows him what must change. The chapter moves toward the man who continues in what he has received and begins living according to it.
+
+| KJV | VBV |
+|---|---|
+| **1.** JAMES, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting. | James addresses God's scattered people as a servant of God and Jesus Christ. |
+| **2.** My brethren, count it all joy when ye fall into divers temptations; | Receive the testing of faith as an opportunity for spiritual growth. |
+| **3.** Knowing this, that the trying of your faith worketh patience. | Faith develops endurance through testing. |
+| **4.** But let patience have her perfect work, that ye may be perfect and entire, wanting nothing. | Allow endurance to mature until the work of faith becomes complete. |
+| **5.** If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him. | Seek wisdom from God, who gives generously to those who ask. |
+| **6.** But let him ask in faith, nothing wavering. For he that wavereth is like a wave of the sea driven with the wind and tossed. | Ask with settled trust rather than allowing competing influences to carry the mind in different directions. |
+| **7.** For let not that man think that he shall receive any thing of the Lord. | The wavering man should not expect to receive what he seeks from God. |
+| **8.** A double minded man is unstable in all his ways. | Divided loyalty produces instability throughout the life. |
+| **9.** Let the brother of low degree rejoice in that he is exalted: | The brother of humble standing can rejoice in the standing God gives him. |
+| **10.** But the rich, in that he is made low: because as the flower of the grass he shall pass away. | The rich man must recognize the temporary nature of his earthly standing. |
+| **11.** For the sun is no sooner risen with a burning heat, but it withereth the grass, and the flower thereof falleth, and the grace of the fashion of it perisheth: so also shall the rich man fade away in his ways. | Worldly prosperity and its outward glory are temporary and will pass away. |
+| **12.** Blessed is the man that endureth temptation: for when he is tried, he shall receive the crown of life, which the Lord hath promised to them that love him. | The man who remains faithful through testing receives the promised crown of life. |
+| **13.** Let no man say when he is tempted, I am tempted of God: for God cannot be tempted with evil, neither tempteth he any man: | God is not the source of temptation toward evil. |
+| **14.** But every man is tempted, when he is drawn away of his own lust, and enticed. | Temptation arises when a man's own desire draws him away. |
+| **15.** Then when lust hath conceived, it bringeth forth sin: and sin, when it is finished, bringeth forth death. | Desire, once conceived and developed into sin, produces death. |
+| **16.** Do not err, my beloved brethren. | Do not mistake the source of temptation and the source of life. |
+| **17.** Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning. | All that is truly good comes from the Father, whose goodness remains unchanged. |
+| **18.** Of his own will begat he us with the word of truth, that we should be a kind of firstfruits of his creatures. | God brings forth new life through the Word of truth according to His own will. |
+| **19.** Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath: | Listen readily, restrain speech, and be slow to anger. |
+| **20.** For the wrath of man worketh not the righteousness of God. | Human anger does not produce God's righteousness. |
+| **21.** Wherefore lay apart all filthiness and superfluity of naughtiness, and receive with meekness the engrafted word, which is able to save your souls. | Put away wickedness and humbly receive the implanted Word that is able to save the soul. |
+| **22.** But be ye doers of the word, and not hearers only, deceiving your own selves. | Put the Word into practice rather than deceiving yourself through hearing alone. |
+| **23.** For if any be a hearer of the word, and not a doer, he is like unto a man beholding his natural face in a glass: | Hearing without acting is like seeing your own face in a mirror. |
+| **24.** For he beholdeth himself, and goeth his way, and straightway forgetteth what manner of man he was. | The man sees his condition but leaves without retaining what he has recognized. |
+| **25.** But whoso looketh into the perfect law of liberty, and continueth therein, he being not a forgetful hearer, but a doer of the work, this man shall be blessed in his deed. | The man who continues in the liberating Word and practices it is blessed in what he does. |
+| **26.** If any man among you seem to be religious, and bridleth not his tongue, but deceiveth his own heart, this man’s religion is vain. | Religious profession is empty when a man deceives himself and fails to govern his speech. |
+| **27.** Pure religion and undefiled before God and the Father is this, To visit the fatherless and widows in their affliction, and to keep himself unspotted from the world. | True devotion to God is expressed through caring for the afflicted and remaining free from worldly corruption. |
+
+---  
+
 ## King James Text
 
 # James 1
