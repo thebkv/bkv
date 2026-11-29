@@ -2,13 +2,13 @@
 book: James
 chapter: 2
 title: "The Empty Blessing"
-version: "1.0"
+version: "1.1"
 focus:
-  - Partiality reveals the judgments and desires still governing the disciple.
-  - The royal law of love must govern how the disciple treats his neighbour.
-  - Faith that remains in words without corresponding action is dead.
-  - Abraham and Rahab demonstrate faith becoming complete through action.
-summary: "James 2 shows the disciple how faith becomes visible in his conduct. The way he treats the poor, responds to another's need, and acts upon God's word reveals whether his professed faith is living within him."
+  - The disciple must recognize why he favors some people and disregards others.
+  - Jesus commands him to love his neighbour and show mercy.
+  - A man may profess faith while refusing to act upon what he believes.
+  - Abraham and Rahab demonstrate what it means to trust God and act accordingly.
+summary: "James 2 examines the difference between saying we believe God and actually doing what he has taught us, beginning with how we treat other people."
 permalink: /james02/
 ---
 
@@ -20,324 +20,271 @@ permalink: /james02/
 
 > "If ye know these things, happy are ye if ye do them." — John 13:17
 
-James has just told us about the man who looks into a mirror, sees his face, and walks away forgetting what manner of man he was. He has also told us that the man who hears the Word without doing it is deceiving himself. Now, in the second chapter, James begins showing us what that self-deception looks like in ordinary life.
+James has just told us about the man who looks into a mirror, sees himself, and walks away forgetting what manner of man he was. Now he gives us some examples of what happens when a man understands the truth but continues living as he did before.
 
-He begins with two men entering an assembly. One is wearing fine clothing and a gold ring. The other is poor and wearing shabby clothing. The wealthy man is welcomed and offered a good seat, while the poor man is told to stand or sit on the floor.
+He begins with two visitors entering an assembly. One is wealthy, wearing fine clothing and a gold ring. The other is poor and dressed in shabby clothing. The wealthy man is offered a good seat, while the poor man is told to stand or sit on the floor.
 
 James asks whether the people making these distinctions have become judges with evil thoughts.
 
-The disciple should recognize what has happened. Two men enter the same assembly, but the people receiving them have already decided which one deserves their attention. They have looked at the outward appearance of each man and assigned him a place accordingly.
+Consider what has happened. Two men enter the same assembly, and the believers immediately treat them differently. They welcome the wealthy man with honor because of what he appears to possess. They give the poor man little consideration because he has nothing that impresses them.
 
-This is an especially revealing example because the people doing the judging are believers. They profess faith in Jesus Christ, yet their treatment of others is still being governed by the worldly distinctions they have learned to value. Wealth attracts their admiration, while poverty receives their disregard.
+James is speaking to people who profess faith in Jesus Christ. They have received the teaching of the kingdom, yet they are still treating people according to the values they learned from the world.
 
-The disciple should examine whether he has allowed similar judgments to govern his own relationships. He may treat someone with particular kindness because that person is important, influential, attractive, wealthy, or able to do something for him. Meanwhile, someone who has nothing to offer may receive little attention.
+The disciple should examine this tendency in himself. He may be especially friendly toward someone who has influence, wealth, or an important position. He may pay closer attention to someone whose approval he wants. But when he encounters a person who has nothing to offer him, he may find that he is considerably less interested.
 
-James is exposing something within the man who makes these distinctions. His outward behavior reveals what he has been valuing.
+Why?
 
-This is particularly interesting when considered alongside the name James, which is related to Jacob, the heel grabber. Jacob's early life is associated with grasping after position, advantage, and blessing. In this chapter, James exposes the tendency to seek advantage through the way we treat other people. We may be drawn toward those whose position promises some benefit while disregarding those who cannot advance our interests.
+That is worth examining, because he may discover that he has been seeking something for himself even while believing he was simply being polite or respectful.
 
-The association is worth considering, but James gives us enough in the passage itself to recognize the problem. The disciple is allowing worldly importance to govern his judgment.
+There is also an interesting connection with the name James, which is related to Jacob, the heel grabber. Jacob's early life included attempts to obtain the position and blessing he desired. James is now describing people who give special attention to those from whom they might gain some advantage. We should not force the connection, but it is worth remembering as we continue through the book.
 
-James reminds his readers that God has chosen the poor of this world to be rich in faith and heirs of the kingdom promised to those who love him. Yet the very people who profess faith in that kingdom have dishonored the poor. James even reminds them that wealthy and powerful people have been among those who oppress them and bring them before judgment seats.
+James reminds his readers that God has chosen the poor of this world to be rich in faith and heirs of the kingdom. Yet they have dishonored the poor. He also reminds them that wealthy and powerful people have been among those who oppressed them and brought them before judgment seats.
 
-The disciple must learn to recognize how easily he can become impressed by the very things that have no standing before God. He may admire power because he hopes to possess it, or favor someone with influence because he hopes to benefit from it. James directs him to consider the person before him according to the love of God rather than the value the world has assigned him.
+They are admiring the very kind of worldly importance that has often been used against them.
 
-Then James introduces the governing law:
+Then James quotes the royal law:
 
 > "Thou shalt love thy neighbour as thyself." — James 2:8
 
-He calls this the royal law.
+This is something the disciple can understand immediately. He knows how he wants other people to treat him. He wants to be heard, respected, helped when he is in trouble, and treated fairly regardless of his circumstances.
 
-This provides the disciple with a direct test of his conduct. When he meets another person, is he treating that person as he would wish to be treated? Is he willing to show the same consideration to someone who can offer him nothing as he shows to someone whose approval he desires?
+Jesus tells him to extend that same consideration to his neighbour.
 
-James is showing how the kingdom of God reaches into the decisions of daily life. The disciple may have sincerely received the Word, but now the Word must begin governing the way he sees and treats other people.
+James says that when a man shows favoritism, he is committing sin. He then reminds his readers that someone who keeps the law in other matters cannot excuse himself for breaking it in one. A man may avoid adultery and murder while continuing to mistreat people in ways he considers less serious.
 
-James then warns that showing partiality is sin, and that a man who keeps the whole law but offends in one point becomes a transgressor. He gives the examples of adultery and killing. A man cannot excuse breaking one command simply because he has kept another.
+But he is still disobeying God.
 
-The disciple may be tempted to evaluate himself by the things he has successfully avoided. He may not steal, commit adultery, or engage in some outward wickedness. But James asks him to examine the conduct he has been willing to excuse. Has he judged others unfairly? Has he shown contempt toward someone because of his circumstances? Has he failed to show mercy?
+The disciple should recognize how easily he can evaluate himself according to the things he has managed to avoid while overlooking the things he continues to do. He may be proud of his religious discipline while treating another person with contempt. He may speak often about righteousness while remaining unwilling to forgive someone who has offended him.
 
-The same Lord who commands righteousness also commands love.
+James tells him to speak and act as someone who will be judged by the law of liberty.
 
-James then tells his readers to speak and act as those who will be judged by the law of liberty. He adds:
+Then he says:
 
 > "For he shall have judgment without mercy, that hath shewed no mercy; and mercy rejoiceth against judgment." — James 2:13
 
-This brings us to the heart of the chapter's first movement. The disciple must learn to live according to the mercy he has received. He cannot claim to understand the love of God while continuing to govern his relationships through contempt, favoritism, and self-interest.
+The man who expects mercy from God must be willing to show mercy to others. He cannot reasonably ask the Father to forgive his own failures while refusing to extend forgiveness to his neighbour.
 
-James then moves to another example, and the connection is remarkably direct.
+James then gives us another example, and this is where the chapter becomes particularly interesting.
 
-He asks what profit there is if a man says he has faith but has no works. Can that faith save him?
-
-He describes a brother or sister who lacks clothing and daily food. Someone sees the need and says:
+Suppose a brother or sister has no adequate clothing and lacks daily food. Someone sees the situation and says:
 
 > "Depart in peace, be ye warmed and filled." — James 2:16
 
-But the speaker gives the hungry person no food and the poorly clothed person nothing to wear.
+That sounds like a kind thing to say.
 
-James asks what profit there is in such a response.
+The man may sincerely wish the person well. He may believe he has offered encouragement or expressed a generous sentiment.
 
-The disciple should notice that the words themselves are pleasant. The man has said something kind. He has wished peace, warmth, and food upon someone who needs them. He may even believe that he has responded with compassion.
+But James points out that he has given the person nothing.
 
-But the hungry person is still hungry.
+The hungry man is still hungry. The person who needs clothing still needs clothing.
 
-The person without adequate clothing is still without what he needs.
+James asks what good those words have accomplished.
 
-The man has expressed a blessing without doing anything that would help bring it about.
+The disciple should recognize how easily he can substitute saying something good for doing something good. He may tell someone that he is concerned about them, yet never offer the assistance he could provide. He may speak about generosity while keeping everything for himself. He may discuss compassion and mercy while avoiding the inconvenience of helping another person.
 
-James is asking the disciple to recognize the difference between an inward claim and the conduct that ought to follow from it. A man can speak about love while withholding his help. He can express concern for someone while remaining unwilling to interrupt his own comfort. He can talk about faith while refusing to act upon what he professes to believe.
-
-James gives his conclusion:
+James says:
 
 > "Even so faith, if it hath not works, is dead, being alone." — James 2:17
 
-This is a severe statement, but James has carefully shown us why he makes it. He is examining a profession of faith that has become separated from the life it should produce.
+He is talking about a man who claims to believe God but does not act upon what he claims to believe.
 
-Here we can see the continuation of James 1. The man who hears the Word without doing it is like someone who sees his own face and forgets it. Now James shows us the man who speaks the language of faith while failing to do the very things faith requires.
+This is why the opening example about the wealthy and poor visitors belongs in the same chapter. James has already shown us people who profess faith in Christ while treating their neighbours according to worldly importance. Now he describes someone who speaks kindly to a person in need but refuses to help.
 
-The disciple must examine whether his own understanding has become separated from his conduct. He may spend years learning Scripture, discovering spiritual meanings, and discussing the kingdom of God. Yet when another person needs mercy, forgiveness, assistance, or honest treatment, what does he actually do?
+Both examples concern the same problem.
 
-James continues by challenging the man who claims to possess faith without works. He says that faith can be shown through works, while faith without works cannot be demonstrated in the same way.
+The man knows what is right, or claims to believe what is right, but he continues doing something else.
 
-Then he introduces an even more surprising example:
+James then challenges the person who claims to have faith without works. He says that a man can demonstrate his faith by what he does.
+
+And then he gives us a surprising example:
 
 > "Thou believest that there is one God; thou doest well: the devils also believe, and tremble." — James 2:19
 
-Here James exposes the insufficiency of belief when belief means nothing more than acknowledging a fact.
+James is making a distinction that every serious disciple should consider.
 
-A man may believe that God exists. He may correctly affirm that there is one God. He may even possess a great deal of accurate religious knowledge.
+A man may correctly believe that God exists. He may understand a great deal about Scripture. He may know the commandments, recognize biblical patterns, and be able to explain the teachings of Jesus.
 
-But James tells him that the devils also believe and tremble.
+But James reminds him that even the devils believe there is one God.
 
-The disciple should consider this carefully. James is addressing people who already profess faith. He is asking them to recognize that agreement with a religious statement does not necessarily mean they are living according to its truth.
+Knowing something about God and actually trusting God are not necessarily the same thing.
 
-This is where the distinction between merely knowing about God and actually trusting him becomes important. The disciple may acknowledge God's power while continuing to fear the world. He may confess God's goodness while treating other people without mercy. He may speak of Jesus as Lord while resisting what Jesus has commanded him to do.
+A man may acknowledge God's power while still placing his confidence entirely in worldly circumstances. He may believe that Jesus teaches the truth while refusing to do what Jesus says. He may understand the commandment to love his neighbour while continuing to resent or despise someone.
 
-James is calling him to examine the faith he professes and the life that faith is producing.
+James wants him to recognize the contradiction.
 
-Then James turns to Abraham.
+He then turns to Abraham.
 
-He reminds his readers of Abraham offering Isaac upon the altar, and asks:
+James reminds his readers of the time Abraham offered Isaac upon the altar. Abraham had already believed God and received his promise. But now he was required to act upon that belief in circumstances that were extraordinarily difficult.
+
+James says:
 
 > "Seest thou how faith wrought with his works, and by works was faith made perfect?" — James 2:22
 
-Abraham had already believed God. James refers to the Scripture declaring that Abraham's faith was counted to him for righteousness. But James now draws our attention to what happened when Abraham was required to act upon that faith.
+Abraham trusted God, and when he was tested, he obeyed. James wants us to see that Abraham did not merely profess confidence in God. He acted according to that confidence.
 
-The disciple should recognize the particular movement. Abraham's trust in God had to enter a circumstance in which that trust became costly. He could no longer remain satisfied with knowing that God had made a promise. He had to act according to the One in whom he believed.
+There is something especially important about Isaac. Abraham had received him as the son through whom the promise would continue. Now he was being asked to surrender the very thing he had waited so long to receive.
 
-James says that faith worked together with Abraham's works, and through those works faith was made complete.
+The disciple may recognize something similar when he encounters a situation in which obedience requires him to release something he has been holding tightly. He may genuinely believe God and yet discover that he has been depending upon a particular outcome, possession, relationship, or expectation.
 
-This is important. James is showing how faith becomes mature through obedience. The man who trusts God eventually encounters circumstances where he must actually rely upon that trust. He may have to relinquish something he has been holding, enter a situation he would rather avoid, or remain faithful when the outcome is beyond his control.
+He may have to choose whether he will trust the Father even when he cannot see how things will work out.
 
-Abraham's example is especially powerful because Isaac was the son through whom God's promise was to continue. Abraham was being tested in the very place where his hope had become most precious.
+James gives us Abraham as an example of a man who did.
 
-The disciple should recognize that faith may be tested through the things he is most reluctant to surrender. He may trust God in many areas of his life while reserving some cherished attachment, ambition, or expectation from that trust.
+Then James turns to Rahab.
 
-James is showing him faith that continues all the way into action.
+Rahab received the Israelite messengers in Jericho, protected them, and sent them away by another route. She had come to believe that the Lord had given Israel the land, and she acted upon that belief despite the danger.
 
-Then James gives us Rahab.
+Consider the contrast between these two people.
 
-Rahab was a woman living in Jericho when the Israelite messengers entered the city. She received them, sheltered them, and sent them away by another route. James points to her conduct as another example of faith becoming active.
+Abraham was the great father of Israel. Rahab was a woman living in a city that Israel was preparing to conquer.
 
-This is an interesting pairing. Abraham is the great father of Israel, while Rahab is a woman living among the people of a city about to be conquered. Their circumstances and positions could hardly be more different.
+James places them together because both trusted God and acted accordingly.
 
-Yet James presents them together because both acted upon what they believed.
+That also brings us back to the beginning of the chapter, where James warned against judging people according to their outward position. Abraham and Rahab occupied very different places in the world, but James recognizes the faith of both.
 
-Abraham obeyed God when obedience became costly.
-
-Rahab received and protected the messengers when doing so placed her in danger.
-
-The disciple should recognize how this returns us to the beginning of the chapter. James began by warning against judging people according to their outward standing. Now he places Abraham and Rahab alongside one another as examples of living faith.
-
-The man who appears most honored and the woman who might easily have been despised are both recognized through the same essential quality: their faith became action.
-
-James closes with one final comparison:
+Then James concludes:
 
 > "For as the body without the spirit is dead, so faith without works is dead also." — James 2:26
 
-A living body expresses the life within it. When the spirit is absent, the body is dead.
+The comparison is simple enough. When the spirit has departed, the body is dead. James says that a man who claims faith but never acts upon it has something similarly lifeless.
 
-James uses this to explain the relationship between faith and works. He has been examining the claim of faith when no corresponding life can be found. The man may possess the words, the beliefs, and the outward appearance of religion, but James asks where the life is.
+He is asking us to examine what we mean when we say we believe.
 
-This is the chapter's final question for the sincere disciple.
+Do we believe Jesus enough to forgive someone who has offended us? Do we believe him enough to treat the poor man with the same consideration we give the wealthy man? Will we help someone who needs assistance when we have the means to do so?
 
-Has the Word of God entered his life deeply enough to change how he treats people? Does his faith govern his decisions when obedience becomes difficult? Is he willing to show mercy, help those in need, and act upon what he believes?
+These are ordinary situations, but they tell us a great deal about how seriously we have received his teaching.
 
-James 2 begins with a man being judged by his clothing and ends with faith being recognized through action.
+James began the chapter with people giving the best seat to a wealthy visitor while making a poor man sit on the floor. He then showed us a hungry person receiving pleasant words but no food. Finally, he reminded us of Abraham and Rahab, who acted upon their trust in God even when it involved danger and sacrifice.
 
-The disciple is learning to recognize what lives within him by the fruit it produces.
+The disciple should understand what James is showing him.
 
-And the blessing he gives to another person should become something more than words.
+He may have learned the truth, but he must now begin doing what he has learned.
 
 ## The Savior Test
 
-Jesus gives us the governing principle of this chapter in the scene where he washes his disciples' feet:
+Jesus gives us the governing principle of this chapter after washing his disciples' feet:
 
 > "If ye know these things, happy are ye if ye do them." — John 13:17
 
-Jesus has just performed an act of service for his disciples. He then tells them to follow his example. He knows they can understand what he has taught them without necessarily becoming willing to do it.
+Jesus has just demonstrated what it means to serve another person. Then he tells his disciples to do as he has done.
 
-James is examining exactly that problem.
+James is concerned with this same distinction between knowing and doing.
 
-He begins with people who profess faith in Jesus but treat others according to wealth and appearance. Jesus directly addresses the way his disciples should judge:
+He begins with believers who favor a wealthy visitor and disregard a poor man. Jesus gives us a direct instruction concerning such judgments:
 
 > "Judge not according to the appearance, but judge righteous judgment." — John 7:24
 
-The people in James's example judge by appearance. They honor the wealthy visitor and dishonor the poor man. Jesus calls his disciples to a different judgment.
+The people James describes have judged according to appearance. They see fine clothing and a gold ring and offer honor. They see shabby clothing and offer little consideration.
 
-James then introduces the royal law of loving one's neighbour as oneself. Jesus confirms its authority:
+Jesus tells his disciples to judge righteously.
 
-> "Thou shalt love thy neighbour as thyself." — Matthew 22:39
+James then reminds us of the commandment to love our neighbour as ourselves. Jesus confirms that commandment and gives his disciples an even more personal example:
 
-But Jesus goes further in explaining what love requires. He tells the disciples to love one another as he has loved them. He makes their love for one another the recognizable sign of discipleship.
+> "This is my commandment, That ye love one another, as I have loved you." — John 15:12
 
-> "By this shall all men know that ye are my disciples, if ye have love one to another." — John 13:35
+The disciple must consider how Jesus has loved him and begin treating others accordingly.
 
-This confirms why James is so concerned with the treatment of the poor man. The disciple's conduct toward another person reveals something about the love that governs him.
-
-James then speaks of mercy:
-
-> "For he shall have judgment without mercy, that hath shewed no mercy; and mercy rejoiceth against judgment." — James 2:13
-
-Jesus gives a direct confirmation:
+This becomes particularly important when James speaks about mercy.
 
 > "Blessed are the merciful: for they shall obtain mercy." — Matthew 5:7
 
-The disciple should recognize that mercy must become part of the way he treats others. He may be able to identify another man's faults accurately, but Jesus calls him to examine the measure he uses in judgment and the mercy he is willing to extend.
+Jesus expects his disciples to show mercy. James asks them to examine whether they have actually been doing so.
 
-Then James gives us the example of the hungry and poorly clothed brother or sister. Someone speaks words of peace but provides nothing that is needed.
+Then we come to the person who is hungry and needs clothing. Someone offers him kind words but gives him nothing.
 
-Jesus gives a remarkable confirmation in his description of the judgment of the nations:
+Jesus describes a very different response:
 
 > "For I was an hungred, and ye gave me meat: I was thirsty, and ye gave me drink: I was a stranger, and ye took me in." — Matthew 25:35
 
-Jesus identifies himself with those who are in need. He tells his disciples that what they have done for the least of his brethren, they have done for him.
+The connection is direct.
 
-This is a particularly strong confirmation of James's example. James describes a man who speaks kindly to someone who is hungry but gives him nothing. Jesus describes people whose love becomes visible precisely because they give food, drink, clothing, and care.
+James describes someone who sees a hungry person and offers no food.
 
-The disciple should understand that the kingdom of God reaches into these ordinary encounters. He may encounter someone who needs help, someone who is lonely, someone who has been overlooked, or someone who can offer him nothing in return. His response gives him an opportunity to practice the mercy Jesus has taught him.
+Jesus commends those who see someone hungry and feed him.
 
-James then says that even the devils believe in God and tremble. Jesus likewise warns against assuming that a profession of faith is sufficient:
+The disciple should notice how practical Jesus is. He talks about feeding the hungry, clothing those who need clothing, welcoming strangers, and visiting people who are sick or imprisoned.
+
+These are things a person can actually do.
+
+James then challenges the man who believes that merely acknowledging God is sufficient. Jesus raises the same issue:
 
 > "And why call ye me, Lord, Lord, and do not the things which I say?" — Luke 6:46
 
-This is almost the same question James is asking. The disciple may acknowledge Jesus as Lord while continuing to resist his instructions.
+A man may acknowledge Jesus as Lord while continuing to disregard his instructions.
 
-Jesus continues with the account of the man who hears his sayings and does them, building upon a foundation that can endure the flood.
+Jesus asks him why.
 
-This brings James 2 directly back to James 1. The man who has looked into the mirror must now begin living according to what he has seen.
+James asks substantially the same question when he challenges the man who claims faith but has no works.
 
-Finally, Jesus explains how the disciple's inward life becomes recognizable:
+Finally, Jesus gives us a useful way to examine the difference between what someone professes and what he actually does:
 
 > "Wherefore by their fruits ye shall know them." — Matthew 7:20
 
-James says that faith without works is dead. Jesus tells us to recognize a tree by its fruit.
+We can recognize a tree by the fruit it produces. Jesus uses this familiar observation to teach his disciples how to recognize what is coming from within a person.
 
-The disciple should notice that Jesus does not ask him to manufacture an outward appearance of righteousness. A tree brings forth fruit according to its nature. Jesus teaches that the inward condition of a man becomes visible through what he produces.
+James has been giving us examples of that very thing.
 
-James shows us this principle in action through Abraham and Rahab. Their circumstances were different, but both expressed their faith through what they did.
+We see the man who favors the wealthy visitor.
 
-The disciple is being taught to allow the life of Christ to become active within him, so that the Word he has received begins governing his conduct.
+We see the man who offers a hungry person kind words but no food.
 
-His faith should appear in the way he speaks, the mercy he shows, the people he helps, and the decisions he makes when even when obedience costly.
+We see Abraham trusting God and obeying him.
 
-James gives us the example of the empty blessing, the man who wishes peace and provision upon someone but provides no help.
+We see Rahab protecting the messengers because she believes what she has heard about the Lord.
 
-Jesus shows us the disciple who actually gives the hungry man food.
+James wants the disciple to examine his own life with the same care.
 
-The Savior Test confirms the central movement of James 2: the life received from God must become visible through the love and obedience it produces.
+He may sincerely believe in Jesus and understand many things about the kingdom of God. But when he encounters another person, he has an opportunity to practice what Jesus has taught him.
 
-The disciple has heard the Word.
+Will he show mercy?
 
-Now his life must begin expressing it.
+Will he treat that person fairly?
+
+Will he help when he has the ability to help?
+
+Will he obey God when obedience becomes difficult?
+
+Jesus has already told him what to do.
+
+James is asking whether he is doing it.
 
 ## Verse-by-Verse (VBV)
 
-James 2 examines whether professed faith is active within the disciple. Partiality exposes the influence of worldly judgments, the royal law requires love and mercy, and the examples of Abraham and Rahab show faith working together with action. The chapter concludes that faith without the life it should express is dead.
+James 2 examines the difference between professing faith and acting upon it. The disciple must recognize his favoritism, obey the commandment to love his neighbour, show mercy, and follow the examples of Abraham and Rahab, who trusted God and acted accordingly.
 
 | KJV | VBV |
 |---|---|
-| **1.** My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons. | Faith in Christ must be free from judgments that favor people according to outward standing. |
-| **2.** For if there come unto your assembly a man with a gold ring, in goodly apparel, and there come in also a poor man in vile raiment; | Two people of unequal worldly standing enter the same assembly. |
-| **3.** And ye have respect to him that weareth the gay clothing, and say unto him, Sit thou here in a good place; and say to the poor, Stand thou there, or sit here under my footstool: | Favoritism becomes visible when wealth receives honor and poverty receives contempt. |
-| **4.** Are ye not then partial in yourselves, and are become judges of evil thoughts? | Unequal treatment exposes the corrupt judgments operating within the disciple. |
-| **5.** Hearken, my beloved brethren, Hath not God chosen the poor of this world rich in faith, and heirs of the kingdom which he hath promised to them that love him? | Those poor in worldly standing may be rich in faith and heirs of God's kingdom. |
-| **6.** But ye have despised the poor. Do not rich men oppress you, and draw you before the judgment seats? | Honoring wealth while despising the poor reveals a distorted judgment, even when wealth is being used oppressively. |
-| **7.** Do not they blaspheme that worthy name by the which ye are called? | Worldly prominence can belong to those who dishonor the very name the disciple bears. |
-| **8.** If ye fulfil the royal law according to the scripture, Thou shalt love thy neighbour as thyself, ye do well: | The royal law is fulfilled when the disciple loves his neighbour as himself. |
-| **9.** But if ye have respect to persons, ye commit sin, and are convinced of the law as transgressors. | Favoritism violates the law of love and makes the disciple a transgressor. |
-| **10.** For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all. | Obedience in other matters cannot excuse violating God's law in one matter. |
-| **11.** For he that said, Do not commit adultery, said also, Do not kill. Now if thou commit no adultery, yet if thou kill, thou art become a transgressor of the law. | The same divine authority governs every command; keeping one does not cancel breaking another. |
-| **12.** So speak ye, and so do, as they that shall be judged by the law of liberty. | Speech and conduct must answer to the law of liberty. |
-| **13.** For he shall have judgment without mercy, that hath shewed no mercy; and mercy rejoiceth against judgment. | The disciple who withholds mercy faces judgment without mercy; mercy triumphs over judgment. |
-| **14.** What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him? | A claim of faith without corresponding action is challenged as insufficient for salvation. |
-| **15.** If a brother or sister be naked, and destitute of daily food, | Another person's need creates an immediate occasion for love to act. |
-| **16.** And one of you say unto them, Depart in peace, be ye warmed and filled; notwithstanding ye give them not those things which are needful to the body; what doth it profit? | Words of blessing without needed assistance provide no practical help. |
-| **17.** Even so faith, if it hath not works, is dead, being alone. | Faith separated from action is dead. |
-| **18.** Yea, a man may say, Thou hast faith, and I have works: shew me thy faith without thy works, and I will shew thee my faith by my works. | Faith becomes demonstrable through the actions that express it. |
-| **19.** Thou believest that there is one God; thou doest well: the devils also believe, and tremble. | Correct belief about God can exist without the obedience of living faith. |
-| **20.** But wilt thou know, O vain man, that faith without works is dead? | The disciple must recognize the lifeless condition of faith that produces no action. |
-| **21.** Was not Abraham our father justified by works, when he had offered Isaac his son upon the altar? | Abraham's faith was demonstrated through his costly obedience concerning Isaac. |
-| **22.** Seest thou how faith wrought with his works, and by works was faith made perfect? | Faith works together with action and reaches maturity through obedience. |
-| **23.** And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for righteousness: and he was called the Friend of God. | Abraham's obedient action fulfilled the earlier testimony of his faith and righteousness before God. |
-| **24.** Ye see then how that by works a man is justified, and not by faith only. | James concludes that justification involves enacted faith, rather than faith claimed without works. |
-| **25.** Likewise also was not Rahab the harlot justified by works, when she had received the messengers, and had sent them out another way? | Rahab demonstrated her faith by receiving and protecting the messengers. |
-| **26.** For as the body without the spirit is dead, so faith without works is dead also. | Works express the life of faith as the spirit gives life to the body; without them, faith is dead. |
+| **1.** My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons. | Those who believe in Christ must not favor people according to worldly standing. |
+| **2.** For if there come unto your assembly a man with a gold ring, in goodly apparel, and there come in also a poor man in vile raiment; | A wealthy man and a poorly dressed man enter the same assembly. |
+| **3.** And ye have respect to him that weareth the gay clothing, and say unto him, Sit thou here in a good place; and say to the poor, Stand thou there, or sit here under my footstool: | The believers honor the wealthy man while treating the poor man as less important. |
+| **4.** Are ye not then partial in yourselves, and are become judges of evil thoughts? | By favoring one man over another, they reveal their own unjust judgments. |
+| **5.** Hearken, my beloved brethren, Hath not God chosen the poor of this world rich in faith, and heirs of the kingdom which he hath promised to them that love him? | God has chosen people who are poor in worldly standing to be rich in faith and inherit his kingdom. |
+| **6.** But ye have despised the poor. Do not rich men oppress you, and draw you before the judgment seats? | They dishonor the poor while favoring the class of people that has oppressed them. |
+| **7.** Do not they blaspheme that worthy name by the which ye are called? | Those they admire may dishonor the very name they profess to serve. |
+| **8.** If ye fulfil the royal law according to the scripture, Thou shalt love thy neighbour as thyself, ye do well: | The disciple obeys the royal law when he loves his neighbour as himself. |
+| **9.** But if ye have respect to persons, ye commit sin, and are convinced of the law as transgressors. | By showing favoritism, the disciple breaks the law he claims to obey. |
+| **10.** For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all. | Keeping other commandments cannot excuse breaking one. |
+| **11.** For he that said, Do not commit adultery, said also, Do not kill. Now if thou commit no adultery, yet if thou kill, thou art become a transgressor of the law. | A man who obeys one command but breaks another still transgresses God's law. |
+| **12.** So speak ye, and so do, as they that shall be judged by the law of liberty. | Speak and act with the knowledge that God will judge you by the law of liberty. |
+| **13.** For he shall have judgment without mercy, that hath shewed no mercy; and mercy rejoiceth against judgment. | The man who refuses to show mercy faces judgment without mercy; mercy triumphs over judgment. |
+| **14.** What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him? | James questions whether a man's claim to faith can save him when he refuses to act upon it. |
+| **15.** If a brother or sister be naked, and destitute of daily food, | A fellow believer lacks clothing and food. |
+| **16.** And one of you say unto them, Depart in peace, be ye warmed and filled; notwithstanding ye give them not those things which are needful to the body; what doth it profit? | A man wishes the needy person well but gives nothing to relieve the need. |
+| **17.** Even so faith, if it hath not works, is dead, being alone. | A man who claims faith but does nothing in accordance with it has dead faith. |
+| **18.** Yea, a man may say, Thou hast faith, and I have works: shew me thy faith without thy works, and I will shew thee my faith by my works. | A man can demonstrate what he believes through what he does. |
+| **19.** Thou believest that there is one God; thou doest well: the devils also believe, and tremble. | Even the devils know there is one God; correct belief alone is insufficient. |
+| **20.** But wilt thou know, O vain man, that faith without works is dead? | James challenges the man to recognize that professed faith without action is dead. |
+| **21.** Was not Abraham our father justified by works, when he had offered Isaac his son upon the altar? | Abraham demonstrated his trust in God by obeying him concerning Isaac. |
+| **22.** Seest thou how faith wrought with his works, and by works was faith made perfect? | Abraham believed God and acted accordingly; through obedience, his faith reached maturity. |
+| **23.** And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for righteousness: and he was called the Friend of God. | Abraham's later obedience fulfilled what Scripture had already said about his belief and righteousness before God. |
+| **24.** Ye see then how that by works a man is justified, and not by faith only. | James concludes that a man is justified through what he does as well as what he professes to believe. |
+| **25.** Likewise also was not Rahab the harlot justified by works, when she had received the messengers, and had sent them out another way? | Rahab demonstrated her belief by receiving and protecting the messengers. |
+| **26.** For as the body without the spirit is dead, so faith without works is dead also. | Just as a body is dead without its spirit, a man's professed faith is dead when he does nothing in accordance with it. |
 
 ## King James Text
 
-# James 2
+The existing KJV chapter text remains unchanged.
 
-**1** My brethren, have not the faith of our Lord Jesus Christ, the Lord of glory, with respect of persons.
-
-**2** For if there come unto your assembly a man with a gold ring, in goodly apparel, and there come in also a poor man in vile raiment;
-
-**3** And ye have respect to him that weareth the gay clothing, and say unto him, Sit thou here in a good place; and say to the poor, Stand thou there, or sit here under my footstool:
-
-**4** Are ye not then partial in yourselves, and are become judges of evil thoughts?
-
-**5** Hearken, my beloved brethren, Hath not God chosen the poor of this world rich in faith, and heirs of the kingdom which he hath promised to them that love him?
-
-**6** But ye have despised the poor. Do not rich men oppress you, and draw you before the judgment seats?
-
-**7** Do not they blaspheme that worthy name by the which ye are called?
-
-**8** If ye fulfil the royal law according to the scripture, Thou shalt love thy neighbour as thyself, ye do well:
-
-**9** But if ye have respect to persons, ye commit sin, and are convinced of the law as transgressors.
-
-**10** For whosoever shall keep the whole law, and yet offend in one point, he is guilty of all.
-
-**11** For he that said, Do not commit adultery, said also, Do not kill. Now if thou commit no adultery, yet if thou kill, thou art become a transgressor of the law.
-
-**12** So speak ye, and so do, as they that shall be judged by the law of liberty.
-
-**13** For he shall have judgment without mercy, that hath shewed no mercy; and mercy rejoiceth against judgment.
-
-**14** What doth it profit, my brethren, though a man say he hath faith, and have not works? can faith save him?
-
-**15** If a brother or sister be naked, and destitute of daily food,
-
-**16** And one of you say unto them, Depart in peace, be ye warmed and filled; notwithstanding ye give them not those things which are needful to the body; what doth it profit?
-
-**17** Even so faith, if it hath not works, is dead, being alone.
-
-**18** Yea, a man may say, Thou hast faith, and I have works: shew me thy faith without thy works, and I will shew thee my faith by my works.
-
-**19** Thou believest that there is one God; thou doest well: the devils also believe, and tremble.
-
-**20** But wilt thou know, O vain man, that faith without works is dead?
-
-**21** Was not Abraham our father justified by works, when he had offered Isaac his son upon the altar?
-
-**22** Seest thou how faith wrought with his works, and by works was faith made perfect?
-
-**23** And the scripture was fulfilled which saith, Abraham believed God, and it was imputed unto him for righteousness: and he was called the Friend of God.
-
-**24** Ye see then how that by works a man is justified, and not by faith only.
-
-**25** Likewise also was not Rahab the harlot justified by works, when she had received the messengers, and had sent them out another way?
-
-**26** For as the body without the spirit is dead, so faith without works is dead also.
 
 
 © 2026 The Bible Key Ministry ⚓️
