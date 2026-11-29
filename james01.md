@@ -94,6 +94,8 @@ Perhaps he discovers that much of his life has been governed by the need to be a
 
 For a moment he sees himself clearly.
 
+<img width="1672" height="941" alt="james1c" src="https://github.com/user-attachments/assets/ead4e9c3-6208-491e-814c-10ff99285657" />
+
 But James warns that a man can receive such a discovery and then walk away as though nothing has happened. He can be moved by a passage of Scripture, recognize something important about his own condition, and return to the very habits the Word has exposed.
 
 He has forgotten what manner of man he was.
