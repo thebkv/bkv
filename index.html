@@ -302,20 +302,33 @@ layout: null
       <p>The Literal Map of the Kingdom Within</p>
     </header>
 
-    <div style="margin-bottom: 2.5rem;">
-      <a href="{{ '/meta/' | relative_url }}" style="display:block; background:var(--bg-card); border:1px solid var(--border-color); border-radius:9px; padding:1.25rem 1.4rem; text-decoration:none;">
-        <div style="font-size:1.2rem; font-weight:700; color:var(--accent-blue);">Reference Library</div>
-        <div style="margin-top:.3rem; color:var(--text-muted);">Patterns, names, meanings, and tools for following Scripture across the whole Bible.</div>
-      </a>
-    </div>
+<div style="margin-bottom:2.5rem; background:var(--bg-card); border:1px solid var(--border-color); border-radius:9px; padding:1.25rem 1.4rem;">
 
-    <div style="margin-bottom: 2.5rem;">
-      <a href="{{ '/principles/' | relative_url }}" style="display:block; background:var(--bg-card); border:1px solid var(--border-color); border-radius:9px; padding:1.25rem 1.4rem; text-decoration:none;">
-        <div style="font-size:1.2rem; font-weight:700; color:var(--accent-blue);">Foundational Principles</div>
-        <div style="margin-top:.3rem; color:var(--text-muted);">A growing collection of fundamental spiritual principles discovered through Scripture and the teachings of Jesus.</div>
-      </a>
-    </div>
+  <div style="font-size:1.3rem; font-weight:700; color:var(--text-color); margin-bottom:1rem;">
+    Study Resources
+  </div>
 
+  <a href="{{ '/introduction/' | relative_url }}" style="display:block; text-decoration:none; padding:.85rem 0;">
+    <div style="font-size:1.15rem; font-weight:700; color:var(--accent-blue);">Introduction</div>
+    <div style="margin-top:.3rem; color:var(--text-muted);">The purpose of the Bible Key Version, how to use these symbolic study materials, and the authority of Scripture.</div>
+  </a>
+
+  <div style="border-top:1px solid var(--border-color);"></div>
+
+  <a href="{{ '/principles/' | relative_url }}" style="display:block; text-decoration:none; padding:.85rem 0;">
+    <div style="font-size:1.15rem; font-weight:700; color:var(--accent-blue);">Foundational Principles</div>
+    <div style="margin-top:.3rem; color:var(--text-muted);">A growing collection of fundamental spiritual principles discovered through Scripture and the teachings of Jesus.</div>
+  </a>
+
+  <div style="border-top:1px solid var(--border-color);"></div>
+
+  <a href="{{ '/meta/' | relative_url }}" style="display:block; text-decoration:none; padding:.85rem 0;">
+    <div style="font-size:1.15rem; font-weight:700; color:var(--accent-blue);">Reference Library</div>
+    <div style="margin-top:.3rem; color:var(--text-muted);">Patterns, names, meanings, and tools for following Scripture across the whole Bible.</div>
+  </a>
+
+</div>
+    
     <div class="toc-controls">
       <button type="button" onclick="setAllBooks(true)">Expand all</button>
       <button type="button" onclick="setAllBooks(false)">Collapse all</button>
