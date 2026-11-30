@@ -490,3 +490,8 @@ Search John Faulkner Potts's <em>Swedenborg Concordance</em> by subject, alterna
 })();
 </script>
 
+
+# BKV REference Editions (new translations)
+
+[RE001 Swedenborg On Spiritual Study chapters 1-12](meta/research_editions/RE001_01_12.md)
+
