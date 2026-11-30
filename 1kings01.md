@@ -2,7 +2,9 @@
 book: "1 Kings"
 chapter: 1
 title: "Solomon Is Anointed Amid Succession Intrigue"
-permalink: /kingsfirst01/
+permalink: /1kings01/
+redirect_from:
+  - /kingsfirst01/
 ---
 
 # 1 KINGS 01
@@ -11,7 +13,7 @@ permalink: /kingsfirst01/
 
 ### 1 Kings 01 — VBV
 
-* [1 Kings 01 — Authority Unsettled, Authority Named]({{ '/kingsfirst01/' | relative_url }})
+* [1 Kings 01 — Authority Unsettled, Authority Named]({{ '/1kings01/' | relative_url }})
 
 ## Summary
 

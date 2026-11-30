@@ -2,7 +2,9 @@
 book: "1 Kings"
 chapter: 18
 title: "The Fire on Carmel"
-permalink: /kingsfirst18/
+permalink: /1kings18/
+redirect_from:
+  - /kingsfirst18/
 ---
 
 # 1 Kings 18 — The Fire on Carmel

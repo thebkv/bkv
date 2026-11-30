@@ -164,7 +164,7 @@ Exodus follows the inner kingdom after its descent into Egypt. The faculties tha
 | ○ | [20](#psalms20.md) | The Day of Trouble: The Banner of the Name Raised High |
 | ○ | [21](#psalms21.md) | The Triumph of the Kingly Will: Desires Granted in the Presence |
 | ○ | [22](#psalms22.md) | The Great Deprivation: The Descent Into Desolation Before Glory |
-| ● | [23](psalms23.md) | The Shepherd of the Soul: Absolute Sufficiency in the Valley of Shadows |
+| ● | [23](psalm23.md) | The Shepherd of the Soul: Absolute Sufficiency in the Valley of Shadows |
 
 [⚓️](#the-bible-key-vision-bkv)
 
