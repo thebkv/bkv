@@ -18,8 +18,9 @@ For a truly perfect concordance, see the Bible itself.
 
 Original contemporary translations of historical spiritual writings, selected readings, and independent BKV research.
 
-- [Explore the BKV Research Editions]({{ '/meta/research-editions/' | relative_url }})
 
+- [P005 — The Bible Is the Best Concordance](#p005--the-bible-is-the-best-concordance)
+- 
 ---  
 
 <h2 id="search-all">Search all concordances</h2>
