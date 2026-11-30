@@ -22,7 +22,7 @@ Original contemporary translations of historical spiritual writings, selected re
 
 ---  
 
-<h2 id="search-all">Search all three sources</h2>
+<h2 id="search-all">Search all concordances</h2>
 <form id="reference-search"
       role="search"
       aria-labelledby="search-all"
