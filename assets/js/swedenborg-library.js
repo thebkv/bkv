@@ -43,12 +43,18 @@
     return works().then(function (W) {
       var w = W.by[work]; if (!w) return null;
       return getJSON('/meta/swedenborg/data/passages/' + work + '/' + chunkOf(work, w.structure, id) + '.json')
-        .then(function (c) { return c[id] || null; });
+        .then(function (c) { return enrichPassage(c[id] || null); });
     });
+  }
+  function enrichPassage(p) {
+    if (!p || / interstitial@/.test(p.id)) return Promise.resolve(p);
+    return getJSON('/meta/swedenborg/data/reader/' + p.w + '/' + chunkOf(p.w, '', p.id) + '.json')
+      .then(function (data) { p.reader = data[p.id]; return p; });
   }
   var REL = { e: 'explains this verse', t: "Swedenborg's translation of the chapter", c: 'cites', m: 'mentions', h: 'on the chapter' };
 
   global.SwedLib = { url: url, getJSON: getJSON, esc: esc, slug: slug, passageHref: passageHref,
     chapterHref: chapterHref, displayId: displayId, chunkOf: chunkOf, works: works,
-    bkvChapters: bkvChapters, loadPassage: loadPassage, REL: REL };
+    bkvChapters: bkvChapters, loadPassage: loadPassage, enrichPassage: enrichPassage, REL: REL };
 })(window);
+

@@ -21,7 +21,7 @@ permalink: /meta/swedenborg/passage/
   Promise.all([L.works(), L.bkvChapters()]).then(function (r) {
     var W = r[0], bkv = r[1];
     if (id) return L.loadPassage(id).then(function (p) { p ? render(p, W, bkv) : notFound(W, id.split(' ')[0], id); });
-    if (ref) return resolve(ref, W).then(function (p) { p ? render(p, W, bkv) : notFound(W, ref.split(' ')[0], ref); });
+    if (ref) return resolve(ref, W).then(L.enrichPassage).then(function (p) { p ? render(p, W, bkv) : notFound(W, ref.split(' ')[0], ref); });
     app.innerHTML = '<p>No passage given.</p>';
   }).catch(function (e) { app.innerHTML = '<p>Could not load this passage.</p>'; });
 
@@ -69,18 +69,24 @@ permalink: /meta/swedenborg/passage/
          (p.printed ? ' · printed as “' + L.esc(p.printed) + '”' : '') + '</p>';
     if (p.heads && p.heads.length) h += '<p style="opacity:.7;font-variant:small-caps;">' + p.heads.map(L.esc).join(' · ') + '</p>';
     if (sub && (p.subs || []).indexOf(sub) < 0 && sub !== 'end' && sub !== 'e')
-      h += '<p style="font-size:.9em;opacity:.8;"><em>Subdivision [' + L.esc(sub) + '] is not marked in this edition; showing the whole passage.</em></p>';
-    var paras = (p.x || '').split('\n\n');
+      h += '<p style="font-size:.9em;opacity:.8;"><em>Subdivision [' + L.esc(sub) + '] is not marked in this edition; showing the opening excerpt. Use the PDF to read the full section.</em></p>';
+    var reader = p.reader || {}, focus = sub && (reader.subs || {})[sub];
+    if (sub === 'end' || sub === 'e') focus = reader.end ? [reader.end] : null;
+    if (focus && focus.length > 1)
+      h += '<p>This subdivision label is printed more than once. Excerpts from each occurrence follow.</p>';
+    var shown = focus ? focus.map(function (f) { return f.x; }).join('\n\n') : (p.x || '');
+    var pdf = focus && focus.length ? p.pdf.replace(/#page=\d+$/, '#page=' + focus[0].page) : p.pdf;
+    var paras = shown.split('\n\n');
     h += '<div style="line-height:1.75;">' + paras.map(function (t) { return '<p>' + L.esc(t) + '</p>'; }).join('') + '</div>';
-    var partial = p.x && p.x.slice(-1) === '…';
-    h += '<p style="margin:1.2rem 0;"><a href="' + p.pdf + '" target="_blank" rel="noopener"><strong>' +
+    var partial = !!focus || (shown && shown.slice(-1) === '…');
+    h += '<p style="margin:1.2rem 0;"><a href="' + L.esc(pdf) + '" target="_blank" rel="noopener"><strong>' +
          (partial ? 'Read the full passage' : 'See this passage') + ' in the Swedenborg Foundation’s free edition (PDF) →</strong></a>' +
          '<br><span style="font-size:.85em;opacity:.7;">Excerpt from the Standard Edition (electronic, 2009), provided free of charge by the Swedenborg Foundation.</span></p>';
     // neighbours
-    if (p.n) {
-      h += '<p style="font-size:.9em;"><a href="' + L.url('/meta/swedenborg/passage/?ref=' + encodeURIComponent(p.w + ' ' + (p.n - 1))) + '">← ' + L.esc(p.w + ' ' + (p.n - 1)) + '</a> · ' +
-           '<a href="' + L.url('/meta/swedenborg/passage/?ref=' + encodeURIComponent(p.w + ' ' + (p.n + 1))) + '">' + L.esc(p.w + ' ' + (p.n + 1)) + ' →</a></p>';
-    }
+    var neighbours = [];
+    if (reader.prev) neighbours.push('<a rel="prev" href="' + L.passageHref(reader.prev) + '">← ' + L.esc(reader.prev) + '</a>');
+    if (reader.next) neighbours.push('<a rel="next" href="' + L.passageHref(reader.next) + '">' + L.esc(reader.next) + ' →</a>');
+    if (neighbours.length) h += '<nav aria-label="Passage navigation">' + neighbours.join(' · ') + '</nav>';
     if (p.bible && p.bible.length) {
       h += '<h2>Bible verses in this passage</h2><p style="line-height:2;">' + p.bible.map(function (b) {
         var chName = b.k.replace(/:.*$/, '');
@@ -100,3 +106,4 @@ permalink: /meta/swedenborg/passage/
   }
 })();
 </script>
+

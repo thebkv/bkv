@@ -1,0 +1,22 @@
+name: Swedenborg review
+on:
+  pull_request:
+    paths:
+      - 'meta/swedenborg/**'
+      - 'assets/js/swedenborg-library.js'
+      - 'scripts/swedenborg/**'
+      - '.github/workflows/swedenborg-review.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reader regression tests
+        run: node scripts/swedenborg/test_reader.cjs .
+      - name: Build Jekyll site without publishing
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
