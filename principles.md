@@ -341,10 +341,6 @@ There are three kinds of evidence we can use without necessarily treating them a
 - **Scripturally established meaning:** Jacob and the taking hold of the heel, explicitly established in Genesis.
 - **Thematic association:** Luke and illumination. The traditional lexical gloss is “light-giving,” although the historical derivation of the name is generally traced to Lucanus. The recurring imagery within Luke remains significant in its own right.&#x20;
 
-  [image](https://www.google.com/s2/favicons?domain=https://www.studylight.org\&sz=32)
-
-  StudyLight.org+2
-
 
 ---
 
