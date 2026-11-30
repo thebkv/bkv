@@ -11,9 +11,10 @@ layout: null
 {%- for s in site.data.chapters.sections -%}
   {%- for b in s.section.books -%}
     {%- for c in b.chapters -%}
-      {%- if c.url and c.chapter > 0 -%}
+      {%- assign chapter_number = c.chapter | plus: 0 -%}
+      {%- if c.url and chapter_number > 0 -%}
         {%- unless first -%},{%- endunless -%}
-        {{ b.title | append: " " | append: c.chapter | jsonify }}:{"url":{{ c.url | relative_url | jsonify }},"title":{{ c.bkv_title | default: "" | jsonify }}}
+        {{ b.title | append: " " | append: chapter_number | jsonify }}:{"url":{{ c.url | relative_url | jsonify }},"title":{{ c.bkv_title | default: "" | jsonify }}}
         {%- assign first = false -%}
       {%- endif -%}
     {%- endfor -%}
