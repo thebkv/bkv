@@ -13,6 +13,16 @@ These resources are offered to assist the disciple in his own investigation of t
 
 For a truly perfect concordance, see the Bible itself.
 
+
+## BKV Research Editions
+
+Original contemporary translations of historical spiritual writings, selected readings, and independent BKV research.
+
+- [Explore the BKV Research Editions]({{ '/meta/research-editions/' | relative_url }})
+
+
+## Search Commentaries
+
 <h2 id="search-all">Search all three sources</h2>
 <form id="reference-search"
       role="search"
@@ -491,9 +501,6 @@ Search John Faulkner Potts's <em>Swedenborg Concordance</em> by subject, alterna
 </script>
 
 
-# BKV Research Editions (new translations)
 
-## BKV Research Editions (New Translations)
 
-- [RE001 — Swedenborg: On Sacred Scripture, §§1–12]({{ '/meta/research-editions/RE001/01-12/' | relative_url }})
-- 
+
