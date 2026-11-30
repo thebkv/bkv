@@ -13,3 +13,7 @@ mermaid: true
 
 exclude:
   - Slides/*.slides.md
+
+# Keeps old page addresses working after a rename (supported by GitHub Pages)
+plugins:
+  - jekyll-redirect-from
