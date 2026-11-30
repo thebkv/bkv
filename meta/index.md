@@ -19,8 +19,21 @@ For a truly perfect concordance, see the Bible itself.
 Original contemporary translations of historical spiritual writings, selected readings, and independent BKV research.
 
 
-- [P005 — The Bible Is the Best Concordance](#p005--the-bible-is-the-best-concordance)
-- 
+## RE001 — On Sacred Scripture
+
+**Emanuel Swedenborg · 1763 AD**
+
+An investigation of the divine nature of Scripture, its spiritual meaning, and the relationship between its literal and inner senses.
+
+### BKV Selected Edition
+
+- [Sections 1–12 — The Spiritual Sense of Scripture]({{ '/meta/research-editions/RE001/selected-01-12/' | relative_url }})
+
+### Complete English Translation
+
+- [Sections 1–12]({{ '/meta/research-editions/RE001/01-12/' | relative_url }})
+
+
 ---  
 
 <h2 id="search-all">Search all concordances</h2>
