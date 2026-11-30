@@ -9,18 +9,3 @@
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs";
   mermaid.initialize({ startOnLoad: true });
 </script>
-
-{% assign swed_chapter = page.chapter | plus: 0 %}
-{% if page.book and swed_chapter > 0 %}
-<!-- One quiet line at the end of BKV chapter pages, pointing to the Reference Library (Swedenborg). -->
-<script>
-document.addEventListener('DOMContentLoaded', function () {
-  var body = document.querySelector('.markdown-body') || document.querySelector('main') || document.body;
-  var p = document.createElement('p');
-  p.style.cssText = 'margin-top:2.5rem;font-size:.9em;opacity:.85;';
-  p.innerHTML = '<a href="{{ site.baseurl }}/meta/swedenborg/chapter/?c={{ page.book | downcase | replace: " ", "-" }}-{{ swed_chapter }}">Swedenborg on {{ page.book }} {{ swed_chapter }} → Reference Library</a>';
-  var hrs = body.querySelectorAll('hr'), last = hrs.length ? hrs[hrs.length - 1] : null;
-  if (last && last.parentNode === body) body.insertBefore(p, last); else body.appendChild(p);
-});
-</script>
-{% endif %}
