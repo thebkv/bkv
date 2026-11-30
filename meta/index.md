@@ -20,8 +20,7 @@ Original contemporary translations of historical spiritual writings, selected re
 
 - [Explore the BKV Research Editions]({{ '/meta/research-editions/' | relative_url }})
 
-
-## Search Commentaries
+---  
 
 <h2 id="search-all">Search all three sources</h2>
 <form id="reference-search"
