@@ -40,7 +40,28 @@ permalink: /meta/potts/entry/
     return label;
   }
 
+  // Link a Potts reference to the Swedenborg library (/meta/swedenborg/), if the passage is there.
+  var swedMap = null, currentEntry = null;
+  function swedLink(ctx, label) {
+    var r = ctx.reference || {}, M = swedMap;
+    if (!M || !r.work) return escapeHtml(label);
+    var work = M.alias[r.work] || r.work, sec = String(r.section || ''), sub = r.subsection ? String(r.subsection) : '';
+    var base = '{{ site.baseurl }}/meta/swedenborg/passage/';
+    if (M.renumbered_works.indexOf(work) >= 0) {
+      var stem = String(currentEntry.source_file || '').replace(/\.json$/, '').replace('Potts', '').replace(/[^A-Za-z]/g, '');
+      var key = stem + '-' + currentEntry.source_id + '-' + (ctx.__i + 1);
+      var id = (M.by_context || {})[key] || ((M.by_number[work] || {})[sec]);
+      if (id) return '<a href="' + base + '?id=' + encodeURIComponent(id) + '">' + escapeHtml(label) + '</a>';
+      return escapeHtml(label) + ' <span style="font-weight:normal;font-size:.8em;opacity:.7;">(numbered differently from this edition; not linked)</span>';
+    }
+    if (M.library_works.indexOf(work) < 0)
+      return escapeHtml(label) + ' <span style="font-weight:normal;font-size:.8em;opacity:.7;">(not yet in the library)</span>';
+    return '<a href="' + base + '?ref=' + encodeURIComponent(work + ' ' + sec) + (sub ? '&sub=' + encodeURIComponent(sub) : '') + '">' + escapeHtml(label) + '</a>';
+  }
+
   function renderEntry(entry) {
+    currentEntry = entry;
+    (entry.contexts || []).forEach(function (c, i) { c.__i = i; });
     document.title = (entry.term || 'Potts Entry') + ' — The Bible Key Vision';
 
     var term = entry.term || 'Potts Entry';
@@ -99,7 +120,7 @@ permalink: /meta/potts/entry/
         html += '<div style="margin:1rem 0 1.35rem;padding-bottom:1rem;border-bottom:1px solid #26344d;">';
 
         if (ref) {
-          html += '<p style="margin-bottom:.35rem;"><strong>' + escapeHtml(ref) + '</strong></p>';
+          html += '<p style="margin-bottom:.35rem;"><strong>' + swedLink(ctx, ref) + '</strong></p>';
         }
 
         if (ctx.text) {
@@ -133,7 +154,13 @@ permalink: /meta/potts/entry/
       if (!response.ok) throw new Error('HTTP ' + response.status);
       return response.json();
     })
-    .then(renderEntry)
+    .then(function (entry) {
+      // load the Swedenborg link map; if it fails, show plain references as before
+      return fetch('{{ "/meta/swedenborg/data/potts-links.json" | relative_url }}')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .catch(function () { return null; })
+        .then(function (m) { swedMap = m; renderEntry(entry); });
+    })
     .catch(function (error) {
       console.error(error);
       app.innerHTML =

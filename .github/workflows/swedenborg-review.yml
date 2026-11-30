@@ -1,0 +1,40 @@
+name: Swedenborg review
+on:
+  pull_request:
+    paths:
+      - 'meta/swedenborg/**'
+      - 'assets/js/swedenborg-library.js'
+      - 'scripts/swedenborg/**'
+      - '.github/workflows/swedenborg-review.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reader regression tests
+        run: node scripts/swedenborg/test_reader.cjs .
+      - name: Build Jekyll site without publishing
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check rendered chapter links
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          root = Path('_site')
+          links = json.loads((root / 'meta/swedenborg/bkv-chapters.json').read_text())
+          assert 'Genesis 1' in links and 'James 1' in links
+          assert all(int(key.rsplit(' ', 1)[1]) > 0 for key in links)
+          for key, entry in links.items():
+              target = root / entry['url'].removeprefix('/bkv/').lstrip('/')
+              if entry['url'].endswith('/'):
+                  target /= 'index.html'
+              assert target.is_file(), (key, str(target))
+          for route in ['meta/swedenborg', 'meta/swedenborg/chapter', 'meta/swedenborg/passage', 'meta/swedenborg/work']:
+              assert (root / route / 'index.html').is_file(), route
+          print('Rendered chapter index and all linked BKV pages verified:', len(links))
+          PY

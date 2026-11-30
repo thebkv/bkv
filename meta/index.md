@@ -47,8 +47,12 @@ For a truly perfect concordance, see the Bible itself.
       <a href="#strongs-search-section"><strong>Strong's Hebrew & Greek →</strong></a>
     </p>
 
-    <p style="margin-bottom:0;">
+    <p>
       <a href="#potts-search-section"><strong>Potts — Swedenborg Concordance →</strong></a>
+    </p>
+
+    <p style="margin-bottom:0;">
+      <a href="{{ '/meta/swedenborg/' | relative_url }}"><strong>Swedenborg's Writings — by Bible chapter →</strong></a>
     </p>
   </div>
 

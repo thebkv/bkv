@@ -1,0 +1,23 @@
+---
+permalink: /meta/swedenborg/bkv-chapters.json
+layout: null
+---
+{%- comment -%}
+  Generated at build time from _data/chapters.yaml: which Bible chapters have a BKV page.
+  Lets the Swedenborg library link to BKV chapters with no extra step when a page is added.
+{%- endcomment -%}
+{%- assign first = true -%}
+{
+{%- for s in site.data.chapters.sections -%}
+  {%- for b in s.section.books -%}
+    {%- for c in b.chapters -%}
+      {%- assign chapter_number = c.chapter | plus: 0 -%}
+      {%- if c.url and chapter_number > 0 -%}
+        {%- unless first -%},{%- endunless -%}
+        {{ b.title | append: " " | append: chapter_number | jsonify }}:{"url":{{ c.url | relative_url | jsonify }},"title":{{ c.bkv_title | default: "" | jsonify }}}
+        {%- assign first = false -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endfor -%}
+{%- endfor -%}
+}
