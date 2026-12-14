@@ -25,6 +25,8 @@ permalink: /1corinthians01/
 
 ---
 
+<img width="1672" height="941" alt="Convergence Toward the Cross" src="https://github.com/user-attachments/assets/b66ed474-b7f3-4926-bbc4-4da8c8d203e1" />
+
 ### 🔎 Interpretive Note (BKV)
 
 In the Bible Key reading:
