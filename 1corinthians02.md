@@ -1,3 +1,4 @@
+<img width="1672" height="941" alt="Writing in the Radiant Light" src="https://github.com/user-attachments/assets/e95309e3-49fd-4ad9-8b75-058ba7c38bec" />
 ---
 book: "1 Corinthians"
 chapter: 2
@@ -14,6 +15,8 @@ GUID: 7c2b2c4a-4e9d-4fd5-9c7c-4a0ea1c36ad9
 ### *The Hidden Wisdom and the Spirit Who Reveals*
 
 ---
+
+![Uploading Writing in the Radiant Light.png…]()
 
 ## **BKV–NR (Narrative Reading)**
 
