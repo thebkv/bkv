@@ -18,6 +18,8 @@ permalink: /1peter03/
 
 ---
 
+<img width="1671" height="941" alt="Hopeful Ark at Sunrise" src="https://github.com/user-attachments/assets/c5bcfaec-fd34-4cf3-b704-2f0e04e98ffe" />
+
 ## **BKV–NR — Narrative Reading**
 
 ### **I. The Subjection of the Outer to the Inner (vv 1–6)**
