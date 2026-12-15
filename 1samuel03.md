@@ -10,6 +10,10 @@ permalink: /1samuel03/
 ## 03 — THE VOICE IN THE NIGHT
 ### *Distinguishing the Voice of the Source from the Noise of the Self*  
 ⸻  
+
+<img width="1670" height="941" alt="Samuel Hears the Call" src="https://github.com/user-attachments/assets/78fe3593-6be2-4a9e-95ac-8f2e6c2b5995" />
+
+
 ## SUMMARY  
   
 **1 Samuel 3** records the decisive transition of spiritual authority from the old, failing priesthood (**Eli**) to the newly awakened prophetic faculty (**Samuel**).  
