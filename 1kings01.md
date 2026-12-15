@@ -20,7 +20,8 @@ redirect_from:
 As rightful authority grows quiet, false authority moves in. Order returns only when succession is clearly declared and publicly set in place.
 Don't fight your problems, instead practice the presence to put God in the driver's seat.
 
-<img width="1024" height="1024" alt="1 Kings World Publishing Bible Style 2" src="https://github.com/user-attachments/assets/1d0525d5-7fd0-4719-8b43-75a419dbb0b1" />
+<img width="1671" height="941" alt="Solomon’s Anointing at Gihon" src="https://github.com/user-attachments/assets/7c6c13ac-b199-40ee-b624-460082293f93" />
+
 
 
 | KJV | VBV |
