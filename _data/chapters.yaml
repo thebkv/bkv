@@ -2409,6 +2409,7 @@ sections:
         bkv_title: John’s Inquiry and the Easy Yoke for the Weary
       - chapter: 12
         bkv_title: Lord of the Sabbath and the Unpardonable Sin Exposed
+        url: /matthew12/
       - chapter: 13
         bkv_title: The Parables of the Kingdom and the Hidden Treasure
         url: /matthew13/
@@ -2433,6 +2434,7 @@ sections:
         bkv_title: The Wedding Feast, Tribute to Caesar, and the Great Commandment
       - chapter: 23
         bkv_title: Religious Hypocrisy Rebuked and the Lament Over Jerusalem
+        url: /matthew23/
       - chapter: 24
         bkv_title: "The Olivet Discourse: Signs of the End and Watchfulness"
       - chapter: 25
@@ -2586,6 +2588,7 @@ sections:
         url: /john13/
       - chapter: 14
         bkv_title: Way, Truth, and Life; Promise of the Comforter
+        url: /john14/
       - chapter: 15
         bkv_title: The True Vine, Abiding in Love, and World Hatred
       - chapter: 16
