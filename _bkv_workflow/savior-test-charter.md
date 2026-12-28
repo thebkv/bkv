@@ -42,7 +42,7 @@ Use plain, natural English. Let people act and speak. Show the disciple somethin
 
 ## Public chapter form
 
-Use the existing Jekyll root-page convention (two-digit file number, the existing permalink, book, integer chapter, title, version, focus and summary). The focus and summary must describe the actual chapter; never use them to make claims not supported by the natural reading.
+Use the existing Jekyll root-page convention (two-digit file number, the existing permalink, book, integer chapter, title, version, updated, focus and summary). Set `updated: "YYYY-MM-DD"` to the actual date of the current revision on every newly written or revised public page, including chapter 00. Update it with each substantive revision. The focus and summary must describe the actual chapter; never use them to make claims not supported by the natural reading.
 
 ```markdown
 ---
@@ -50,6 +50,7 @@ book: "Joshua"
 chapter: 1
 title: "Be Strong and of Good Courage"
 version: "1.0"
+updated: "2026-12-27"
 focus:
   - The specific inward discovery.
 summary: "The essential natural action and result."
@@ -85,6 +86,7 @@ Investigate the name of the book, what precedes and follows it, the decisive spi
 - Check the Natural Reading checksum: who acts, what happens, in what order, and what result is stated? Test your reading against the chapter's most inconvenient detail.
 - Use the review register for the book to record the natural anchors and selected Savior Tests. A format or quote check is not a substitute for this editorial review.
 - Run `python3 scripts/validate_savior_test.py --book Joshua --prefix joshua --chapters 24 --kjv /path/to/kjv_markdown_numbered` from the repo root (or with `--root` pointing to the staged root) for this book. Supply the actual local corpus; do not claim validation without it.
+- Verify the `updated` date in the YAML front matter of every new or revised page.
 - Verify chapter 00 links, the matching Joshua entries in `_data/chapters.yaml` and chapter permalinks. Leave the other book entries unchanged.
 - Preserve the existing edition in Git history. Prefer a single coherent commit for a book so that the index never points to missing pages.
 - When the user authorizes the live-site update, verify the commit and check GitHub Pages build and live links; report any checks that could not be performed. Later user corrections are part of the editorial cycle.

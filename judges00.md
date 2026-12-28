@@ -3,6 +3,7 @@ book: "Judges"
 chapter: 0
 title: "When Every Man Did What Was Right in His Own Eyes"
 version: "2.0"
+updated: "2026-12-27"
 focus:
   - Remembering the LORD after receiving the inheritance.
   - Recognizing how the disciple comes under the authority of former rulers again.
