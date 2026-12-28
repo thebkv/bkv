@@ -14,7 +14,7 @@ Snapshot: 2026-12-27, from the repository's main-branch root tree plus the Joshu
 | Numbers | 9/36 | Yes | 1–3, 5–21, 25–30, 34 | Not yet complete by file coverage |
 | Deuteronomy | 6/34 | Yes | 3–5, 7–17, 21–34 | Not yet complete by file coverage |
 | Joshua | 24/24 | Yes | None | Savior Test reviewed, 01–24; awaiting owner's live review |
-| Judges | 4/21 | Yes | 2–8, 10–18, 21 | Not yet complete by file coverage |
+| Judges | 4/21 | Yes | 2–8, 10–18, 21 | 00 revised against P000–P006; 01–21 await current Savior Test review |
 | Ruth | 4/4 | Yes | None | All chapter files present; edition not re-audited |
 | 1 Samuel | 31/31 | Yes | None | All chapter files present; edition not re-audited |
 | 2 Samuel | 1/24 | No | 2–24 | Not yet complete by file coverage |
