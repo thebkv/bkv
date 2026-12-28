@@ -2,13 +2,13 @@
 book: "Deuteronomy"
 chapter: 2
 title: "Turn Northward"
-version: "1.0"
+version: "1.1"
 focus:
-  - The completion of the wilderness experience.
-  - The recognition of what God has appointed.
-  - The distinction between what must be preserved and what must be overcome.
-  - Action under the authority of the Father.
-summary: "God ends Israel's wandering around Mount Seir and directs the people toward their inheritance, distinguishing the lands they must leave undisturbed from those they are to possess."
+  - Remembering God's provision throughout the wilderness.
+  - The passing of the former generation.
+  - Recognizing what God has appointed for the disciple.
+  - Acting under the authority of the Father.
+summary: "Moses recalls how God sustained Israel throughout the wilderness, brought its wandering to an end, and taught the people when to refrain from contention and when to exercise their authority."
 permalink: /deuteronomy02/
 ---
 
@@ -16,19 +16,19 @@ permalink: /deuteronomy02/
 
 ## 02 — TURN NORTHWARD
 
-**MSFR:** God directs Israel to leave the wilderness, forbids them to contend for certain lands, and commands them to begin possessing the land He has given them.
+**MSFR:** Moses recalls how God ended Israel's wandering, forbade them to possess certain lands, and delivered others into their hands.
 
-Israel has compassed Mount Seir long enough. God now tells Moses to turn northward.
+Moses reminds Israel that throughout forty years in the wilderness, God had been with them and they had lacked nothing.
 
-The disciple should recognize that there comes a time when he must move beyond the experiences through which he has been learning to trust God.
+The disciple may look back upon difficult periods of his own life and recognize that the Father was sustaining him long before he understood how to depend upon Him.
 
-Interestingly, God forbids Israel to take possession of the lands belonging to the descendants of Esau and Lot. He has already given those lands to them.
+The former generation passes away, and God tells Israel that they have compassed Mount Seir long enough. They must now turn northward.
 
-Within the disciple, there are faculties of his natural life that have their proper place. He need not regard everything associated with his former existence as an enemy. He must learn what to preserve, what to leave alone, and what God requires him to overcome.
+God forbids Israel to contend for the lands He has given to the descendants of Esau and Lot. Within the disciple, there are faculties of his natural life that have their proper place.
 
-When Israel reaches the land of Sihon, God gives a different command. They must now begin to possess what He has delivered into their hands.
+But when Israel reaches the land of Sihon, God commands them to begin possessing it.
 
-The disciple is learning to distinguish his own desire to exercise authority from the authority he actually receives from God.
+The disciple can now look back upon these experiences and understand how the Father has been teaching him when to refrain from acting and when to exercise the authority he has received.
 
 ## The Savior Test
 
@@ -36,4 +36,4 @@ The disciple is learning to distinguish his own desire to exercise authority fro
 >
 > John 5:19
 
-The disciple must learn from the Father when to refrain from acting and when to exercise the authority he has received.
+The disciple must remember what the Father has taught him until he learns to live as Jesus demonstrated.
