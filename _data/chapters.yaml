@@ -558,62 +558,83 @@ sections:
     summary: The Embodiment and Testing of the Inner Law
     books:
     - title: Joshua
-      subtitle: 'The Book of Conquest: The Renewal Mind Claims the Promised Inheritance'
+      subtitle: 'Beyond the Jordan: Possessing the Inheritance'
       chapters:
       - chapter: 0
         bkv_title: Beyond the Jordan
         url: /joshua00/
       - chapter: 1
-        bkv_title: The Mind Is Charged to Claim the Inheritance
+        bkv_title: "Be Strong and of Good Courage"
         url: /joshua01/
       - chapter: 2
-        bkv_title: Faith Discerns the True State of the Land
+        bkv_title: "The Scarlet Cord"
         url: /joshua02/
       - chapter: 3
-        bkv_title: The Waters Separate Before the Ark of the Covenant
+        bkv_title: "Into the Jordan"
         url: /joshua03/
       - chapter: 4
-        bkv_title: Memorial Stones Mark the Crossing
+        bkv_title: "Twelve Stones from the River"
+        url: /joshua04/
       - chapter: 5
-        bkv_title: The Circumcised Life Meets the Captain of the Lord’s Host
+        bkv_title: "The Captain with the Drawn Sword"
+        url: /joshua05/
       - chapter: 6
-        bkv_title: The Stronghold Falls Before Spiritual Praise
+        bkv_title: "The Walls of Jericho"
+        url: /joshua06/
       - chapter: 7
-        bkv_title: Hidden Devotion to the Old Life Brings Defeat
+        bkv_title: "The Hidden Thing"
+        url: /joshua07/
       - chapter: 8
-        bkv_title: The Defeat Is Transformed into Victory and the Law Is Written
+        bkv_title: "The Ambush at Ai"
+        url: /joshua08/
       - chapter: 9
-        bkv_title: The Unexamined Covenant Creates an Enduring Bond
+        bkv_title: "The Worn-Out Sandals"
+        url: /joshua09/
       - chapter: 10
-        bkv_title: The Kings of the Land Are Overcome and the Sun Stands Still
+        bkv_title: "The Day the Sun Stood Still"
+        url: /joshua10/
       - chapter: 11
-        bkv_title: The Power of the Former Order Is Completely Broken
+        bkv_title: "The Waters of Merom"
+        url: /joshua11/
       - chapter: 12
-        bkv_title: The Defeated Powers Are Recorded
+        bkv_title: "The Defeated Kings"
+        url: /joshua12/
       - chapter: 13
-        bkv_title: The Unclaimed Inheritance Is Appointed
+        bkv_title: "There Remaineth Very Much Land"
+        url: /joshua13/
       - chapter: 14
-        bkv_title: Wholehearted Faith Claims the Promised Mountain
+        bkv_title: "Give Me This Mountain"
+        url: /joshua14/
       - chapter: 15
-        bkv_title: Judah Receives Its Portion
+        bkv_title: "The Inheritance of Judah"
+        url: /joshua15/
       - chapter: 16
-        bkv_title: The Portion of Ephraim Is Assigned
+        bkv_title: "The Inheritance of Joseph"
+        url: /joshua16/
       - chapter: 17
-        bkv_title: Manasseh Receives Its Territory
+        bkv_title: "The Forest and the Iron Chariots"
+        url: /joshua17/
       - chapter: 18
-        bkv_title: The Remaining Inheritance Is Measured and Divided
+        bkv_title: "The Land Before Them"
+        url: /joshua18/
       - chapter: 19
-        bkv_title: The Final Portions Are Distributed
+        bkv_title: "The Last Inheritances"
+        url: /joshua19/
       - chapter: 20
-        bkv_title: Cities of Refuge Preserve Righteous Order
+        bkv_title: "The Cities of Refuge"
+        url: /joshua20/
       - chapter: 21
-        bkv_title: The Priestly Tribe Is Placed Throughout the Land
+        bkv_title: "Cities for the Levites"
+        url: /joshua21/
       - chapter: 22
-        bkv_title: The Witness Altar Is Misunderstood and Cleared
+        bkv_title: "The Altar by the Jordan"
+        url: /joshua22/
       - chapter: 23
-        bkv_title: The Leader Warns Against Mixture with the Former Order
+        bkv_title: "The Last Warning"
+        url: /joshua23/
       - chapter: 24
-        bkv_title: The Covenant Is Renewed at Shechem
+        bkv_title: "Choose You This Day"
+        url: /joshua24/
     - title: Judges
       subtitle: 'The Book of Cycles: The Inner Faculties Collapse and Are Rescued'
       chapters:

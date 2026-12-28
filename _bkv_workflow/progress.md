@@ -1,0 +1,80 @@
+# BKV chapter completion register
+
+Snapshot: 2026-12-27, from the repository's main-branch root tree plus the Joshua editorial batch. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+
+**Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
+
+**File coverage:** 425 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 764 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Ruth, 1 Samuel, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+
+| Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
+| --- | ---: | --- | --- | --- |
+| Genesis | 50/50 | Yes | None | All chapter files present; edition not re-audited |
+| Exodus | 30/40 | Yes | 30–39 | Not yet complete by file coverage |
+| Leviticus | 27/27 | Yes | None | Previously completed in Savior Test project; not re-audited in this pass |
+| Numbers | 9/36 | Yes | 1–3, 5–21, 25–30, 34 | Not yet complete by file coverage |
+| Deuteronomy | 6/34 | Yes | 3–5, 7–17, 21–34 | Not yet complete by file coverage |
+| Joshua | 24/24 | Yes | None | Savior Test reviewed, 01–24; awaiting owner's live review |
+| Judges | 4/21 | Yes | 2–8, 10–18, 21 | Not yet complete by file coverage |
+| Ruth | 4/4 | Yes | None | All chapter files present; edition not re-audited |
+| 1 Samuel | 31/31 | Yes | None | All chapter files present; edition not re-audited |
+| 2 Samuel | 1/24 | No | 2–24 | Not yet complete by file coverage |
+| 1 Kings | 2/22 | No | 2–17, 19–22 | Not yet complete by file coverage |
+| 2 Kings | 0/25 | No | 1–25 | Not yet complete by file coverage |
+| 1 Chronicles | 0/29 | No | 1–29 | Not yet complete by file coverage |
+| 2 Chronicles | 1/36 | No | 1–7, 9–36 | Not yet complete by file coverage |
+| Ezra | 3/10 | No | 4–10 | Not yet complete by file coverage |
+| Nehemiah | 0/13 | No | 1–13 | Not yet complete by file coverage |
+| Esther | 10/10 | Yes | None | All chapter files present; edition not re-audited |
+| Job | 3/42 | No | 4–42 | Not yet complete by file coverage |
+| Psalms | 10/150 | No | 1–11, 13–22, 24–72, 74–81, 83–86, 88–90, 92–94, 96–117, 120–146, 148–150 | Not yet complete by file coverage |
+| Proverbs | 4/31 | No | 2, 4–12, 15–31 | Not yet complete by file coverage |
+| Ecclesiastes | 2/12 | No | 3–12 | Not yet complete by file coverage |
+| Song of Solomon | 1/8 | No | 1–6, 8 | Not yet complete by file coverage |
+| Isaiah | 16/66 | Yes | 10–12, 14–23, 25–27, 30, 32–34, 36–52, 54–66 | Not yet complete by file coverage |
+| Jeremiah | 0/52 | No | 1–52 | Not yet complete by file coverage |
+| Lamentations | 5/5 | Yes | None | All chapter files present; edition not re-audited |
+| Ezekiel | 4/48 | No | 2–11, 14–36, 38–48 | Not yet complete by file coverage |
+| Daniel | 12/12 | Yes | None | All chapter files present; edition not re-audited |
+| Hosea | 14/14 | No | None | All chapter files present; edition not re-audited |
+| Joel | 3/3 | Yes | None | All chapter files present; edition not re-audited |
+| Amos | 9/9 | Yes | None | All chapter files present; edition not re-audited |
+| Obadiah | 1/1 | No | None | All chapter files present; edition not re-audited |
+| Jonah | 4/4 | Yes | None | All chapter files present; edition not re-audited |
+| Micah | 0/7 | No | 1–7 | Not yet complete by file coverage |
+| Nahum | 1/3 | Yes | 2–3 | Not yet complete by file coverage |
+| Habakkuk | 0/3 | No | 1–3 | Not yet complete by file coverage |
+| Zephaniah | 0/3 | No | 1–3 | Not yet complete by file coverage |
+| Haggai | 2/2 | Yes | None | All chapter files present; edition not re-audited |
+| Zechariah | 0/14 | No | 1–14 | Not yet complete by file coverage |
+| Malachi | 0/4 | No | 1–4 | Not yet complete by file coverage |
+| Matthew | 15/28 | Yes | 11, 14–15, 17–22, 24–25, 27–28 | Not yet complete by file coverage |
+| Mark | 3/16 | No | 3, 5–16 | Not yet complete by file coverage |
+| Luke | 12/24 | Yes | 8–16, 18–20 | Not yet complete by file coverage |
+| John | 7/21 | No | 5–12, 15, 17–21 | Not yet complete by file coverage |
+| Acts | 20/28 | No | 21–28 | Not yet complete by file coverage |
+| Romans | 7/16 | Yes | 4–6, 10, 12–16 | Not yet complete by file coverage |
+| 1 Corinthians | 16/16 | Yes | None | All chapter files present; edition not re-audited |
+| 2 Corinthians | 0/13 | No | 1–13 | Not yet complete by file coverage |
+| Galatians | 6/6 | Yes | None | All chapter files present; edition not re-audited |
+| Ephesians | 1/6 | Yes | 2–6 | Not yet complete by file coverage |
+| Philippians | 4/4 | Yes | None | All chapter files present; edition not re-audited |
+| Colossians | 0/4 | No | 1–4 | Not yet complete by file coverage |
+| 1 Thessalonians | 1/5 | No | 2–5 | Not yet complete by file coverage |
+| 2 Thessalonians | 0/3 | No | 1–3 | Not yet complete by file coverage |
+| 1 Timothy | 6/6 | Yes | None | All chapter files present; edition not re-audited |
+| 2 Timothy | 0/4 | Yes | 1–4 | Not yet complete by file coverage |
+| Titus | 0/3 | No | 1–3 | Not yet complete by file coverage |
+| Philemon | 0/1 | No | 1 | Not yet complete by file coverage |
+| Hebrews | 6/13 | Yes | 5, 7–8, 10–13 | Not yet complete by file coverage |
+| James | 4/5 | No | 5 | Not yet complete by file coverage |
+| 1 Peter | 1/5 | Yes | 1–2, 4–5 | Not yet complete by file coverage |
+| 2 Peter | 0/3 | No | 1–3 | Not yet complete by file coverage |
+| 1 John | 0/5 | No | 1–5 | Not yet complete by file coverage |
+| 2 John | 0/1 | No | 1 | Not yet complete by file coverage |
+| 3 John | 0/1 | No | 1 | Not yet complete by file coverage |
+| Jude | 1/1 | No | None | All chapter files present; edition not re-audited |
+| Revelation | 22/22 | Yes | None | All chapter files present; edition not re-audited |
+
+## Method for updates
+
+For each completed batch, check the actual branch tree, the chapter index links, and the public chapter content. Record whether pages are legacy, VBV, current Savior Test, pending review, or approved by the owner. Do not infer editorial approval from a file's presence. Continue to track incomplete books separately from pages already drafted elsewhere.

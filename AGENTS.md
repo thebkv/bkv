@@ -1,0 +1,18 @@
+# BKV Site editorial instructions
+
+This repository is the public Bible Key Vision site. Write for the disciple who seeks the kingdom of God within himself and wants to live as Jesus taught.
+
+Before writing or revising BKV chapters:
+
+1. Read [principles.md](principles.md), starting with P000, The Savior Test. Read the [editorial charter](_bkv_workflow/savior-test-charter.md).
+2. Read the book's chapter 00, existing research and existing chapter pages. Preserve discoveries already established in BKV. Distinguish current public pages, historical drafts, working glosses and confirmed findings.
+3. Consult the KJV directly, including the surrounding verses and the relevant teachings or demonstrations of Jesus. Follow the current charter rather than the older VBV template when producing Savior Test chapters.
+4. Begin the interpretation with Jesus and work backward. Establish the natural reading, the essential action and its result, then the corresponding experience within the disciple. Never attach an unrelated quotation simply to meet the format.
+5. Write a concise chapter with a natural, concrete adventure title, front matter consistent with the site, and the exact heading `## The Savior Test` before the verified KJV quotation and explanation.
+6. Maintain chapter 00 (book-level function, linked chapter order, and useful contextual glosses where established), `_data/chapters.yaml` (matching titles and working URLs) and the [completion register](_bkv_workflow/progress.md). Only claim chapters complete in the requested format when they have actually been checked.
+7. Validate the KJV quotations, headings, metadata, page URLs, chapter index and ordinary reading. See [validation instructions](_bkv_workflow/savior-test-charter.md#publishing-and-validation).
+8. Do not rewrite unrelated public pages or silently change existing approved interpretations. Preserve history. Publish to the site's branch only when the user has authorized publication; otherwise prepare the changes for review. Joshua 00–24 is authorized for publication and subsequent review on the site.
+
+Avoid em dashes in prose, the words quiet/quietly, abstract agency, meta-commentary about what a text is doing, aphoristic contrasts, fragments, artificial hooks, and jargon. Keep subjects and verbs direct. Use KJV. Use names and meanings as clues, not as automatic substitutions.
+
+The user has final editorial authority. Record later corrections in the relevant chapter and, when they establish a generalizable rule, in the charter or principles as appropriate.
