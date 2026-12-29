@@ -636,57 +636,74 @@ sections:
         bkv_title: "Choose You This Day"
         url: /joshua24/
     - title: Judges
-      subtitle: 'The Book of Cycles: The Inner Faculties Collapse and Are Rescued'
+      subtitle: 'Learning to See and Judge Within the Inheritance'
       chapters:
       - chapter: 0
         bkv_title: "When Every Man Did What Was Right in His Own Eyes"
         url: /judges00/
       - chapter: 1
-        bkv_title: Incomplete Conquest Leaves Seedbed for Compromise
+        bkv_title: "The Remaining Inhabitants"
         url: /judges01/
       - chapter: 2
-        bkv_title: The Pattern of Departure, Oppression, and Deliverance Begins
+        bkv_title: "The Generation That Forgot"
+        url: /judges02/
       - chapter: 3
-        bkv_title: Early Deliverers Are Raised Against Oppression
+        bkv_title: "The First Deliverers"
+        url: /judges03/
       - chapter: 4
-        bkv_title: Prophetic Discernment Awakens Leadership
+        bkv_title: "Deborah and Barak"
+        url: /judges04/
       - chapter: 5
-        bkv_title: The Song of Deliverance Sings the Victory
+        bkv_title: "The Song of Deborah"
+        url: /judges05/
       - chapter: 6
-        bkv_title: Weakness Is Called into Courage
+        bkv_title: "Let Baal Plead"
+        url: /judges06/
       - chapter: 7
-        bkv_title: The Few Are Sifted for Victory
+        bkv_title: "Too Many People"
+        url: /judges07/
       - chapter: 8
-        bkv_title: Victory Is Secured but Compromise Sows Seeds of Decay
+        bkv_title: "Who Shall Rule?"
+        url: /judges08/
       - chapter: 9
-        bkv_title: Self-Appointed Authority Destroys Its Own House
+        bkv_title: "The Bramble King"
         url: /judges09/
       - chapter: 10
-        bkv_title: False Gods Fail and Repentance Turns Back to God
+        bkv_title: "The Gods Ye Have Chosen"
+        url: /judges10/
       - chapter: 11
-        bkv_title: An Outcast Is Called to Lead
+        bkv_title: "The Rejected Son"
+        url: /judges11/
       - chapter: 12
-        bkv_title: Internal Strife Weakens the Tribes
+        bkv_title: "At the Passages of Jordan"
+        url: /judges12/
       - chapter: 13
-        bkv_title: A Consecrated Deliverer Is Promised
+        bkv_title: "A Child Consecrated to God"
+        url: /judges13/
       - chapter: 14
-        bkv_title: Unruled Desire Entangles Great Strength
+        bkv_title: "For She Pleaseth Me Well"
+        url: /judges14/
       - chapter: 15
-        bkv_title: Single-Handed Might Fights the Enemy
+        bkv_title: "The Rulers Over Us"
+        url: /judges15/
       - chapter: 16
-        bkv_title: The Secret of Strength Is Betrayed and Restored in Death
+        bkv_title: "He Wist Not That the LORD Was Departed"
+        url: /judges16/
       - chapter: 17
-        bkv_title: Private Religion Creates Its Own Worship
+        bkv_title: "A Priest of His Own"
+        url: /judges17/
       - chapter: 18
-        bkv_title: Self-Sought Inheritance Seizes Misdirected Religion
+        bkv_title: "The Inheritance of Dan"
+        url: /judges18/
       - chapter: 19
-        bkv_title: Moral Collapse Awakes Universal Horror
+        bkv_title: "In the House of Israel"
         url: /judges19/
       - chapter: 20
-        bkv_title: Internal War Consumes the Brotherhood
+        bkv_title: "Benjamin My Brother"
         url: /judges20/
       - chapter: 21
-        bkv_title: Desperate Measures Seek to Repair the Fracture
+        bkv_title: "Right in His Own Eyes"
+        url: /judges21/
     - title: Ruth
       subtitle: 'The Book of Redemption: Devotion and the Kinsman-Redeemer'
       chapters:

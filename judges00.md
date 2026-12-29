@@ -2,12 +2,13 @@
 book: "Judges"
 chapter: 0
 title: "When Every Man Did What Was Right in His Own Eyes"
-version: "2.0"
-updated: "2026-12-27"
+version: "2.1"
+updated: "2026-12-28"
 focus:
   - Remembering the LORD after receiving the inheritance.
   - Recognizing how the disciple comes under the authority of former rulers again.
   - Receiving deliverance from God and learning to remain under His government.
+  - Discerning the inheritance through the eyes of the Father rather than one's own.
 summary: "After the death of Joshua, Israel repeatedly forsakes God, comes into bondage and is delivered by judges whom God raises up. The book ends with Israel doing what seems right in its own eyes."
 permalink: /judges00/
 ---
@@ -26,7 +27,23 @@ The disciple may have experienced the presence of God and been delivered from th
 
 The LORD repeatedly raises up judges to deliver Israel from its enemies. Each time the Israelites experience something of the salvation of God. Yet after the death of a judge, the people return to their former ways, and often their condition becomes worse.
 
-**Judges is about the disciple's experience of returning to bondage after having known deliverance, and God's work of restoring him.** Through these experiences the disciple can learn that he needs the Father to govern his life continually.
+**Judges is about the disciple who has received an inheritance from God and must learn to see it and live within it according to the judgment of the Father.** God repeatedly delivers Israel, yet the Israelites return to the things they formerly served. The disciple may even come to desire the familiar conditions of bondage.
+
+## The Inheritance
+
+Moses warns Israel before they cross the Jordan:
+
+> Ye shall not do after all the things that we do here this day, every man whatsoever is right in his own eyes.
+>
+> Deuteronomy 12:8
+
+He explains that Israel has not yet come to the rest and inheritance the LORD is giving them (12:9). The last chapter of Numbers established that each tribe must keep its own inheritance, while all the tribes belong to the same Israel (Numbers 36:7–9). Each has its own portion; no portion should be absorbed into another.
+
+The Hebrew noun *nachalah* (נַחֲלָה; Paleo-Hebrew 𐤍𐤇𐤋𐤄, H5159) occurs 131 times in 105 verses from Genesis through the end of Judges. The first use concerns an inheritance in the father's house (Genesis 31:14). After Israel crosses the Red Sea, Moses describes the destination as the mountain of the LORD's inheritance, the place He has made for Himself to dwell in (Exodus 15:17). God tells Aaron, "I am thy part and thine inheritance" (Numbers 18:20), and Moses calls Israel God's own inheritance (Deuteronomy 4:20; 32:9).
+
+The disciple receives his portion from the Father, and the Father takes the disciple as His own. The words of the father to his elder son in Luke 15:31 are particularly revealing: "Son, thou art ever with me, and all that I have is thine." The son has lived in the father's house but speaks as though he were merely a servant. He fails to recognize what he already has.
+
+Joshua sends every man to his inheritance at the end of his life (Joshua 24:28). In Judges 2:6 the people go there to possess the land. At the end of Judges (21:24–25), they return to that same inheritance, but every man does what is right in his own eyes. God has given the disciple the kingdom, yet he may continue to value the things of Egypt and judge the new life according to the old understanding.
 
 ## The Judges
 
@@ -59,6 +76,16 @@ Judges 2:19 explicitly tells us that, after the death of the judge, the Israelit
 
 The experiences vary. In Judges 10, God asks Israel to seek deliverance from the very gods they have chosen. The people then put away their strange gods and serve the LORD. In Judges 13, God announces the birth of Samson, who will begin to deliver Israel, though we have not been told that the people cried to Him on that occasion.
 
+## The Eyes
+
+In Numbers 16:13–14, Dathan and Abiram call Egypt a land flowing with milk and honey, complain that they have not received an inheritance and ask Moses whether he will put out the eyes of the men. They have begun to regard the country of their bondage as the desirable land. Stephen later says that the Israelites "in their hearts turned back again into Egypt" (Acts 7:39).
+
+Throughout Judges, the Israelites do evil in the sight of the LORD. The Hebrew word for sight in these passages is the word for eye (*ayin*, H5869). When the people repent in Judges 10:15, they ask the LORD to do whatsoever seems good in His eyes. In Judges 14:3, Samson asks for a woman because she pleases him well; the Hebrew conveys that she is right in his eyes. This uses the same root for right and the same word for eyes as the final verse of Judges.
+
+Samson belongs to Dan, whose name is associated with God's judgment (Genesis 30:6). His name is associated with the sun. He has experienced the Spirit of the LORD, but he fails to recognize that the LORD has departed from him (16:20). Only afterward do the Philistines put out his eyes. When he finally asks God for strength again, he recognizes his dependence upon God, although he still desires vengeance for his eyes. Dan later seeks an inheritance and establishes its own worship while God's house stands in Shiloh (18:1, 31).
+
+Jesus speaks of the single eye and the evil eye in Matthew 6:22–23, between His teachings about the heart and serving two masters. Paul explicitly connects enlightened eyes with knowing God's inheritance in the saints (Ephesians 1:18), and the inheritance of the saints in light with deliverance from darkness and entrance into the kingdom (Colossians 1:12–13). These are important clues to the inward meaning of the eye.
+
 ## The Savior Test
 
 Jesus describes a remarkable experience:
@@ -76,6 +103,12 @@ The disciple needs to learn how a man who has been delivered can remain in the l
 > John 5:30
 
 The book begins with Israel asking God what to do. It ends with every man doing that which is right in his own eyes (Judges 21:25). Jesus judges according to what He receives from the Father. This is the kind of judgment the disciple must learn.
+
+> For judgment I am come into this world, that they which see not might see; and that they which see might be made blind.
+>
+> John 9:39
+
+Jesus opens the eyes of a man born blind and tells those who claim to see that their sin remains (John 9:41). The disciple must recognize how much he still judges through his own eyes. Physical blindness itself is no evidence of personal sin, as Jesus makes clear in this same account (John 9:3).
 
 ## Book Glosses
 
@@ -97,6 +130,14 @@ These are contextual BKV glosses. The name associations are clues from Scripture
 | Jordan | The descending river; a boundary and passage (3:28; 12:5–6) | The current of human thought which the disciple formerly followed. The function of each crossing must be examined in its own account. See Joshua 3. |
 | Ephod | Gideon makes an ephod after his victory; Micah makes one for his house (8:27; 17:5) | Something associated with the worship of God which the disciple may employ according to his own desires and even begin to worship. |
 | Shiloh | The place of the house of God (18:31) | The place within the disciple where he has already learned to seek God, even while other aspects of himself begin to devise their own ways of worship. |
+| Inheritance (*nachalah*) | An allotted possession; the LORD gives the land to Israel, gives Himself as Aaron's inheritance, and calls Israel His inheritance (Numbers 18:20; Deuteronomy 4:20) | The God-given portion of the kingdom which the disciple receives, possesses and inhabits, where the Father comes to dwell. At its fullest, the disciple belongs to God and receives God Himself. |
+| Eye / sight | The faculty by which a man sees and judges; right in one's own eyes (14:3; 21:25) | The disciple's capacity to perceive and discern what is good. He may judge by his own understanding or receive light from the Father. |
+| Blindness | Samson fails to perceive the LORD's departure before losing his physical sight (16:20–21) | In this narrative, the inability to recognize one's actual spiritual condition before God. Compare John 9:39–41. Physical disability is not evidence of spiritual error. |
+| Dan | God hath judged me (Genesis 30:6); the tribe struggles to occupy its inheritance (1:34; 18:1) | The disciple's capacity for judgment, which he must learn to exercise according to God rather than trust appearances. A working gloss to test across Dan's history. |
+| Abimelech | My father is king (H40); accepts rule after his father Gideon refused it (8:23, 31; 9) | The desire to rule over the other parts of oneself rather than allow God to govern them. |
+| Bramble | The tree that accepts the crown when fruitful trees refuse it (9:14–15) | The rule the disciple accepts for the protection it offers in place of the fruitfulness God has given him. Compare Matthew 7:16. |
+| Delilah | Receives Samson's heart and betrays the secret of his consecration (16:4–20) | An attachment to something in the world to which the disciple gives what ought to remain consecrated to God. |
+| En-hakkore | Fountain of the caller (H5875); God gives water in answer to Samson's cry (15:18–19) | The life the disciple receives when he recognizes his dependence upon God and calls upon Him. |
 
 ### The Six Extended Accounts
 
@@ -132,7 +173,7 @@ Abimelech (Judges 9) stands apart from these twelve. The men of Shechem make him
 
 ## The Last Five Chapters
 
-In the final chapters of Judges we encounter something different from the repeated accounts of deliverance. Micah establishes his own worship in his house. The Danites appropriate it for a tribe. The Israelites then discover wickedness within Israel itself, and the tribes turn against one another. In their efforts to preserve Benjamin, they make further decisions with terrible consequences.
+In the final chapters of Judges we encounter something different from the repeated accounts of deliverance. Micah establishes his own worship in his house. The Danites appropriate it for a tribe. The Israelites then discover wickedness within Israel itself, and the tribes turn against one another. In their efforts to preserve Benjamin, they make further decisions with terrible consequences. Numbers 36 ends with a command to preserve each tribe's inheritance; Judges 21 ends with the Israelites nearly losing one of those tribes as they try to maintain their own oaths.
 
 Consider how the book ends. Joshua concludes with every man going to his inheritance (Joshua 24:28). Judges 21:24 again tells us that every man goes to his inheritance, but the very next verse says:
 
@@ -142,71 +183,71 @@ Consider how the book ends. Joshua concludes with every man going to his inherit
 
 God has given the disciple his inheritance. He can still try to govern it, and even devise ways of worshipping God, according to what he believes to be good in his own eyes. When Israel later asks Samuel for a king, God tells Samuel that the people have rejected Him, that He should not reign over them (1 Samuel 8:7).
 
-The book of Ruth takes place in the days when the judges ruled (Ruth 1:1), and through the family of Ruth and Boaz we arrive at the genealogy of David (Ruth 4:17–22). We will need to remember the question of God's government as we continue into Ruth and the books of Samuel.
+The book of Ruth takes place in the days when the judges ruled (Ruth 1:1). There we encounter the inheritance in connection with redemption (Ruth 4:5–10), and through the family of Ruth and Boaz we arrive at the genealogy of David (Ruth 4:17–22).
 
 ---
 
 # JUDGES — CHAPTERS
 
 ### [01 — THE REMAINING INHABITANTS]({{ '/judges01/' | relative_url }})
-After Joshua dies, the tribes continue taking possession of the land, but allow many of its former inhabitants to remain.
+After Joshua dies, the tribes begin to possess more of the land under the LORD's direction, yet many former inhabitants remain and Israel makes some of them pay tribute.
 
-### 02 — THE GENERATION THAT FORGOT
-The LORD warns Israel at Bochim. A generation arises that does not know what God did for its fathers, and the recurring deliverances begin.
+### [02 — THE GENERATION THAT FORGOT]({{ '/judges02/' | relative_url }})
+Israel disobeys the LORD, forsakes Him after the generation that knew His works dies, and repeatedly returns to the gods of the surrounding peoples after God delivers it.
 
-### 03 — THE FIRST DELIVERERS
-The LORD raises Othniel and Ehud to deliver Israel; Shamgar also delivers them.
+### [03 — THE FIRST DELIVERERS]({{ '/judges03/' | relative_url }})
+Israel serves other gods and falls under foreign rulers; when Israel cries to the LORD, He raises Othniel and Ehud to deliver them. Shamgar also delivers Israel.
 
-### 04 — DEBORAH AND BARAK
-Deborah receives and communicates the word of God, Barak responds, and the LORD delivers Israel from Jabin's oppression.
+### [04 — DEBORAH AND BARAK]({{ '/judges04/' | relative_url }})
+Deborah communicates the LORD's command to Barak and accompanies him; the LORD overcomes Sisera, and the promised honour goes to a woman.
 
-### 05 — THE SONG OF DEBORAH
-Deborah and Barak sing of God's deliverance and remember who willingly offered themselves and who remained apart.
+### [05 — THE SONG OF DEBORAH]({{ '/judges05/' | relative_url }})
+Deborah and Barak praise the LORD for Israel's deliverance, remembering those who willingly joined the work and those who remained behind; the land has rest.
 
-### 06 — LET BAAL PLEAD
-God calls Gideon, who considers himself the least in his father's house, and tells him to throw down his father's altar of Baal.
+### [06 — LET BAAL PLEAD]({{ '/judges06/' | relative_url }})
+God calls Gideon out of hiding, assures him of His presence, and has him tear down his father's altar of Baal before the struggle with Midian.
 
-### 07 — TOO MANY PEOPLE
-God reduces the number of Gideon's men so that Israel cannot say that its own hand saved it.
+### [07 — TOO MANY PEOPLE]({{ '/judges07/' | relative_url }})
+The LORD reduces Gideon's company so Israel cannot claim to have saved itself, strengthens Gideon's faith, and delivers Midian into his hand.
 
-### 08 — WHO SHALL RULE?
-Gideon tells Israel that the LORD shall rule over them, but his ephod becomes a snare.
+### [08 — WHO SHALL RULE?]({{ '/judges08/' | relative_url }})
+Gideon completes the deliverance from Midian, refuses hereditary rule, but makes an ephod from the spoils which becomes a snare to him and his house.
 
 ### [09 — THE BRAMBLE KING]({{ '/judges09/' | relative_url }})
-Abimelech seeks to reign over those who helped him destroy his own brethren. Jotham tells the parable of the trees.
+Abimelech destroys his brethren and becomes king at Shechem; Jotham warns the people through the parable of the trees, and God eventually brings their wickedness upon them.
 
-### 10 — THE GODS YE HAVE CHOSEN
-After Tola and Jair, Israel returns to other gods. In its distress, it must put away the gods it has been serving.
+### [10 — THE GODS YE HAVE CHOSEN]({{ '/judges10/' | relative_url }})
+After Tola and Jair judge Israel, Israel serves many gods and falls into distress; the LORD confronts the people with their choice, and they put away the strange gods and serve Him.
 
-### 11 — THE REJECTED SON
-The rejected Jephthah is called back to lead Gilead. The LORD delivers him, but his own vow brings sorrow upon his house.
+### [11 — THE REJECTED SON]({{ '/judges11/' | relative_url }})
+Jephthah is expelled from his father's house, called back to defend Gilead, receives the Spirit of the LORD and prevails; his own vow brings sorrow to his only child.
 
-### 12 — AT THE PASSAGES OF JORDAN
-Conflict breaks out between the men of Gilead and Ephraim. Ibzan, Elon and Abdon subsequently judge Israel.
+### [12 — AT THE PASSAGES OF JORDAN]({{ '/judges12/' | relative_url }})
+Ephraim challenges Jephthah after his victory, and conflict between Israelites reaches the passages of Jordan; Ibzan, Elon and Abdon later judge Israel.
 
-### 13 — A CHILD CONSECRATED TO GOD
-An angel of the LORD announces that Samson will be born and begin to deliver Israel.
+### [13 — A CHILD CONSECRATED TO GOD]({{ '/judges13/' | relative_url }})
+God promises a son to Manoah and his barren wife, appoints him as a Nazarite who will begin to deliver Israel, and the Spirit of the LORD begins to move him.
 
-### 14 — FOR SHE PLEASETH ME WELL
-Samson desires a Philistine woman, and his parents do not understand that the LORD seeks an occasion against the Philistines.
+### [14 — FOR SHE PLEASETH ME WELL]({{ '/judges14/' | relative_url }})
+Samson desires a Philistine woman, receives strength from the Spirit of the LORD, and becomes entangled in a dispute through his marriage and riddle.
 
-### 15 — THE LORD GAVE DELIVERANCE
-Samson receives strength from the Spirit of the LORD and calls upon God again when he is in need.
+### [15 — THE RULERS OVER US]({{ '/judges15/' | relative_url }})
+Judah accepts Philistine rule and hands Samson over to them, but the Spirit of the LORD delivers him; when Samson is thirsty, God gives him water.
 
-### 16 — HE WIST NOT THAT THE LORD WAS DEPARTED
-Samson reveals the secret of his consecration, loses his strength and finally turns to the LORD again.
+### [16 — HE WIST NOT THAT THE LORD WAS DEPARTED]({{ '/judges16/' | relative_url }})
+Samson gives Delilah the secret of his consecration, loses his strength without knowing the LORD has departed, is blinded and imprisoned, and calls upon God once more.
 
-### 17 — A PRIEST OF HIS OWN
-Micah makes his own objects of worship and believes God will bless him because he has acquired a Levite for his priest.
+### [17 — A PRIEST OF HIS OWN]({{ '/judges17/' | relative_url }})
+Micah and his mother dedicate silver to make images, Micah establishes his own worship and appoints a Levite as his priest, and he expects the LORD to bless him.
 
-### 18 — THE INHERITANCE OF DAN
-The Danites seek land of their own and appropriate Micah's priest and images for themselves.
+### [18 — THE INHERITANCE OF DAN]({{ '/judges18/' | relative_url }})
+Dan seeks a place to inhabit, takes Micah's images and persuades his priest to accompany them, and settles at Laish with its own worship while God's house remains at Shiloh.
 
 ### [19 — IN THE HOUSE OF ISRAEL]({{ '/judges19/' | relative_url }})
-A Levite seeks lodging among his own people, where he encounters wickedness that Israel has not previously witnessed.
+A Levite refuses to lodge among strangers and seeks shelter in Gibeah of Benjamin, where his concubine suffers fatal abuse; Israel is confronted with the wickedness within its own borders.
 
 ### [20 — BENJAMIN MY BROTHER]({{ '/judges20/' | relative_url }})
-Benjamin refuses to surrender the offenders, and the other tribes go up against their brother. Israel eventually asks the LORD whether they should continue or cease.
+Benjamin refuses to give up the offenders in Gibeah, the tribes turn against one another, and after defeats Israel fasts before God and receives His promise of deliverance.
 
-### 21 — RIGHT IN HIS OWN EYES
-The Israelites grieve at the prospect of losing a tribe and attempt to repair the consequences of their own oaths. Every man returns to his inheritance.
+### [21 — RIGHT IN HIS OWN EYES]({{ '/judges21/' | relative_url }})
+Israel grieves over the threatened loss of Benjamin and seeks to preserve the tribe despite its own oaths; every man returns to his inheritance, doing what is right in his own eyes.
