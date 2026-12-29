@@ -823,57 +823,83 @@ sections:
         bkv_title: The Last Stand on Gilboa
         url: /1samuel31/
     - title: 2 Samuel
-      subtitle: 'The Book of the Kingdom Established: The Davidic Order and Its Consolidation'
+      subtitle: 'The House of the Beloved'
       chapters:
+      - chapter: 0
+        bkv_title: "The House of the Beloved"
+        url: /2samuel00/
       - chapter: 1
-        bkv_title: Tell It Not in Gath
+        bkv_title: "Tell It Not in Gath"
         url: /2samuel01/
       - chapter: 2
-        bkv_title: David Is Anointed Over Judah While Civil War Begins
+        bkv_title: "Whither Shall I Go?"
+        url: /2samuel02/
       - chapter: 3
-        bkv_title: The Kingdom Strengthens as the Former House Weakens
+        bkv_title: "Weak, Though Anointed"
+        url: /2samuel03/
       - chapter: 4
-        bkv_title: Treacherous Violence Is Rejected by the King
+        bkv_title: "The LORD Hath Redeemed My Soul"
+        url: /2samuel04/
       - chapter: 5
-        bkv_title: All Tribes Anoint David King in Jerusalem
+        bkv_title: "The Sound of a Going"
+        url: /2samuel05/
       - chapter: 6
-        bkv_title: The Ark Enters Jerusalem with Sacred Joy
+        bkv_title: "Before the LORD"
+        url: /2samuel06/
       - chapter: 7
-        bkv_title: The Everlasting Covenant Is Promised to David’s House
+        bkv_title: "I Will Build Thee an House"
+        url: /2samuel07/
       - chapter: 8
-        bkv_title: The Kingdom Expands and Boundaries Are Secured
+        bkv_title: "Dedicated unto the LORD"
+        url: /2samuel08/
       - chapter: 9
-        bkv_title: Covenant Mercy Is Shown to the House of Saul
+        bkv_title: "At the King's Table"
+        url: /2samuel09/
       - chapter: 10
-        bkv_title: Insulted Kindness Leads to Total Victory
+        bkv_title: "The Comforters"
+        url: /2samuel10/
       - chapter: 11
-        bkv_title: Unwatched Desire Leads to Adultery and Murder
+        bkv_title: "At the Eveningtide"
+        url: /2samuel11/
       - chapter: 12
-        bkv_title: The Prophetic Word Exposes the Sin and Pronounces Judgment
+        bkv_title: "Thou Art the Man"
+        url: /2samuel12/
       - chapter: 13
-        bkv_title: Uncontrolled Lust and Revenge Fracture the Royal Family
+        bkv_title: "He Would Not Hearken"
+        url: /2samuel13/
       - chapter: 14
-        bkv_title: The Banishment of Absalom Ends in False Reconciliation
+        bkv_title: "Let Me See the King's Face"
+        url: /2samuel14/
       - chapter: 15
-        bkv_title: Rebellion Steals the Hearts of the People
+        bkv_title: "The Hearts of Israel"
+        url: /2samuel15/
       - chapter: 16
-        bkv_title: The King Flees Under Curses and Humiliation
+        bkv_title: "Let Him Curse"
+        url: /2samuel16/
       - chapter: 17
-        bkv_title: Wisdom Overturns the Counsel of Treason
+        bkv_title: "By the Morning Light"
+        url: /2samuel17/
       - chapter: 18
-        bkv_title: The Rebel Son Falls and the King Weeps
+        bkv_title: "Is the Young Man Safe?"
+        url: /2samuel18/
       - chapter: 19
-        bkv_title: The King Returns and Restores the Kingdom
+        bkv_title: "Let Him Take All"
+        url: /2samuel19/
       - chapter: 20
-        bkv_title: A Second Rebellion Is Quickly Put Down
+        bkv_title: "The Inheritance of the LORD"
+        url: /2samuel20/
       - chapter: 21
-        bkv_title: Inherited Guilt Is Resolved and Giants Are Slain
+        bkv_title: "The Light of Israel"
+        url: /2samuel21/
       - chapter: 22
-        bkv_title: The King Sings of Divine Deliverance and Strength
+        bkv_title: "Thou Art My Lamp"
+        url: /2samuel22/
       - chapter: 23
-        bkv_title: The Last Words of David and His Mighty Men
+        bkv_title: "The Light of the Morning"
+        url: /2samuel23/
       - chapter: 24
-        bkv_title: The Numbering of the People Brings Judgment and Ransom
+        bkv_title: "These Sheep, What Have They Done?"
+        url: /2samuel24/
     - title: 1 Kings
       subtitle: 'The Book of Splendor and Division: From Solomon''s Temple to Israel''s
         Fracture'

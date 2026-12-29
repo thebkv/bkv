@@ -1,12 +1,14 @@
 # BKV chapter completion register
 
-Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judges functional re-review. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
 **Judges:** 00–21 revised using the clarified functional method: separate the natural-reading checksum from the inward MSFR; account for decisive details and test through Jesus. Added the before-dawn illumination research. Title index and links aligned; owner review remains open.
 
-**File coverage:** 442 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 747 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**2 Samuel:** chapter 00 plus 01–24 written or revised in the functional Savior Test form. The overview connects the progression of anointing, judgment, the light of the morning and the house God builds; chapter titles and URLs aligned. Owner review remains open.
+
+**File coverage:** 465 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 724 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -19,7 +21,7 @@ Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judge
 | Judges | 21/21 | Yes | None | Functional Savior Test re-review, 00–21; awaiting owner's live review |
 | Ruth | 4/4 | Yes | None | All chapter files present; edition not re-audited |
 | 1 Samuel | 31/31 | Yes | None | All chapter files present; edition not re-audited |
-| 2 Samuel | 1/24 | No | 2–24 | Not yet complete by file coverage |
+| 2 Samuel | 24/24 | Yes | None | Functional Savior Test reviewed, 00–24; awaiting owner's live review |
 | 1 Kings | 2/22 | No | 2–17, 19–22 | Not yet complete by file coverage |
 | 2 Kings | 0/25 | No | 1–25 | Not yet complete by file coverage |
 | 1 Chronicles | 0/29 | No | 1–29 | Not yet complete by file coverage |
