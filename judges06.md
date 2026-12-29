@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 6
 title: "Let Baal Plead"
-version: "1.0"
-updated: "2026-12-28"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - Receiving courage from the Father's presence.
-  - Ceasing to defend the worldly powers the disciple has worshipped.
+  - Recognizing the worship underlying the disciple's fear.
+  - Receiving experiential assurance of God's presence.
 summary: "God calls Gideon out of hiding, assures him of His presence, and has him tear down his father's altar of Baal before the struggle with Midian."
 permalink: /judges06/
 ---
@@ -15,13 +15,13 @@ permalink: /judges06/
 
 ## 06 — LET BAAL PLEAD
 
-**MSFR:** God calls Gideon out of hiding, assures him of His presence, and has him tear down his father's altar of Baal before the struggle with Midian.
+**MSFR:** When the disciple recognizes the Father as the source of his strength, he can remove the authority he has himself accorded to the world.
 
-The Midianites destroy what Israel grows. Gideon is hiding his wheat when the angel of the LORD calls him a mighty man of valour. Gideon wonders how he could save Israel when his family is poor and he is the least in his father's house. God tells him that He will be with him.
+Gideon hides the wheat he has grown so Midian will not take it away. The disciple may be trying to preserve what little he has received from God while still believing the powers of the world can rob him of it. The angel calls Gideon a mighty man of valour while Gideon regards himself as the least in his father's house.
 
-Before Gideon deals with Midian, God tells him to throw down the altar of Baal that belongs to his own father. The men of the city rise against him. His father nevertheless asks why they should save Baal if Baal is a god. Let Baal plead for himself.
+Fire rises from the rock and consumes his offering. Gideon recognizes the angel of the LORD and fears for his life, but the LORD gives him peace. The Father's presence begins to become an experience for him.
 
-The disciple may begin by looking at all the things in the world that appear to have power over him. He can examine the altars he has built to those things within himself. He may discover that he has been defending the very powers he fears. God gives Gideon assurance even as he struggles to believe.
+That very night, God tells him to throw down his father's altar of Baal. Why should Gideon fear a power his own household has honoured as a god? His father asks the people whether they must save Baal or whether Baal can defend himself. This is a revealing question for the disciple. How much power would the things of the world have over him if he ceased to worship and defend them?
 
 ## The Savior Test
 
@@ -29,4 +29,4 @@ The disciple may begin by looking at all the things in the world that appear to 
 >
 > Matthew 4:10
 
-Jesus rejects the tempter's offer of worldly power and worships God alone. As Gideon throws down his father's altar of Baal, he can begin to exercise the authority God has given him.
+Jesus refuses to receive worldly power in exchange for worship. Gideon begins by removing the altar his own household has erected to a false master. He is still learning to trust God, who grants him further assurance through the fleece.

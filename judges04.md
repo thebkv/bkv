@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 4
 title: "Deborah and Barak"
-version: "1.0"
-updated: "2026-12-28"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - Hearing the word of God when the worldly ruler appears invincible.
-  - Learning to act upon what God has said.
+  - Receiving the word of God before outward circumstances change.
+  - Learning to trust the authority of what the Father has said.
 summary: "Deborah communicates the LORD's command to Barak and accompanies him; the LORD overcomes Sisera, and the promised honour goes to a woman."
 permalink: /judges04/
 ---
@@ -15,13 +15,13 @@ permalink: /judges04/
 
 ## 04 — DEBORAH AND BARAK
 
-**MSFR:** Deborah communicates the LORD's command to Barak and accompanies him; the LORD overcomes Sisera, and the promised honour goes to a woman.
+**MSFR:** The disciple receives the Father's judgment concerning an apparently invincible power and learns to act upon His word before he sees that power overcome.
 
-Under Jabin, Israel again lives in bondage. Sisera has chariots of iron, the same kind of strength that prevented Judah from possessing the valley in the first chapter.
+The chariots of iron which prevented Judah from possessing the valley in chapter 1 have reappeared, now under Sisera. What seemed too powerful to overcome has come to rule Israel.
 
-Deborah is already judging Israel when she calls Barak. She tells him what the LORD has commanded and promises to accompany him when he says he will not go without her. She also tells him the honour will go to a woman. God delivers Israel from the power of Sisera, and Jael brings his flight to an end.
+The disciple may recognize a faculty within himself that can hear the word of God even while another part of him still fears the apparent strength of the world. Deborah is already judging when she calls Barak. She tells him what God has said; he is willing to go if she goes with him. His action follows the word he has received, although he still depends upon her presence.
 
-The disciple may receive a clear understanding of something God has asked him to do, yet still want someone to accompany him before he can act. God can deliver him as he learns to trust what he has heard, even though his faith is still developing.
+When Deborah tells him that the LORD has gone out before him, the power in which Sisera trusted is overcome. The conclusion comes through Jael. The disciple sees that the Father can deliver him through means he would never have counted on when he looked at those chariots.
 
 ## The Savior Test
 
@@ -29,4 +29,4 @@ The disciple may receive a clear understanding of something God has asked him to
 >
 > Matthew 8:10
 
-Jesus says this after a centurion asks Him simply to speak the word, trusting that his servant will be healed. Barak needs Deborah to go with him. The disciple can learn the kind of faith Jesus recognizes in the centurion, trusting the authority of the word he has received.
+The centurion trusts Jesus to speak the word without coming to his house. Barak receives the word of God through Deborah but asks her to accompany him. The disciple can recognize how his faith develops as he learns that the Father's authority is present even where he cannot perceive it through his senses.

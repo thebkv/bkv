@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 18
 title: "The Inheritance of Dan"
-version: "1.0"
-updated: "2026-12-28"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - The difference between the inheritance given by God and the place chosen through one's own eyes.
-  - The corruption of judgment when the disciple looks for spiritual approval of his own desires.
+  - Distinguishing the Father's judgment from spiritual approval of a desired outcome.
+  - The loss of true worship when the disciple appropriates what he values.
 summary: "Dan seeks a place to inhabit, takes Micah's images and persuades his priest to accompany them, and settles at Laish with its own worship while God's house remains at Shiloh."
 permalink: /judges18/
 ---
@@ -15,13 +15,13 @@ permalink: /judges18/
 
 ## 18 — THE INHERITANCE OF DAN
 
-**MSFR:** Dan seeks a place to inhabit, takes Micah's images and persuades his priest to accompany them, and settles at Laish with its own worship while God's house remains at Shiloh.
+**MSFR:** The disciple can use his faculty of judgment to seek a desirable substitute for the inheritance and enlist spiritual authority to confirm his own choice.
 
-Dan means judgment (Genesis 30:6). In the first chapter the Amorites prevented the tribe from occupying the valley. The Danites now search for an inheritance, and on their way they ask the priest of Micah whether their venture will prosper. He assures them that the LORD is with them.
+Dan means judgment. This tribe has long had difficulty taking possession of its portion. The Danites seek another inheritance, ask counsel of Micah's priest and then see a land which they consider very good. They tell their brethren that God has given it into their hands. Yet they take the priest and images of Micah with them, and establish their own worship while the house of God still stands in Shiloh.
 
-They see a land they consider very good, claim that God has given it to them, and take Micah's priest and images with them. They settle in Laish and call the place Dan. They set up their image while the house of God stands in Shiloh.
+The disciple may use his ability to judge spiritual things to find something that appeals to his own nature. He may seek confirmation that God approves of what he already desires, rather than receive from God what He actually wishes to give him. The assurance he receives may be as unreliable as Micah's priest.
 
-The disciple may have found it difficult to possess what the Father has actually given him. He may look elsewhere for something he thinks will satisfy him, and then seek spiritual assurance for the direction he has already chosen. Dan's own worship remains with the tribe. The disciple may use the very capacity for judgment that God gave him to justify what he sees and wants.
+When the Danites offer the Levite the priesthood of a whole tribe instead of one house, his heart is glad. Micah asks what he has left when the Danites take the gods he made and the priest he hired. All that he regarded as his relationship with God could be taken away by men.
 
 ## The Savior Test
 
@@ -29,4 +29,4 @@ The disciple may have found it difficult to possess what the Father has actually
 >
 > Matthew 7:21
 
-Jesus teaches how the disciple enters the kingdom. The Danites use the name of God to assure themselves of their venture, yet they carry with them the objects of worship that God had forbidden. Compare the place God chooses in Deuteronomy 12:11.
+Jesus distinguishes calling upon the Lord from actually doing the Father's will. Dan seeks an inheritance and invokes God's name, yet appropriates the worship He forbade. The disciple must learn from the Father where and how to possess the kingdom.

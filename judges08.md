@@ -1,32 +1,34 @@
 ---
 book: "Judges"
 chapter: 8
-title: "Who Shall Rule?"
-version: "1.0"
-updated: "2026-12-28"
+title: "Before the Sun Was Up"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - Remembering the One who gave the disciple authority.
-  - Recognizing how something gained through God can become an object of devotion itself.
-summary: "Gideon completes the deliverance from Midian, refuses hereditary rule, but makes an ephod from the spoils which becomes a snare to him and his house."
+  - Experiencing the light before the dawn of rebirth.
+  - Recognizing the source and purpose of the authority the disciple receives.
+summary: "Gideon returns from the battle before sunrise, refuses the kingdom, and makes an ephod from the spoils which becomes a snare to him and his house."
 permalink: /judges08/
 ---
 
 # JUDGES 08
 
-## 08 — WHO SHALL RULE?
+## 08 — BEFORE THE SUN WAS UP
 
-**MSFR:** Gideon completes the deliverance from Midian, refuses hereditary rule, but makes an ephod from the spoils which becomes a snare to him and his house.
+**MSFR:** The disciple can exercise genuine authority from God before he has awakened fully to divine light, and may still use that authority according to his own judgment.
 
-When the men of Ephraim quarrel with Gideon, he reminds them of what God delivered into their hands, and their anger subsides. Later, when Israel asks Gideon to rule over them, he says the LORD shall rule over them.
+In the previous chapter, Gideon's men broke the pitchers that concealed their lamps, and God delivered Midian into their hands. Gideon now returns from the victory "before the sun was up" (verse 13).
 
-Yet Gideon asks the people for gold from their prey and makes an ephod. Israel goes after it, and even Gideon's own house is ensnared by it.
+The disciple may have begun to see through openings in the veil that formerly concealed the presence of God. He has felt God's power and received genuine illumination, yet he has not experienced the fullness of rebirth. The light has appeared in the darkness before the dawn.
 
-The disciple may experience God working through him and then cherish the things that came from that experience. He can become so attached to a particular gift, practice or memory of deliverance that he begins to look to it for the very life he once received directly from the Father. When Gideon dies, Israel forgets the LORD who delivered them, and turns again to Baal.
+Gideon can acknowledge the LORD's work in Ephraim and refuse to become Israel's king. Yet when the men with him are weary and Succoth and Penuel withhold bread, he threatens them and later carries out his threats. He also tells the defeated kings that his own brothers were the men they killed (verse 19). He has personal reasons for exercising the authority he has received.
+
+Then Gideon makes an ephod from the gold taken in the deliverance. The disciple can begin to place a religious value upon something derived from a genuine experience of God and can become devoted to that thing. Gideon says the LORD shall rule, yet his own household becomes ensnared. His son Abimelech, whose name means my father is king, will seek the very kingship his father refused.
 
 ## The Savior Test
 
-> Notwithstanding in this rejoice not, that the spirits are subject unto you; but rather rejoice, because your names are written in heaven.
+> And he looked up, and said, I see men as trees, walking. After that he put his hands again upon his eyes, and made him look up: and he was restored, and saw every man clearly.
 >
-> Luke 10:20
+> Mark 8:24–25
 
-Jesus says this to disciples who have just returned rejoicing in the authority they received. He directs their attention back to their relationship with God. Gideon has known this authority, yet even he becomes entangled with something acquired in the deliverance.
+Jesus demonstrates that a man can receive real sight before he sees clearly. Peter describes a light shining in a dark place until the day dawn and the day star arise in our hearts (2 Peter 1:19). This is the working inward significance of Gideon's return before sunrise. The disciple needs the Father for the fullness of sight as well as for the authority he has already experienced.

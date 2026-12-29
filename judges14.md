@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 14
 title: "For She Pleaseth Me Well"
-version: "1.0"
-updated: "2026-12-28"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - Discerning what the disciple considers right in his own eyes.
-  - Distinguishing God's purpose from the disciple's own desire.
+  - The relationship between what the disciple sees, desires and serves.
+  - Distinguishing a genuine gift of God from what he does with it.
 summary: "Samson desires a Philistine woman, receives strength from the Spirit of the LORD, and becomes entangled in a dispute through his marriage and riddle."
 permalink: /judges14/
 ---
@@ -15,13 +15,13 @@ permalink: /judges14/
 
 ## 14 — FOR SHE PLEASETH ME WELL
 
-**MSFR:** Samson desires a Philistine woman, receives strength from the Spirit of the LORD, and becomes entangled in a dispute through his marriage and riddle.
+**MSFR:** The disciple may receive the strength of God while still perceiving the things of his captivity as desirable through his own eyes.
 
-Samson sees a woman among the people who rule Israel. When his parents ask why he seeks a wife among them, he says, "Get her for me; for she pleaseth me well." In the Hebrew, she is right in his eyes, an expression that we will encounter again at the end of Judges.
+Samson sees a woman among the Philistines and tells his parents to get her for him. The Hebrew expression for "she pleaseth me well" means that she is right in his eyes. The disciple who has begun to receive the power of God can still find what once governed him very desirable.
 
-His parents do not know that the LORD seeks an occasion against the Philistines. God gives Samson the strength to overcome the lion, yet Samson keeps his experiences from his family and offers the Philistines a riddle about the sweetness he found. When his wife presses him, he reveals the answer and becomes embroiled in conflict.
+On the way, the Spirit of the LORD enables Samson to overcome the lion. Later he discovers honey in what remains of the lion. What formerly threatened him has become a source of sweetness. The disciple may recognize the joy he receives from an experience in which God has enabled him to overcome something that terrified him.
 
-The disciple may have experienced the strength of God and still find the things that once ruled him pleasing in his own eyes. He should remember that the Father can accomplish His purpose through circumstances which the disciple himself has judged from a different point of view.
+But Samson takes what has been a private experience and makes it the subject of a wager with the Philistines. He eventually yields its secret to the woman he desired. His attachment to the people who rule Israel brings him into conflict with them. God nevertheless seeks an occasion against the Philistines through these circumstances (verse 4).
 
 ## The Savior Test
 
@@ -29,4 +29,4 @@ The disciple may have experienced the strength of God and still find the things 
 >
 > Matthew 6:22–23
 
-Jesus speaks of the light by which a man sees. Samson has received power from God, yet he still judges what pleases him through his own eyes. The disciple needs to learn to see by the light of the Father.
+Jesus places this teaching between His words about the heart and the impossibility of serving two masters. Samson has received something of God's power, yet still judges the things that appeal to him through his own eyes. The disciple must learn to see the world through the light of the Father.

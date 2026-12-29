@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 19
 title: "In the House of Israel"
-version: "2.0"
-updated: "2026-12-28"
+version: "2.1"
+updated: "2026-12-29"
 focus:
-  - Recognizing what the disciple may still tolerate within his own life.
-  - Learning to judge by the Father's understanding rather than outward belonging.
+  - Judging inwardly by the Father's light rather than by assumed belonging.
+  - Recognizing what happens when judgment is entrusted to worldly men.
 summary: "A Levite refuses to lodge among strangers and seeks shelter in Gibeah of Benjamin, where his concubine suffers fatal abuse; Israel is confronted with the wickedness within its own borders."
 permalink: /judges19/
 ---
@@ -15,13 +15,13 @@ permalink: /judges19/
 
 ## 19 — IN THE HOUSE OF ISRAEL
 
-**MSFR:** A Levite refuses to lodge among strangers and seeks shelter in Gibeah of Benjamin, where his concubine suffers fatal abuse; Israel is confronted with the wickedness within its own borders.
+**MSFR:** The disciple who assumes that everything within his inheritance is already governed by God may fail to perceive the corruption of his own judgment and his own lack of mercy.
 
-A Levite journeying with his concubine refuses to stay in a city of strangers, preferring to lodge among the children of Israel. In Gibeah nobody receives them until an old man takes them into his house. The old man attempts to protect his guest but offers vulnerable women to the men who surround the house. The Levite gives up his concubine, and she suffers terribly and dies.
+The Levite refuses to lodge among strangers because he expects to find a better place among the children of Israel. The sun goes down upon him when he reaches Gibeah of Benjamin. There he discovers that belonging to Israel is no guarantee that its people will receive him.
 
-The man who expected safety among his own people discovers something of the wickedness that exists within Israel itself. Even his own conduct reveals how far he is from the mercy of God. The disciple may recognize that he has been judging his life by the fact that he belongs to God's people, while overlooking the things he still tolerates within himself.
+The man who takes him into his house tries to protect him but offers vulnerable women to the wicked men outside. His words are particularly revealing: "do with them what seemeth good unto you" (verse 24). In chapter 10 Israel entrusted itself to what seemed good in God's eyes. Here a man entrusts others to what seems good in the eyes of men who have already shown their wicked intent.
 
-The whole of Israel is confronted with what has happened within the land God gave them.
+Even the Levite, who says he is going to the house of the LORD, fails to protect the woman in his care. The disciple must consider what he may tolerate while believing himself to be among the people of God. The terrible deed is revealed throughout the inheritance of Israel.
 
 ## The Savior Test
 
@@ -29,4 +29,4 @@ The whole of Israel is confronted with what has happened within the land God gav
 >
 > Luke 10:37
 
-Jesus gives this instruction after telling of a priest and a Levite who pass by a wounded man, and a Samaritan who actually shows him mercy. A person's religious standing or place among God's people is insufficient to establish how he will act. In Gibeah the Israelites discover a terrible lack of mercy within their own inheritance.
+Jesus speaks these words after a Samaritan shows mercy where a priest and a Levite have passed by a wounded man. He directs the disciple to recognize mercy through what a man actually does. The tragedy at Gibeah reveals how little the inhabitants' outward belonging to Israel tells us about the judgment by which they live.

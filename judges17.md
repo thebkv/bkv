@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 17
 title: "A Priest of His Own"
-version: "1.0"
-updated: "2026-12-28"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - The attempt to worship God according to one's own judgment.
-  - Recognizing the difference between God's presence and religious assurances of one's own making.
+  - Recognizing worship created according to one's own eyes.
+  - Distinguishing God's presence from a religious possession of one's own.
 summary: "Micah and his mother dedicate silver to make images, Micah establishes his own worship and appoints a Levite as his priest, and he expects the LORD to bless him."
 permalink: /judges17/
 ---
@@ -15,13 +15,13 @@ permalink: /judges17/
 
 ## 17 — A PRIEST OF HIS OWN
 
-**MSFR:** Micah and his mother dedicate silver to make images, Micah establishes his own worship and appoints a Levite as his priest, and he expects the LORD to bless him.
+**MSFR:** The disciple can devote himself to a religious representation of God which he has made and placed under his own government, believing that it assures him of God's favour.
 
-Micah restores the silver he took from his mother. She says she has dedicated it to the LORD, yet with some of it she has images made for Micah's house. Micah establishes his own house of gods and consecrates a son as priest. When a wandering Levite comes to him, he hires the man and believes that God will now do him good.
+Micah's mother says she has dedicated her silver to the LORD for her son, but causes images to be made from it. Micah then makes a house of gods within his own home and appoints one of his sons as priest.
 
-The disciple may sincerely desire God's blessing and still decide for himself how God ought to be worshipped. He may begin to put his faith in things he has made or acquired because he associates them with God. Micah has come to believe he can secure God's favour by possessing a priest of his own.
+When a Levite comes to him, Micah asks the man to become his father and priest. Yet the Levite becomes unto him as one of his sons. Micah hires him, consecrates him and finally says that he knows the LORD will do him good because he has a Levite to his priest.
 
-Moses warned Israel to worship in the place the LORD chose after receiving the inheritance (Deuteronomy 12:8–14). Micah lives within that inheritance but does what is right in his own eyes.
+Consider this relationship within the disciple. He wants to experience the authority of God in his life, yet he selects it himself and keeps it dependent upon him. He can satisfy his wish to be religious while remaining the one who governs his own house. His assurance of God's favour rests upon a possession he has acquired.
 
 ## The Savior Test
 
@@ -29,4 +29,4 @@ Moses warned Israel to worship in the place the LORD chose after receiving the i
 >
 > Matthew 15:9
 
-Jesus speaks to people who have replaced God's commandment with traditions of their own. Micah uses the name of the LORD while establishing a form of worship God has forbidden. The disciple must return to the Father Himself.
+Jesus speaks to people who honour God outwardly while following religious rules of their own making. Moses had warned Israel that after possessing the land it must worship God in the place He chooses (Deuteronomy 12:8–14). Micah's own house of gods expresses what it means to do what is right in one's own eyes.

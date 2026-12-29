@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 3
 title: "The First Deliverers"
-version: "1.0"
-updated: "2026-12-28"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - Recognizing the bondage of serving other gods.
-  - Receiving the Father's authority over an established ruler.
+  - Experiencing the source of spiritual authority.
+  - The difference between the apparent strength of an oppressor and the authority of God.
 summary: "Israel serves other gods and falls under foreign rulers; when Israel cries to the LORD, He raises Othniel and Ehud to deliver them. Shamgar also delivers Israel."
 permalink: /judges03/
 ---
@@ -15,13 +15,13 @@ permalink: /judges03/
 
 ## 03 — THE FIRST DELIVERERS
 
-**MSFR:** Israel serves other gods and falls under foreign rulers; when Israel cries to the LORD, He raises Othniel and Ehud to deliver them. Shamgar also delivers Israel.
+**MSFR:** When the disciple recognizes his captivity and turns to God, the Father gives him authority to displace a ruler he could not overcome by his former means.
 
-The Israelites live among the former inhabitants, marry into their families and serve their gods. When they find themselves under another king, they cry unto the LORD. God raises up Othniel, upon whom the Spirit of the LORD comes. The land has rest.
+The nations remain to prove whether Israel will hearken to God's commandments. Israel marries into the families that live among them and begins serving their gods. The disciple can recognize how intimately he has joined himself to the things that now govern his life.
 
-The same experience occurs again under Ehud. The LORD employs him in an unexpected way, and he calls Israel to follow him when God delivers their enemy into their hand. Once again the people receive deliverance from a ruler they had been serving. Shamgar also delivers Israel.
+God raises Othniel, whose name is associated with the force of God (H6274). The Spirit of the LORD comes upon him. When Israel later serves Eglon, the LORD raises Ehud from Benjamin, the son of the right hand, although Ehud himself is left-handed. God can work through an aspect of the disciple that appears unsuited to the task when he judges according to worldly notions of strength.
 
-The disciple may have lived under the authority of a desire or a fear for so long that he can scarcely remember another way to live. He may discover, when he turns to God, that the ruler he has served can be overcome. In each of these accounts he should remember who raised up the deliverer.
+Israel had been bringing a present to its ruler. After God delivers it, the people follow Ehud to take possession of the passages of Jordan. In this experience the disciple can cease to give his allegiance to a former ruler and recover command of an aspect of his inheritance.
 
 ## The Savior Test
 
@@ -29,4 +29,4 @@ The disciple may have lived under the authority of a desire or a fear for so lon
 >
 > Luke 11:22
 
-Jesus explains how the house of a strong man can be taken by someone stronger. God gives Israel an authority greater than that of the rulers who have held it in bondage.
+Jesus describes the authority required to displace a strong man who has been keeping a house. Israel experiences the authority of someone stronger than the ruler it has served when God raises a deliverer. Shamgar also delivers Israel, though little more is told of his inward role.

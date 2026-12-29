@@ -2,13 +2,14 @@
 book: "Judges"
 chapter: 0
 title: "When Every Man Did What Was Right in His Own Eyes"
-version: "2.1"
-updated: "2026-12-28"
+version: "2.2"
+updated: "2026-12-29"
 focus:
   - Remembering the LORD after receiving the inheritance.
   - Recognizing how the disciple comes under the authority of former rulers again.
   - Receiving deliverance from God and learning to remain under His government.
   - Discerning the inheritance through the eyes of the Father rather than one's own.
+  - Recognizing the light God gives before the fullness of rebirth.
 summary: "After the death of Joshua, Israel repeatedly forsakes God, comes into bondage and is delivered by judges whom God raises up. The book ends with Israel doing what seems right in its own eyes."
 permalink: /judges00/
 ---
@@ -27,7 +28,9 @@ The disciple may have experienced the presence of God and been delivered from th
 
 The LORD repeatedly raises up judges to deliver Israel from its enemies. Each time the Israelites experience something of the salvation of God. Yet after the death of a judge, the people return to their former ways, and often their condition becomes worse.
 
-**Judges is about the disciple who has received an inheritance from God and must learn to see it and live within it according to the judgment of the Father.** God repeatedly delivers Israel, yet the Israelites return to the things they formerly served. The disciple may even come to desire the familiar conditions of bondage.
+**MSFR:** God can deliver the disciple from particular powers within himself and give him a genuine experience of the light before his full rebirth; if he continues to judge his inheritance through his own eyes, he can return to the very bondage from which God delivered him.
+
+The disciple has been offered the kingdom, yet he may come to prefer the familiar comfort of bondage. He has to learn to see his inheritance through the eyes of the Father, who gives it and intends to dwell within it.
 
 ## The Inheritance
 
@@ -76,6 +79,27 @@ Judges 2:19 explicitly tells us that, after the death of the judge, the Israelit
 
 The experiences vary. In Judges 10, God asks Israel to seek deliverance from the very gods they have chosen. The people then put away their strange gods and serve the LORD. In Judges 13, God announces the birth of Samson, who will begin to deliver Israel, though we have not been told that the people cried to Him on that occasion.
 
+## The Light Before the Dawn
+
+Jesus heals a blind man at Bethsaida in two stages (Mark 8:22–25). After the first, the man can see, but he sees men as trees walking. After Jesus touches his eyes again, he sees every man clearly.
+
+The disciple may begin to receive light through openings in the veil before he has experienced the fullness of salvation or rebirth. His experience of the Father's presence may be genuine, and he may even exercise the authority of God. He can still judge what he sees through much of his former understanding.
+
+Notice the light and darkness as we follow the accounts in Judges:
+
+| Passage | Experience of light or sight |
+| --- | --- |
+| 5:31 | Deborah prays that those who love the LORD may be like the sun going forth in its might. |
+| 7:16–22 | Gideon's lamps are concealed within pitchers. The pitchers are broken and the light becomes visible in the night. The LORD gives the victory. |
+| 8:13 | Gideon returns from battle before the sun is up. He has received power before the full dawn. |
+| 9:15 | The bramble offers its shadow to the trees if they will trust its rule. |
+| 13:24–25 | Samson, whose name is associated with sunlight, is born and the Spirit begins to move him. |
+| 16:20–21 | Samson cannot perceive that the LORD has departed from him; afterward he loses his physical sight. |
+| 19:14 | The sun goes down upon the Levite at Gibeah, where he expects to find safety among his own people. |
+| 21:25 | Every man does what is right in his own eyes. |
+
+Paul speaks both of light shining in the heart and of treasure in earthen vessels, so that we know the power is God's (2 Corinthians 4:6–7). Peter speaks of a light shining in a dark place until the day dawns and the day star arises in our hearts (2 Peter 1:19). The experiences of the judges can help us recognize the difference between receiving something of the divine light and coming to see by that light in the fullness of rebirth. These are contextual readings of the KJV narrative, rather than a determination of the actual spiritual attainment of each historical judge.
+
 ## The Eyes
 
 In Numbers 16:13–14, Dathan and Abiram call Egypt a land flowing with milk and honey, complain that they have not received an inheritance and ask Moses whether he will put out the eyes of the men. They have begun to regard the country of their bondage as the desirable land. Stephen later says that the Israelites "in their hearts turned back again into Egypt" (Acts 7:39).
@@ -116,7 +140,7 @@ These are contextual BKV glosses. The name associations are clues from Scripture
 
 | Name or symbol | Natural role or name association | Within the disciple |
 | --- | --- | --- |
-| Israel | Jacob's new name (Genesis 32:28) and the people who received the inheritance | The disciple as the reborn man, including the aspects of his inner life that God has brought into the inheritance. |
+| Israel | Jacob's new name (Genesis 32:28) and the people who received the inheritance | The disciple in whom God has established the identity and inheritance of Israel, including the various parts of his inner life. In Judges he may have received light and deliverance before experiencing the fullness of rebirth. |
 | Land of Canaan | The land given to Israel; some former inhabitants remain (Judges 1–2) | The life God has given the disciple to possess. |
 | Former inhabitants and oppressors | Powers that remain in or come against the land | Former beliefs, desires and affections that can again exercise authority within him. Investigate each people's particular role. |
 | Baal / Baalim | Master or lord (H1167–H1168); gods Israel turns to serve (2:11–13) | The worldly powers and desires to which the disciple gives authority and from which he expects something. |
@@ -138,6 +162,11 @@ These are contextual BKV glosses. The name associations are clues from Scripture
 | Bramble | The tree that accepts the crown when fruitful trees refuse it (9:14–15) | The rule the disciple accepts for the protection it offers in place of the fruitfulness God has given him. Compare Matthew 7:16. |
 | Delilah | Receives Samson's heart and betrays the secret of his consecration (16:4–20) | An attachment to something in the world to which the disciple gives what ought to remain consecrated to God. |
 | En-hakkore | Fountain of the caller (H5875); God gives water in answer to Samson's cry (15:18–19) | The life the disciple receives when he recognizes his dependence upon God and calls upon Him. |
+| Lamp and pitcher | Lamps concealed in vessels which are broken at night (7:16–20) | Divine light which the disciple begins to experience as the former covering gives way. Compare Luke 8:16 and 2 Corinthians 4:6–7. |
+| Dawn / sun | The sun in Deborah's song (5:31), Gideon's return before sunrise (8:13), Samson's name (H8123) | The fullness of divine illumination toward which the disciple is moving. The light emerging before dawn may be a genuine experience before full rebirth. See 2 Peter 1:19. |
+| Shadow | The shelter the bramble offers in Jotham's parable (9:15) | The protection the disciple believes he will receive from his own government instead of living in the Father's light. |
+| Honey from the lion | Sweetness Samson finds after overcoming the lion through the Spirit (14:6–9) | The joy the disciple may receive after experiencing divine power over something that previously threatened him. |
+| Shibboleth | A word Gilead uses to distinguish people by their pronunciation (12:5–6) | In this account, a criterion of outward affiliation that separates brethren. The specific lexical associations with a stream or ear of grain (H7641) remain open. |
 
 ### The Six Extended Accounts
 
@@ -148,7 +177,7 @@ The principal accounts of repeated deliverance are associated with these six jud
 | Othniel (3:9–11) | Force of God (H6274) | Through him Israel experiences the first recorded deliverance after forsaking the LORD in this book. The Spirit of the LORD comes upon him. |
 | Ehud (3:15–30) | United (H164) | The capacity God employs in an unexpected way to release Israel from an established ruler. Ehud's unusual handedness and the circumstances of Eglon require further study. |
 | Deborah (4–5) | Bee (H1682–H1683) | The disciple's capacity to receive and recognize the word of God, judge according to it and call other aspects of himself to act upon it. Deborah is already judging Israel when she calls Barak. |
-| Gideon / Jerubbaal (6–8) | Hewer (H1439); let Baal plead (6:32) | The disciple receives courage from God despite considering himself weak. He throws down his father's altar of Baal and learns that the number of people with him is too great for God to deliver through them without Israel taking the credit. Later he makes an ephod which becomes a snare to his house. |
+| Gideon / Jerubbaal (6–8) | Hewer (H1439); let Baal plead (6:32) | The disciple receives courage from God despite considering himself weak. He throws down his father's altar of Baal and learns that the number of people with him is too great for God to deliver through them without Israel taking the credit. His lamps appear in the darkness; he returns before the sun is up. Later he makes an ephod which becomes a snare to his house. |
 | Jephthah (11–12) | He will open (H3316) | What was rejected within the family is called back in its time of distress. The Spirit of God comes upon Jephthah before he makes his vow. The disciple must distinguish what God has given him from the obligations he imposes upon himself. |
 | Samson (13–16) | Sunlight (H8123) | Power consecrated to God from before birth. Samson exercises remarkable strength while becoming entangled with the people from whose rule he is to begin delivering Israel. He expects to exercise his strength as before without knowing that the LORD has departed from him. He finally calls upon God again. |
 
@@ -210,8 +239,8 @@ God calls Gideon out of hiding, assures him of His presence, and has him tear do
 ### [07 — TOO MANY PEOPLE]({{ '/judges07/' | relative_url }})
 The LORD reduces Gideon's company so Israel cannot claim to have saved itself, strengthens Gideon's faith, and delivers Midian into his hand.
 
-### [08 — WHO SHALL RULE?]({{ '/judges08/' | relative_url }})
-Gideon completes the deliverance from Midian, refuses hereditary rule, but makes an ephod from the spoils which becomes a snare to him and his house.
+### [08 — BEFORE THE SUN WAS UP]({{ '/judges08/' | relative_url }})
+Gideon returns from the battle before sunrise, refuses the kingdom, and makes an ephod from the spoils which becomes a snare to him and his house.
 
 ### [09 — THE BRAMBLE KING]({{ '/judges09/' | relative_url }})
 Abimelech destroys his brethren and becomes king at Shechem; Jotham warns the people through the parable of the trees, and God eventually brings their wickedness upon them.

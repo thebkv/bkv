@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 5
 title: "The Song of Deborah"
-version: "1.0"
-updated: "2026-12-28"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - Giving thanks to God for deliverance.
-  - Recognizing the parts of the disciple that have not joined in the work.
+  - Distinguishing willingness from continued worldly attachment.
+  - Recognizing what comes into the light when God delivers him.
 summary: "Deborah and Barak praise the LORD for Israel's deliverance, remembering those who willingly joined the work and those who remained behind; the land has rest."
 permalink: /judges05/
 ---
@@ -15,18 +15,18 @@ permalink: /judges05/
 
 ## 05 — THE SONG OF DEBORAH
 
-**MSFR:** Deborah and Barak praise the LORD for Israel's deliverance, remembering those who willingly joined the work and those who remained behind; the land has rest.
+**MSFR:** The disciple discovers which parts of his nature actually respond to the Father and which remain absorbed in the familiar interests of the former life.
 
-Deborah and Barak remember a time when the ways of Israel were deserted and the people had chosen new gods. They bless the LORD for what He has done and remember those who willingly offered themselves.
+When Deborah and Barak sing, they remember how Israel chose new gods and war came to the gates. They also remember which tribes willingly offered themselves. Within the disciple, the separate portions of the one inheritance are beginning to respond differently to God.
 
-Not every part of Israel took part. Reuben remained among the sheepfolds, Dan stayed among the ships, and Asher continued by the sea. The disciple may recognize something of this within himself. He has begun to turn his heart toward God, yet some of his interests and affections remain where they have always been. He may still refuse to give certain parts of his life to the work.
+Reuben had great thoughts and searchings of heart, yet remained among his sheepfolds. Dan remained in ships and Asher by the sea. The disciple may think deeply about God's call yet remain where his former interests have kept him. Other parts of himself have already responded.
 
-The song ends with a remarkable prayer that those who love the LORD may be as the sun going forth in its might. In the light of the Father the disciple can give himself to the One who has delivered him.
+At the places where people draw water, they can now speak of the righteous acts of the LORD (verse 11). He has freed them to receive and remember His provision. The song culminates in a prayer that those who love God may be like the sun going forth in its might. This anticipates the light we will encounter in Gideon's experience.
 
 ## The Savior Test
 
-> He that is not with me is against me; and he that gathereth not with me scattereth abroad.
+> Whether of them twain did the will of his father?
 >
-> Matthew 12:30
+> Matthew 21:31
 
-Jesus calls the disciple to gather with Him. The song remembers the willingness of those who joined in God's work and also names those who stayed apart. The disciple can examine where his heart remains divided.
+Jesus tells of two sons called to work in their father's vineyard. Only one actually goes. The disciple can recognize the difference within himself between considering God's will and responding to it. The tribes that remained behind still belong to Israel, and the Father desires the whole disciple.

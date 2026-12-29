@@ -14,7 +14,15 @@ Work backward from that discovery. When Jesus tells a parable, attend to the occ
 
 Identify who acts, who receives, what changes, and in what order. Notice who speaks and whether the speaker understands what is happening. Keep the selected verses distinct from what happens before and after them.
 
-State the smallest rule that explains the decisive action and its result. This is the Minimum Sufficient Functional Rule (MSFR). Preserve the difference between what God does for a man and what the man does in response. If God divides the light from the darkness, keep God as the one who divides.
+This is the natural-reading checksum. It establishes the action, sequence, actor and result; it is not the MSFR.
+
+## Establish the minimum sufficient functional role
+
+Ask what the people, things, conditions and relationships are doing within the disciple. Why does the passage specify this particular detail rather than another? Examine the function of the detail, in its immediate setting and across Scripture. The Minimum Sufficient Functional Rule (MSFR) states the essential spiritual experience or relationship within the disciple which explains those details. It must not simply retell the narrative with a few spiritual nouns substituted. The natural reading remains a separate test, not the finished interpretation.
+
+For example, Judges 8:13 says that Gideon returns from battle before the sun is up. "Gideon returns from the victory" gives only the natural action. The functional question is why this occurs before sunrise. In Judges 7, the lamps are concealed in pitchers, and the light becomes visible when the pitchers break during the night. Gideon then exercises real authority before the dawn, yet in Judges 8 he still judges according to his own interests and makes an ephod which snares his house. Jesus gives the blind man at Bethsaida sight in stages (Mark 8:22–25). Paul connects light within the heart with divine power in earthen vessels (2 Corinthians 4:6–7); Peter describes light shining in darkness until the day dawns (2 Peter 1:19). The working BKV functional reading is that the disciple can receive genuine light through openings in the veil, and even experience divine authority, before the fullness of salvation or rebirth. We must distinguish that reading from the literal account and avoid claiming to know Gideon's exact historical spiritual attainment.
+
+Process each decisive detail or verse-sized unit in this way before forming the chapter-level rule. Ask how the detail changes the experience within the disciple, and why the order matters. If a detail has no supported inward meaning yet, keep it open rather than filling in a symbolic code. Preserve the difference between what God does for a man and what the man does in response. If God divides the light from the darkness, keep God as the one who divides.
 
 ## Investigate the kingdom within
 
@@ -61,7 +69,7 @@ permalink: /joshua01/
 
 ## 01 — BE STRONG AND OF GOOD COURAGE
 
-**MSFR:** [One natural sentence identifying the action, actor and result.]
+**MSFR:** [One concise inward spiritual rule or functional role, grounded in the decisive details and confirmed through Jesus.]
 
 [Short, plain inward reading grounded in the decisive details.]
 
@@ -74,7 +82,7 @@ permalink: /joshua01/
 [Explain the shared spiritual function, without inventing a correspondence.]
 ```
 
-The MSFR may be omitted from the displayed page if the chapter already communicates it succinctly, but it must be established during research. The heading is mandatory for this edition. Keep the actual lesson before the quotation accessible and focused. Avoid abstract terms acting as people, lists of vague spiritual qualities, commentary about what the text does, and generic moral lessons. Let the disciple recognize a specific experience within himself. The interpretation must not reverse the relationship between God and the disciple. Do not treat names, geographical features or each individual detail as a predetermined code.
+The MSFR may be omitted from the displayed page if the chapter already communicates it succinctly, but it must be established during research. The YAML summary and natural-reading checksum describe the literal action and result; the MSFR describes its inward function. If the two are simply paraphrases of each other, the analysis is still incomplete. The heading is mandatory for this edition. Keep the actual lesson before the quotation accessible and focused. Avoid abstract terms acting as people, lists of vague spiritual qualities, commentary about what the text does, and generic moral lessons. Let the disciple recognize a specific experience within himself. The interpretation must not reverse the relationship between God and the disciple. Do not treat names, geographical features or each individual detail as a predetermined code.
 
 ### Book-level work
 
@@ -84,6 +92,7 @@ Investigate the name of the book, what precedes and follows it, the decisive spi
 
 - Use the supplied KJV (for example the numbered KJV Markdown corpus or BKV Core's KJV verses). Confirm the words of Jesus against the actual verse, including the speaker and context.
 - Check the Natural Reading checksum: who acts, what happens, in what order, and what result is stated? Test your reading against the chapter's most inconvenient detail.
+- Check that the MSFR is an actual inward functional role rather than a narrative summary or a generic lesson. Identify the particular details that establish it and the evidence from Jesus. Retain open or contextual associations as such.
 - Use the review register for the book to record the natural anchors and selected Savior Tests. A format or quote check is not a substitute for this editorial review.
 - Run `python3 scripts/validate_savior_test.py --book Joshua --prefix joshua --chapters 24 --kjv /path/to/kjv_markdown_numbered` from the repo root (or with `--root` pointing to the staged root) for this book. Supply the actual local corpus; do not claim validation without it.
 - Verify the `updated` date in the YAML front matter of every new or revised page.

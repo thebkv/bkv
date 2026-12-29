@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 16
 title: "He Wist Not That the LORD Was Departed"
-version: "1.0"
-updated: "2026-12-28"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - The blindness of the disciple who presumes that God's power remains at his disposal.
-  - Returning to God when former strength has failed.
+  - Tracing the loss of consecration to the heart and eyes.
+  - Recognizing dependence upon God when former strength has failed.
 summary: "Samson gives Delilah the secret of his consecration, loses his strength without knowing the LORD has departed, is blinded and imprisoned, and calls upon God once more."
 permalink: /judges16/
 ---
@@ -15,13 +15,15 @@ permalink: /judges16/
 
 ## 16 — HE WIST NOT THAT THE LORD WAS DEPARTED
 
-**MSFR:** Samson gives Delilah the secret of his consecration, loses his strength without knowing the LORD has departed, is blinded and imprisoned, and calls upon God once more.
+**MSFR:** The disciple who gives his heart to what formerly ruled him can lose the awareness of God's presence while still presuming that the authority he received remains his.
 
-The Philistines want to know where Samson's great strength lies. Delilah presses him until he tells her all his heart, including the sign of his consecration to God. When she has his hair shorn, Samson expects to go out as he has done before. He does not know that the LORD has departed from him.
+Samson has repeatedly experienced God's power. Delilah asks how he can say he loves her when his heart is not with her. Eventually he tells her all his heart, including what has distinguished him as one consecrated to God since birth.
 
-He still has his physical eyes at this moment. The Philistines put them out afterward. Samson has already become unable to perceive what has happened in his relationship with God.
+The disciple may know that the strength he has received came from God and still give the attention and affection of his heart to the world. Samson wakes and expects to exercise his strength as he has done before. He does not know that the LORD has departed from him.
 
-The disciple may have experienced the power of the Father so often that he expects to exercise it again, though his heart has gone elsewhere. In his bondage Samson's hair begins to grow, and he calls upon God for strength. He recognizes his dependence again, although he still desires vengeance for his eyes. We are not told that his physical sight is restored.
+Samson's name is associated with the sun, yet he can no longer perceive his actual spiritual condition. He still has his physical eyes when he makes this assumption. Only afterward do the Philistines put them out. The man who relied upon his own eyes now depends upon another even to guide him.
+
+His hair begins to grow again, and later Samson calls upon God for strength. He knows now that he needs God to empower him, though he still desires vengeance for his eyes. We are not told that his physical sight is restored.
 
 ## The Savior Test
 
@@ -29,4 +31,4 @@ The disciple may have experienced the power of the Father so often that he expec
 >
 > John 9:39
 
-Jesus opens the eyes of a man born blind and exposes the blindness of men who claim they already see (John 9:41). He also rejects the assumption that the man's physical blindness was due to personal sin (John 9:3). In Samson's particular experience, the loss of his eyes follows his failure to perceive the LORD's departure. The disciple can recognize why he needs to receive his sight and judgment from the Father.
+Jesus distinguishes the men who say they already see from the man who receives sight from Him. Samson has become blind to his spiritual condition before his physical eyes are taken. Jesus also expressly rejects the assumption that the man's physical blindness resulted from personal sin (John 9:3); we are considering the particular inward sequence in Samson's life.

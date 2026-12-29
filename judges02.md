@@ -2,11 +2,11 @@
 book: "Judges"
 chapter: 2
 title: "The Generation That Forgot"
-version: "1.0"
-updated: "2026-12-28"
+version: "1.1"
+updated: "2026-12-29"
 focus:
-  - Remembering the Father's acts of deliverance.
-  - The return to bondage after a genuine experience of freedom.
+  - The loss of living remembrance of God.
+  - The return of former rulers after genuine deliverance.
 summary: "Israel disobeys the LORD, forsakes Him after the generation that knew His works dies, and repeatedly returns to the gods of the surrounding peoples after God delivers it."
 permalink: /judges02/
 ---
@@ -15,13 +15,13 @@ permalink: /judges02/
 
 ## 02 — THE GENERATION THAT FORGOT
 
-**MSFR:** Israel disobeys the LORD, forsakes Him after the generation that knew His works dies, and repeatedly returns to the gods of the surrounding peoples after God delivers it.
+**MSFR:** The disciple can receive God's deliverance and then return to bondage when his former rulers occupy the life in which he has ceased to abide with God.
 
-At Bochim, the angel of the LORD reminds Israel that God brought them out of Egypt and gave them the land. They have nevertheless kept the altars of its inhabitants. The Israelites weep, but another generation arises which knows neither the LORD nor the works He did for Israel.
+The angel reminds Israel that God has brought them out of Egypt, but Israel has left the altars of its former inhabitants standing. God tells them those gods will become a snare. A generation then arises which has no experiential knowledge of the LORD or His works.
 
-Within the disciple, there may have been a time when he knew the presence of God and experienced a wonderful release from things that had governed him. Years later he may find himself living much as he did before. He has begun to give his attention to the very things from which God delivered him.
+The disciple once knew something of the presence of God. He may remember the events intellectually, yet gradually resume a life in which he no longer knows the Father as he did before. He can grieve over his condition and receive deliverance again when God raises up a judge.
 
-The LORD raises up judges to deliver Israel, yet after a judge dies the people corrupt themselves more than their fathers. God leaves the remaining nations to prove whether Israel will continue to walk in His way.
+Notice the change after each judge dies. Israel becomes even more corrupt than its fathers. The disciple has experienced the authority of God within a particular part of himself, but the rest of his nature may not yet have come under that authority. When he returns to his former interests, they can occupy the very ground from which he had been freed.
 
 ## The Savior Test
 
@@ -29,4 +29,4 @@ The LORD raises up judges to deliver Israel, yet after a judge dies the people c
 >
 > Matthew 12:44–45
 
-Jesus describes the worsening condition of a man who has been delivered but whose former inhabitants return. The disciple who has experienced deliverance needs to remain with the One who delivered him.
+Jesus describes a house which has been cleared but remains empty, and the former inhabitant returns. The disciple needs to experience what it means to abide in God continually, beyond the particular experience of deliverance.
