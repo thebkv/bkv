@@ -901,55 +901,77 @@ sections:
         bkv_title: "These Sheep, What Have They Done?"
         url: /2samuel24/
     - title: 1 Kings
-      subtitle: 'The Book of Splendor and Division: From Solomon''s Temple to Israel''s
-        Fracture'
+      subtitle: 'The Heart of the Kingdom'
       chapters:
+      - chapter: 0
+        bkv_title: "The Heart of the Kingdom"
+        url: /1kings00/
       - chapter: 1
-        bkv_title: Solomon Is Anointed Amid Succession Intrigue
+        bkv_title: "I Will Be King"
         url: /1kings01/
       - chapter: 2
-        bkv_title: David’s Final Charge and the Consolidation of the Throne
+        bkv_title: "The Kingdom Established"
+        url: /1kings02/
       - chapter: 3
-        bkv_title: Solomon Prays for Wisdom and Discernment
+        bkv_title: "An Understanding Heart"
+        url: /1kings03/
       - chapter: 4
-        bkv_title: The Order, Peace, and Wisdom of Solomon’s Reign
+        bkv_title: "Every Man Under His Vine"
+        url: /1kings04/
       - chapter: 5
-        bkv_title: Preparations Begin for the Building of the Temple
+        bkv_title: "Rest on Every Side"
+        url: /1kings05/
       - chapter: 6
-        bkv_title: The Sacred Temple Is Built for the Presence
+        bkv_title: "No Hammer Was Heard"
+        url: /1kings06/
       - chapter: 7
-        bkv_title: The Palaces and Temple Furnishings Are Completed
+        bkv_title: "The Pillars of the House"
+        url: /1kings07/
       - chapter: 8
-        bkv_title: The Glory Fills the Temple and Solomon Prays
+        bkv_title: "The Glory Filled the House"
+        url: /1kings08/
       - chapter: 9
-        bkv_title: The Divine Promise and Warning to Solomon
+        bkv_title: "Mine Eyes and Mine Heart"
+        url: /1kings09/
       - chapter: 10
-        bkv_title: The Queen of Sheba Beholds the Splendor of Solomon
+        bkv_title: "A Greater Than Solomon"
+        url: /1kings10/
       - chapter: 11
-        bkv_title: Foreign Affections Turn the King’s Heart to Idols
+        bkv_title: "His Heart Was Turned"
+        url: /1kings11/
       - chapter: 12
-        bkv_title: Harsh Counsel Fractures the Kingdom into Two
+        bkv_title: "The Heavy Yoke"
+        url: /1kings12/
       - chapter: 13
-        bkv_title: The Prophetic Word Rebukes the False Altar
+        bkv_title: "An Angel Spake unto Me"
+        url: /1kings13/
       - chapter: 14
-        bkv_title: Judgment Declared Upon the House of Jeroboam
+        bkv_title: "Why Feignest Thou Thyself?"
+        url: /1kings14/
       - chapter: 15
-        bkv_title: Kings Reign in Judah and Israel in Perpetual Conflict
+        bkv_title: "A Lamp in Jerusalem"
+        url: /1kings15/
       - chapter: 16
-        bkv_title: Dynasties Rise and Fall in Northern Corruption
+        bkv_title: "The House of Baal"
+        url: /1kings16/
       - chapter: 17
-        bkv_title: Elijah Declares Drought and Is Sustained in Hiding
+        bkv_title: "The Barrel of Meal"
+        url: /1kings17/
       - chapter: 18
         bkv_title: "The Fire on Carmel"
         url: /1kings18/
       - chapter: 19
-        bkv_title: Weariness in the Wilderness Meets the Still Small Voice
+        bkv_title: "A Still Small Voice"
+        url: /1kings19/
       - chapter: 20
-        bkv_title: Victory Given to Unworthy Israel to Show Sovereign Grace
+        bkv_title: "God of the Valleys"
+        url: /1kings20/
       - chapter: 21
-        bkv_title: Greed and Murder Seize Naboth’s Vineyard
+        bkv_title: "The Inheritance of My Fathers"
+        url: /1kings21/
       - chapter: 22
-        bkv_title: False Prophets Flatter While the True Voice Foretells Ruin
+        bkv_title: "Sheep Without a Shepherd"
+        url: /1kings22/
     - title: 2 Kings
       subtitle: 'The Book of Exile and Decline: Prophetic Warning and the Fall of
         the Thrones'
