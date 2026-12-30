@@ -1,6 +1,6 @@
 # BKV chapter completion register
 
-Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings and 2 Kings completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings and 1 Chronicles completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
@@ -12,7 +12,9 @@ Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judge
 
 **2 Kings:** chapter 00 plus 01–25 written in the functional Savior Test form. The overview follows the inheritance of the spirit, the opening and loss of sight, the counterfeit inheritance offered by Assyria, the remnant of God's inheritance and the preservation of David's line. All chapter titles and URLs aligned. Owner review remains open.
 
-**File coverage:** 510 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 679 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**1 Chronicles:** chapter 00 plus 01–29 written in the functional Savior Test form. The overview traces the genealogy and birthright distinctions, the gathering of the kingdom to David, the due order of receiving the ark, the difference between numbering for self-assurance and measuring for an appointed service, and the willing offering of what already belongs to God. Chapter titles and URLs aligned; owner review remains open.
+
+**File coverage:** 539 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 650 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -28,7 +30,7 @@ Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judge
 | 2 Samuel | 24/24 | Yes | None | Functional Savior Test reviewed, 00–24; awaiting owner's live review |
 | 1 Kings | 22/22 | Yes | None | Functional Savior Test reviewed, 00–22; awaiting owner's live review |
 | 2 Kings | 25/25 | Yes | None | Functional Savior Test reviewed, 00–25; awaiting owner's live review |
-| 1 Chronicles | 0/29 | No | 1–29 | Not yet complete by file coverage |
+| 1 Chronicles | 29/29 | Yes | None | Functional Savior Test reviewed, 00–29; awaiting owner's live review |
 | 2 Chronicles | 1/36 | No | 1–7, 9–36 | Not yet complete by file coverage |
 | Ezra | 3/10 | No | 4–10 | Not yet complete by file coverage |
 | Nehemiah | 0/13 | No | 1–13 | Not yet complete by file coverage |

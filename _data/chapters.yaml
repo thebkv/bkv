@@ -1054,68 +1054,98 @@ sections:
         bkv_title: "Carried Out of His Presence"
         url: /2kings25/
     - title: 1 Chronicles
-      subtitle: 'The Book of Sacred Memory: The Kingdom Remembered Through David and the House of God'
+      subtitle: 'Thine Is the Kingdom'
       chapters:
       - chapter: 0
-        bkv_title: The Kingdom Remembered
+        bkv_title: "Thine Is the Kingdom"
+        url: /1chronicles00/
       - chapter: 1
-        bkv_title: The Generations Remembered
+        bkv_title: "From Adam to Israel"
+        url: /1chronicles01/
       - chapter: 2
-        bkv_title: The Line of Judah
+        bkv_title: "From Judah to David"
+        url: /1chronicles02/
       - chapter: 3
-        bkv_title: The House of David
+        bkv_title: "The House Remains"
+        url: /1chronicles03/
       - chapter: 4
-        bkv_title: The Families of Judah
+        bkv_title: "Enlarge My Coast"
+        url: /1chronicles04/
       - chapter: 5
-        bkv_title: The Tribes Beyond Jordan
+        bkv_title: "The Birthright and the Ruler"
+        url: /1chronicles05/
       - chapter: 6
-        bkv_title: The Priestly Line
+        bkv_title: "After the Ark Had Rest"
+        url: /1chronicles06/
       - chapter: 7
-        bkv_title: The Northern Tribes
+        bkv_title: "Fruit in Affliction"
+        url: /1chronicles07/
       - chapter: 8
-        bkv_title: The House of Benjamin
+        bkv_title: "The House of Benjamin"
+        url: /1chronicles08/
       - chapter: 9
-        bkv_title: The Return to Jerusalem
+        bkv_title: "They Opened the House Every Morning"
+        url: /1chronicles09/
       - chapter: 10
-        bkv_title: The Fall of Saul
+        bkv_title: "He Enquired Not of the LORD"
+        url: /1chronicles10/
       - chapter: 11
-        bkv_title: David Takes the Stronghold
+        bkv_title: "Thou Shalt Feed My People"
+        url: /1chronicles11/
       - chapter: 12
-        bkv_title: The Warriors Gather
+        bkv_title: "Of One Heart"
+        url: /1chronicles12/
       - chapter: 13
-        bkv_title: The Ark on the Cart
+        bkv_title: "Right in Their Own Eyes"
+        url: /1chronicles13/
       - chapter: 14
-        bkv_title: The King Is Established
+        bkv_title: "Enquire Again"
+        url: /1chronicles14/
       - chapter: 15
-        bkv_title: The Ark Comes Up
+        bkv_title: "After the Due Order"
+        url: /1chronicles15/
       - chapter: 16
-        bkv_title: The Song Before the Ark
+        bkv_title: "Seek His Face Continually"
+        url: /1chronicles16/
       - chapter: 17
-        bkv_title: The House God Will Build
+        bkv_title: "I Will Build Thee an House"
+        url: /1chronicles17/
       - chapter: 18
-        bkv_title: The Kingdom Expands
+        bkv_title: "Spoils for the House"
+        url: /1chronicles18/
       - chapter: 19
-        bkv_title: The Rejected Messengers
+        bkv_title: "The Comforters Rejected"
+        url: /1chronicles19/
       - chapter: 20
-        bkv_title: The Giants Fall
+        bkv_title: "By the Hand of His Servants"
+        url: /1chronicles20/
       - chapter: 21
-        bkv_title: The Forbidden Census
+        bkv_title: "What Have These Sheep Done?"
+        url: /1chronicles21/
       - chapter: 22
-        bkv_title: The Temple Is Prepared
+        bkv_title: "A Man of Rest"
+        url: /1chronicles22/
       - chapter: 23
-        bkv_title: The Levites Are Ordered
+        bkv_title: "They Shall Carry It No More"
+        url: /1chronicles23/
       - chapter: 24
-        bkv_title: The Priestly Courses
+        bkv_title: "Their Appointed Service"
+        url: /1chronicles24/
       - chapter: 25
-        bkv_title: The Singers Are Appointed
+        bkv_title: "The Song of the LORD"
+        url: /1chronicles25/
       - chapter: 26
-        bkv_title: The Gates and Treasures
+        bkv_title: "The Keepers of the Treasure"
+        url: /1chronicles26/
       - chapter: 27
-        bkv_title: The Kingdom Is Ordered
+        bkv_title: "Every Man His Charge"
+        url: /1chronicles27/
       - chapter: 28
-        bkv_title: The Pattern of the Temple
+        bkv_title: "The Pattern by the Spirit"
+        url: /1chronicles28/
       - chapter: 29
-        bkv_title: David Gives the Kingdom
+        bkv_title: "Of Thine Own Have We Given Thee"
+        url: /1chronicles29/
     - title: 2 Chronicles
       subtitle: 'The Book of the Temple Kingdom: Glory, Division, Judgment, and the Road Home'
       chapters:
