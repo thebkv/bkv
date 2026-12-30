@@ -973,59 +973,86 @@ sections:
         bkv_title: "Sheep Without a Shepherd"
         url: /1kings22/
     - title: 2 Kings
-      subtitle: 'The Book of Exile and Decline: Prophetic Warning and the Fall of
-        the Thrones'
+      subtitle: 'Out of His Sight'
       chapters:
+      - chapter: 0
+        bkv_title: "Out of His Sight"
+        url: /2kings00/
       - chapter: 1
-        bkv_title: Fire Falls Upon the Messengers of False Hope
+        bkv_title: "Whose Word Will You Seek?"
+        url: /2kings01/
       - chapter: 2
-        bkv_title: Elijah Ascends and the Double Portion Rests on Elisha
+        bkv_title: "A Double Portion"
+        url: /2kings02/
       - chapter: 3
-        bkv_title: Water Provided in the Wilderness and Victory Given
+        bkv_title: "Water Without Rain"
+        url: /2kings03/
       - chapter: 4
-        bkv_title: Prophetic Miracles Supply, Heal, and Restore Life
+        bkv_title: "Behind the Shut Door"
+        url: /2kings04/
       - chapter: 5
-        bkv_title: Naaman Cleansed of Leprosy Through Simple Obedience
+        bkv_title: "The Flesh of a Little Child"
+        url: /2kings05/
       - chapter: 6
-        bkv_title: Spiritual Vision Unveils the Heavenly Host
+        bkv_title: "Lord, Open His Eyes"
+        url: /2kings06/
       - chapter: 7
-        bkv_title: Unbelieved Abundance Arrives Unexpectedly
+        bkv_title: "Thou Shalt See It, But Shalt Not Eat"
+        url: /2kings07/
       - chapter: 8
-        bkv_title: Restoration of Property and Succession of Foreign Kings
+        bkv_title: "The Land and Its Fruit Restored"
+        url: /2kings08/
       - chapter: 9
-        bkv_title: Jehu Anointed to Execute Judgment on Ahab’s House
+        bkv_title: "What Peace?"
+        url: /2kings09/
       - chapter: 10
-        bkv_title: The Baal Worship and Royal Line of Omri Destroyed
+        bkv_title: "Zeal Without the Whole Heart"
+        url: /2kings10/
       - chapter: 11
-        bkv_title: Athaliah Usurps the Throne but the Heir Is Hidden
+        bkv_title: "The Hidden Heir"
+        url: /2kings11/
       - chapter: 12
-        bkv_title: Joash Restores the Temple Repair Work
+        bkv_title: "Repairing the Breaches"
+        url: /2kings12/
       - chapter: 13
-        bkv_title: The Death of Elisha and Final Prophetic Victories
+        bkv_title: "Why Did You Stop?"
+        url: /2kings13/
       - chapter: 14
-        bkv_title: War Between Israel and Judah and the Expansion Under Jeroboam II
+        bkv_title: "Lifted Up by Victory"
+        url: /2kings14/
       - chapter: 15
-        bkv_title: Rapid Decline and Insecurity in the Northern Kingdom
+        bkv_title: "The Price of a Throne"
+        url: /2kings15/
       - chapter: 16
-        bkv_title: Ahaz Introduces Pagan Worship and Foreign Alliances in Judah
+        bkv_title: "I Am Thy Servant and Thy Son"
+        url: /2kings16/
       - chapter: 17
-        bkv_title: Israel Falls to Assyria and Is Carried Away into Exile
+        bkv_title: "Out of His Sight"
+        url: /2kings17/
       - chapter: 18
-        bkv_title: Hezekiah Restores Worship and Faces Assyrian Threat
+        bkv_title: "A Land Like Your Own Land"
+        url: /2kings18/
       - chapter: 19
-        bkv_title: Hezekiah’s Prayer Answered with Divine Deliverance
+        bkv_title: "Root Below, Fruit Above"
+        url: /2kings19/
       - chapter: 20
-        bkv_title: Hezekiah’s Life Extended and the Babylonian Shadow Foretold
+        bkv_title: "What Have They Seen in Thy House?"
+        url: /2kings20/
       - chapter: 21
-        bkv_title: Manasseh’s Extreme Idolatry Seals Judah’s Judgment
+        bkv_title: "The House Filled Again"
+        url: /2kings21/
       - chapter: 22
-        bkv_title: Josiah Finds the Book of the Law and Repents
+        bkv_title: "A Tender Heart"
+        url: /2kings22/
       - chapter: 23
-        bkv_title: Josiah Restores the Covenant and Cleanses the Land
+        bkv_title: "With All His Heart and Soul"
+        url: /2kings23/
       - chapter: 24
-        bkv_title: Babylon Enforces Tribute and the First Deports Fall
+        bkv_title: "The Treasures Carried Away"
+        url: /2kings24/
       - chapter: 25
-        bkv_title: Jerusalem Destroyed, the Temple Burned, and the Exile Completed
+        bkv_title: "Carried Out of His Presence"
+        url: /2kings25/
     - title: 1 Chronicles
       subtitle: 'The Book of Sacred Memory: The Kingdom Remembered Through David and the House of God'
       chapters:

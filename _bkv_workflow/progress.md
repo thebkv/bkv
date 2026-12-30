@@ -1,6 +1,6 @@
 # BKV chapter completion register
 
-Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel and 1 Kings completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings and 2 Kings completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
@@ -10,7 +10,9 @@ Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judge
 
 **1 Kings:** chapter 00 plus 01–22 written or revised in the functional Savior Test form. The overview follows the hearing heart, the two houses, all six occurrences of inheritance (H5159), the Deuteronomy 11 land-and-rain sequence and Elijah's restoration of the altar. Existing 01 and 18 revised, redirects retained, all chapter titles and URLs aligned. Owner review remains open.
 
-**File coverage:** 485 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 704 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**2 Kings:** chapter 00 plus 01–25 written in the functional Savior Test form. The overview follows the inheritance of the spirit, the opening and loss of sight, the counterfeit inheritance offered by Assyria, the remnant of God's inheritance and the preservation of David's line. All chapter titles and URLs aligned. Owner review remains open.
+
+**File coverage:** 510 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 679 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -25,7 +27,7 @@ Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judge
 | 1 Samuel | 31/31 | Yes | None | All chapter files present; edition not re-audited |
 | 2 Samuel | 24/24 | Yes | None | Functional Savior Test reviewed, 00–24; awaiting owner's live review |
 | 1 Kings | 22/22 | Yes | None | Functional Savior Test reviewed, 00–22; awaiting owner's live review |
-| 2 Kings | 0/25 | No | 1–25 | Not yet complete by file coverage |
+| 2 Kings | 25/25 | Yes | None | Functional Savior Test reviewed, 00–25; awaiting owner's live review |
 | 1 Chronicles | 0/29 | No | 1–29 | Not yet complete by file coverage |
 | 2 Chronicles | 1/36 | No | 1–7, 9–36 | Not yet complete by file coverage |
 | Ezra | 3/10 | No | 4–10 | Not yet complete by file coverage |
