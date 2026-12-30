@@ -1,6 +1,6 @@
 # BKV chapter completion register
 
-Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings and 1 Chronicles completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles and 2 Chronicles completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
@@ -14,7 +14,9 @@ Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judge
 
 **1 Chronicles:** chapter 00 plus 01–29 written in the functional Savior Test form. The overview traces the genealogy and birthright distinctions, the gathering of the kingdom to David, the due order of receiving the ark, the difference between numbering for self-assurance and measuring for an appointed service, and the willing offering of what already belongs to God. Chapter titles and URLs aligned; owner review remains open.
 
-**File coverage:** 539 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 650 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**2 Chronicles:** chapter 00 plus 01–36 written or revised in the functional Savior Test form. The overview traces the prepared heart, the divine presence and the LORD's eyes and heart, inheritance and possession (including both occurrences of H5159), the mercy shown by Ephraim's princes, Hezekiah's passover, the captivity and God's invitation to return. Existing 08 research, title and image retained in the revised page. All chapter titles and URLs aligned; owner review remains open.
+
+**File coverage:** 574 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 615 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -31,7 +33,7 @@ Snapshot: 2026-12-29, from the repository's main-branch root tree plus the Judge
 | 1 Kings | 22/22 | Yes | None | Functional Savior Test reviewed, 00–22; awaiting owner's live review |
 | 2 Kings | 25/25 | Yes | None | Functional Savior Test reviewed, 00–25; awaiting owner's live review |
 | 1 Chronicles | 29/29 | Yes | None | Functional Savior Test reviewed, 00–29; awaiting owner's live review |
-| 2 Chronicles | 1/36 | No | 1–7, 9–36 | Not yet complete by file coverage |
+| 2 Chronicles | 36/36 | Yes | None | Functional Savior Test reviewed, 00–36; awaiting owner's live review |
 | Ezra | 3/10 | No | 4–10 | Not yet complete by file coverage |
 | Nehemiah | 0/13 | No | 1–13 | Not yet complete by file coverage |
 | Esther | 10/10 | Yes | None | All chapter files present; edition not re-audited |
