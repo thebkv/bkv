@@ -25,7 +25,7 @@ permalink: /1corinthians11/
 
 Paul begins by establishing the order through which divine life is communicated:
 
-> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God.
+> But I would have you know, that the head of every man is Christ; and the head of the woman is the man; and the head of Christ is God. 
 
 The head represents the source from which direction and authority are received. Jesus demonstrated this relationship throughout His earthly ministry. He received from the Father and directed all that He did according to the Father's will.
 
