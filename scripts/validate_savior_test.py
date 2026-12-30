@@ -44,11 +44,15 @@ def main():
     if canon != args.chapters:
         raise SystemExit(f"Corpus gives {canon} chapters for {args.book}, expected {args.chapters}")
     index = (root / "_data/chapters.yaml").read_text(encoding="utf-8")
-    match = re.search(r"(?ms)^    - title: " + re.escape(args.book) + r"\s*\n(.*?)(?=^    - title:|^\s*- section:|\Z)", index)
+    # Major books and books nested under the Minor Prophets use different indentation.
+    match = re.search(r"(?ms)^( {4}| {6})- title: " + re.escape(args.book) + r"[ \t]*\n(.*?)(?=^ {0,6}- (?:title|section):|\Z)", index)
     if not match:
         raise SystemExit("Book not found in chapters.yaml")
     entries = {}
-    for m in re.finditer(r"(?m)^      - chapter: (\d+)\s*\n        bkv_title: (.+)\n        url: (/.+?/)", match[1]):
+    chapter_indent = match[1] + "  "
+    field_indent = chapter_indent + "  "
+    entry_pattern = r"(?m)^" + chapter_indent + r"- chapter: (\d+)\s*\n" + field_indent + r"bkv_title: (.+)\n" + field_indent + r"url: (/.+?/)"
+    for m in re.finditer(entry_pattern, match[2]):
         n = int(m[1])
         assert n not in entries, f"Duplicate chapter {n} in index"
         entries[n] = (m[2].strip().strip('"\''), m[3])

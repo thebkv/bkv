@@ -1,6 +1,6 @@
 # BKV chapter completion register
 
-Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles and 2 Chronicles completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles and Zephaniah completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
@@ -16,7 +16,9 @@ Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judge
 
 **2 Chronicles:** chapter 00 plus 01–36 written or revised in the functional Savior Test form. The overview traces the prepared heart, the divine presence and the LORD's eyes and heart, inheritance and possession (including both occurrences of H5159), the mercy shown by Ephraim's princes, Hezekiah's passover, the captivity and God's invitation to return. Existing 08 research, title and image retained in the revised page. All chapter titles and URLs aligned; owner review remains open.
 
-**File coverage:** 574 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 615 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**Zephaniah:** chapter 00 plus 01–03 written in the functional Savior Test form. The overview examines the name and its related hiding verbs in Psalms 27 and 31, the progress from complacency and self-sufficiency to the LORD in the midst, the meek receiving the inheritance, and the reversal of Babel in the giving of a pure language. Chapter titles and URLs aligned; owner review remains open.
+
+**File coverage:** 577 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 612 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -55,7 +57,7 @@ Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judge
 | Micah | 0/7 | No | 1–7 | Not yet complete by file coverage |
 | Nahum | 1/3 | Yes | 2–3 | Not yet complete by file coverage |
 | Habakkuk | 0/3 | No | 1–3 | Not yet complete by file coverage |
-| Zephaniah | 0/3 | No | 1–3 | Not yet complete by file coverage |
+| Zephaniah | 3/3 | Yes | None | Functional Savior Test reviewed, 00–03; awaiting owner's live review |
 | Haggai | 2/2 | Yes | None | All chapter files present; edition not re-audited |
 | Zechariah | 0/14 | No | 1–14 | Not yet complete by file coverage |
 | Malachi | 0/4 | No | 1–4 | Not yet complete by file coverage |

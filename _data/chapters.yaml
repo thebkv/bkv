@@ -2481,14 +2481,20 @@ sections:
         - chapter: 3
           bkv_title: 'The Prayer of Shigionoth: Rejoicing in God in Every Circumstance'
       - title: Zephaniah
-        subtitle: 'The Book of Refining: The Burning Day and the Restored Remnant'
+        subtitle: 'The LORD Hides and Restores the Remnant'
         chapters:
+        - chapter: 0
+          bkv_title: "Hidden in the Day of the LORD"
+          url: /zephaniah00/
         - chapter: 1
-          bkv_title: The Great Day of the Lord Sweeps Away Complacency
+          bkv_title: "I Will Search Jerusalem with Candles"
+          url: /zephaniah01/
         - chapter: 2
-          bkv_title: Seek Righteousness Before the Day of Wrath
+          bkv_title: "Seek Meekness"
+          url: /zephaniah02/
         - chapter: 3
-          bkv_title: The Lord Sings Over the Humble and Afflicted Remnant
+          bkv_title: "The LORD in the Midst of Thee"
+          url: /zephaniah03/
       - title: Haggai
         subtitle: 'The Book of Priorities: Rebuilding the House of Presence'
         chapters:
