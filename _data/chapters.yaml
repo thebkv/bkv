@@ -2539,16 +2539,23 @@ sections:
         - chapter: 14
           bkv_title: 'The Feet Stand on Mount Olivet: Holy Unto the Lord'
       - title: Malachi
-        subtitle: 'The Book of Remembrance: The Sun of Righteousness and Final Realignment'
+        subtitle: 'My Messenger: Return unto Me'
         chapters:
+        - chapter: 0
+          bkv_title: "My Messenger"
+          url: /malachi00/
         - chapter: 1
-          bkv_title: Love Affirmed, Polluted Offerings Rebuked
+          bkv_title: "Where Is Mine Honour?"
+          url: /malachi01/
         - chapter: 2
-          bkv_title: Priestly Covenant Corrupted and Unfaithfulness Exposed
+          bkv_title: "Take Heed to Your Spirit"
+          url: /malachi02/
         - chapter: 3
-          bkv_title: 'The Messenger Prepares the Way: The Refiner’s Fire'
+          bkv_title: "Return Unto Me"
+          url: /malachi03/
         - chapter: 4
-          bkv_title: The Sun of Righteousness Arises and Elijah Sent First
+          bkv_title: "The Sun of Righteousness"
+          url: /malachi04/
 - section:
     number: 5
     name: The Good News

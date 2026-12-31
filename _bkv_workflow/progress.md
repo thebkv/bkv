@@ -1,6 +1,6 @@
 # BKV chapter completion register
 
-Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles and Zephaniah completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zephaniah and Malachi completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
@@ -18,7 +18,9 @@ Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judge
 
 **Zephaniah:** chapter 00 plus 01–03 written in the functional Savior Test form. The overview examines the name and its related hiding verbs in Psalms 27 and 31, the progress from complacency and self-sufficiency to the LORD in the midst, the meek receiving the inheritance, and the reversal of Babel in the giving of a pure language. Chapter titles and URLs aligned; owner review remains open.
 
-**File coverage:** 577 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 612 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**Malachi:** chapter 00 plus 01–04 written in the functional Savior Test form. The overview follows the name and the messenger, the opening declaration of the Father's love, the questions of Israel, the final Old Testament occurrences of H5159 and H5459, the contrasting returns of Edom and Jacob, purification of the offerer, and the preparation through Moses and Elijah for the coming of Jesus. All chapters and index entries aligned; owner review remains open.
+
+**File coverage:** 581 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 608 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, Malachi, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -60,7 +62,7 @@ Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judge
 | Zephaniah | 3/3 | Yes | None | Functional Savior Test reviewed, 00–03; awaiting owner's live review |
 | Haggai | 2/2 | Yes | None | All chapter files present; edition not re-audited |
 | Zechariah | 0/14 | No | 1–14 | Not yet complete by file coverage |
-| Malachi | 0/4 | No | 1–4 | Not yet complete by file coverage |
+| Malachi | 4/4 | Yes | None | Functional Savior Test reviewed, 00–04; awaiting owner's live review |
 | Matthew | 15/28 | Yes | 11, 14–15, 17–22, 24–25, 27–28 | Not yet complete by file coverage |
 | Mark | 3/16 | No | 3, 5–16 | Not yet complete by file coverage |
 | Luke | 12/24 | Yes | 8–16, 18–20 | Not yet complete by file coverage |
