@@ -144,6 +144,24 @@ These are contextual functional readings to use with their biblical evidence, ra
 | The LORD in the midst | 3:5, 15, 17; John 14:23 | The Father's presence revealed first in judgment and then in the saving fellowship of His restored kingdom. |
 | Turn back captivity | 2:7; 3:20 | God's return of those driven away to fellowship and service in their inheritance. |
 
+## And notice something else.
+
+At Babel, the people say:
+Let us make us a name.
+— Genesis 11:4
+
+At the very end of Zephaniah, God says:
+For I will make you a name and a praise among all people of the earth.
+— Zephaniah 3:20
+
+The very thing man attempted to obtain for himself at Babel, the Father ultimately gives him.
+
+And Jesus says:
+I have manifested thy name unto the men which thou gavest me out of the world: thine they were, and thou gavest them me.
+— John 17:6
+
+This takes us straight back to our research on inheritance. Man attempts to acquire for himself what the Father has always intended to give him.
+
 ## Chapters
 
 ### [01 — I WILL SEARCH JERUSALEM WITH CANDLES]({{ '/zephaniah01/' | relative_url }})
