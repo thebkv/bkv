@@ -1,6 +1,6 @@
 # BKV chapter completion register
 
-Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zephaniah, Malachi and Job completion, plus a focused Deuteronomy 00 and 08 pass. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2026-12-31, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zephaniah, Malachi and Job completion, plus a focused Deuteronomy 00 and 08 pass and completion of the three letters of John. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
@@ -24,7 +24,9 @@ Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judge
 
 **Deuteronomy:** focused pass on 00 and 08 only. Rebuilt the overview around the words of Moses, the Father's inheritance, remembrance and possession, and the distinction between divine provision and the gift of inward perception (29:4; 30:6). Chapter 08's functional MSFR and Matthew 4:4 test are complete; 00's initial glosses are provisional pending remaining chapters. Existing 01, 02, 06, 18, 19 and 20 remain unchanged, except that the index now links to 02 and uses its existing title. Owner review remains open. Follow-up: 08 now has a complete 20-verse KJV/BKV/MSFR reading and contextual concordance of H2428 (wealth/capability/valor), with the prosperity interpretation tested through Jesus; 00's related glosses were expanded.
 
-**File coverage:** 621 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 568 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Job, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, Malachi, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**1 John, 2 John and 3 John:** all three 00 overviews and seven canonical chapters written in the functional Savior Test form. The sequence follows manifested life and fellowship, discernment of what enters the house, and reception of those sent by Christ. Concordance work distinguishes *bios* (life/goods) from *zōē* (life in the Son), the anointing, and the prosperous journey of *euodoō*; the wish for Gaius' well-being is distinguished from a guarantee of outward wealth. Chapter titles and URLs aligned. Owner review remains open.
+
+**File coverage:** 628 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 561 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Job, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, Malachi, 1 Corinthians, Galatians, Philippians, 1 Timothy, 1 John, 2 John, 3 John, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -89,9 +91,9 @@ Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judge
 | James | 4/5 | No | 5 | Not yet complete by file coverage |
 | 1 Peter | 1/5 | Yes | 1–2, 4–5 | Not yet complete by file coverage |
 | 2 Peter | 0/3 | No | 1–3 | Not yet complete by file coverage |
-| 1 John | 0/5 | No | 1–5 | Not yet complete by file coverage |
-| 2 John | 0/1 | No | 1 | Not yet complete by file coverage |
-| 3 John | 0/1 | No | 1 | Not yet complete by file coverage |
+| 1 John | 5/5 | Yes | None | Functional Savior Test reviewed, 00–05; awaiting owner's live review |
+| 2 John | 1/1 | Yes | None | Functional Savior Test reviewed, 00–01; awaiting owner's live review |
+| 3 John | 1/1 | Yes | None | Functional Savior Test reviewed, 00–01; awaiting owner's live review |
 | Jude | 1/1 | No | None | All chapter files present; edition not re-audited |
 | Revelation | 22/22 | Yes | None | All chapter files present; edition not re-audited |
 

@@ -3286,28 +3286,44 @@ sections:
       - chapter: 3
         bkv_title: Scoffers Scorn the Coming, Day of the Lord, and New Heavens
     - title: 1 John
-      subtitle: 'The Book of Fellowship: Light, Love, and Certainty of Assurance'
+      subtitle: 'The Life of the Father in His Children'
       chapters:
+      - chapter: 0
+        bkv_title: "The Life of the Father in His Children"
+        url: /1john00/
       - chapter: 1
-        bkv_title: Word of Life Handled, Walking in Light, Cleansing from Sin
+        bkv_title: "Walk in the Light"
+        url: /1john01/
       - chapter: 2
-        bkv_title: Advocate with the Father, New Commandment, Overcoming Evil One
+        bkv_title: "The Anointing Abideth in You"
+        url: /1john02/
       - chapter: 3
-        bkv_title: 'Behold What Manner of Love: Living as Children of God'
+        bkv_title: "Now Are We the Sons of God"
+        url: /1john03/
       - chapter: 4
-        bkv_title: 'Testing the Spirits: God Is Love and Casts Out Fear'
+        bkv_title: "He First Loved Us"
+        url: /1john04/
       - chapter: 5
-        bkv_title: 'Overcoming the World: The Three Witnesses and Assurance of Life'
+        bkv_title: "He That Hath the Son Hath Life"
+        url: /1john05/
     - title: 2 John
-      subtitle: 'The Book of Truth and Love: Abiding in Sound Doctrine'
+      subtitle: 'The House Where Truth Abides'
       chapters:
+      - chapter: 0
+        bkv_title: "The House Where Truth Abides"
+        url: /2john00/
       - chapter: 1
-        bkv_title: Walking in Truth and Beware of Deceivers
+        bkv_title: "Abide in the Doctrine of Christ"
+        url: /2john01/
     - title: 3 John
-      subtitle: 'The Book of Hospitality: Supporting Truth and Rejecting Ambition'
+      subtitle: 'The Prosperity of the Soul'
       chapters:
+      - chapter: 0
+        bkv_title: "The Prosperity of the Soul"
+        url: /3john00/
       - chapter: 1
-        bkv_title: Gaius Commended, Diotrephes Warned, Demetrius Approved
+        bkv_title: "Fellowhelpers to the Truth"
+        url: /3john01/
     - title: Jude
       subtitle: 'The Book of Contending: Contending Earnestly for the Faith Once Delivered'
       chapters:
