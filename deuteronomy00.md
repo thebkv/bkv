@@ -2,7 +2,7 @@
 book: "Deuteronomy"
 chapter: 0
 title: "Remember the Way"
-version: "2.0"
+version: "2.1"
 updated: "2026-12-30"
 focus:
   - "Remembering the Father who gave the inheritance."
@@ -87,6 +87,8 @@ Three closely related warnings occur before Israel crosses.
 
 God brings the disciple out of a way of life in which he looks to his own work for life and into one in which he receives from the Father. As the disciple gains new capacities, he may use those very capacities to rebuild the old relationship under a new name. In 12:8–9, Moses says Israel is not to continue doing what is right in its own eyes, for it has not yet come to its rest and inheritance. We later see that warning realized at the end of Judges (21:24–25).
 
+In [chapter 08]({{ '/deuteronomy08/' | relative_url }}), we examine the expression *asah chayil*, translated get wealth, in every verse that establishes the relationship. The same words are used of doing valiantly, worthily and virtuously (Numbers 24:18; Ruth 4:11; Psalm 60:12; Proverbs 31:29). Jesus distinguishes faithful stewardship of outward resources from the true riches (Luke 16:11). The Father gives the disciple both the life he receives and the capacity to bring forth its fruit; the man is warned against using the abundance of the gift as his evidence of independent life.
+
 ## Words Received Before Full Sight
 
 Deuteronomy contains a particularly important distinction. God has sustained Israel for forty years, feeding them manna and preserving their raiment and their feet (8:3–4; 29:5–6). Yet Moses says:
@@ -129,9 +131,12 @@ These are the principal book-level glosses and those established in the present 
 | Bread | H3899; Deuteronomy 8:3, 9; Matthew 4:4 | The means by which the man is nourished; its life-giving efficacy depends on the Father's provision, whether received as manna or the fruit of the land. |
 | Raiment and foot | Deuteronomy 8:4; 29:5; Nehemiah 9:20–21 | The covering and capacity for walking that God has preserved through the disciple's trial. A more specific individual symbolism remains open. |
 | Good land | Deuteronomy 8:7–10; 11:10–12 | The life the Father gives to the disciple in which he can receive nourishment, dwell and exercise the capacities God provides. |
+| Springs and fountains | 8:7; Genesis 16:7; H5869 (*ayin*, fountain/eye); John 4:14; 7:38–39 | The life of God received within the inheritance, available as a source within the man. The relation of each water feature to a separate faculty is under investigation. |
+| Fruitful crops and materials | 8:8–9; Genesis 4:22; Exodus 27:20; 28:33–34; Psalm 119:103; John 15:5 | Distinct resources for nourishment, illumination, sweetness, and productive work in the kingdom; the exact individual correspondences remain open. |
 | Inheritance (*nachalah*) | H5159; 4:20–21; 10:9; 32:9 | The distinct portion given by God, including the disciple belonging to God and God Himself being his portion. |
 | Possess (*yarash*) | H3423; Genesis 15:3–7; Deuteronomy 8:1; 15:4; 26:1 | Coming to occupy and live in what God has given, rather than merely hearing of the promise. |
-| Power to get wealth | H3581, H6213, H2428; 8:17–18 | The Father-given ability by which the man produces and acquires the resources of his life; this ability is not the man's independent source of life. |
+| Power to get wealth (*koach, asah, chayil*) | H3581, H6213, H2428; 8:17–18; Exodus 18:21, 25; Numbers 24:18; Psalm 60:12; Luke 16:11 | God gives the man the capacity to act and produce substance, strength and worthy accomplishments within His kingdom. The natural passage includes material possessions; the Father's covenant and the true riches Jesus reveals are not a promise of personal material accumulation. |
+| *Chayil* (wealth, capability, valor) | H2428; Genesis 34:29; 47:6; Exodus 14:4; 18:21; Deuteronomy 33:11; Ruth 2:1; 3:11; Proverbs 31:29 | Contextually the accumulated resources, effective strength or virtue of a man or people. It can be used in the service of God or attributed to oneself. See the verse-by-verse concordance in chapter 08. |
 | Own eyes | 12:8–9; Judges 21:25; John 5:30 | The man's faculty of discerning good, operating according to his own judgment instead of what he receives from God. |
 | Circumcised heart | 10:16; 30:6 | God's work of removing the inward resistance to Him, so that the man loves Him and lives. |
 
