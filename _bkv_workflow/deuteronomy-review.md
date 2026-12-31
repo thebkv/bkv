@@ -1,0 +1,45 @@
+# Deuteronomy functional review
+
+Updated: 2026-12-30
+
+Scope: chapter 00 and chapter 08 only, as requested. Existing chapters 01, 02, 06, 18, 19, 20 have not been revised. Chapter 02's existing index title and missing URL were corrected; other index entries remain unchanged except chapter 08. The previous 00 is preserved in Git history. Repeated abstractions and the conflation of Moses with the outer intellect were replaced by functional distinctions from Scripture, preserving the meaningful emphasis on remembrance, love, covenant and preparation.
+
+## Deuteronomy 08 functional investigation
+
+Jesus in Matthew 4:1–11 supplies the primary test. The Spirit leads Jesus into the wilderness; the devil tests Him; Jesus answers the first temptation with Deuteronomy 8:3 and the remaining temptations with language from 6:16 and 6:13/10:20. Do not conflate the devil's temptation with God's act of proving Israel. The particular hinge is the attempt to exercise received authority independently from its Giver. Secondary checks: John 6:32–35, 49–51; John 15:5; Luke 12:15.
+
+| KJV verse | Natural-reading checksum | Minimum functional role within the disciple |
+| --- | --- | --- |
+| 1 | Observe to do; live, multiply, enter and possess what God swore. | God has already promised the inheritance; obedient reception allows the man to live in it and become fruitful. |
+| 2 | Remembrance of forty years of being led; humbled and proved; heart tested for obedience. | A sustained experience of dependence discloses the allegiance of the heart; remember the One leading rather than crediting the man's own capacity. |
+| 3 | God suffers hunger, then feeds manna unknown to the fathers, to teach that life comes by what proceeds from His mouth. | The Father supplies life beyond the man's inherited or familiar means, so that he discovers the source of nourishment rather than identifying it with the food itself. Matthew 4:4 explicitly confirms this. This is not an instruction to induce hunger or neglect food. |
+| 4 | Raiment does not wear out and feet do not swell. | The Father preserves the man's covering and ability to walk even while removing familiar means of provision. Compare 29:5 and Nehemiah 9:20–21. |
+| 5 | Consider in the heart that God chastens as a father his son. | Reinterpret the wilderness through the relationship of father and child, rather than as abandonment. No general claim that every suffering is divine discipline follows. |
+| 6 | Keep commandments, walk in His ways, fear Him. | The man's walk now proceeds from what he has learned of the Father's relationship to him. |
+| 7 | Water flows from springs, depths, valleys and hills in the good land. | Water is available within the inheritance; God provides through the land into which He brings the man, rather than a life of drought. Compare 11:10–12. |
+| 8 | Distinct crops, oil and honey. | The distinct resources of the kingdom can nourish and delight the disciple through fruitful capacities. Grain, fruit, oil and honey have different literal functions; individual correspondences are not yet established. |
+| 9 | Bread without scarcity, no lack; iron and brass resources. | The inheritance includes both nourishment and resources for work; the man can now produce and act through the capacities he receives. |
+| 10 | When full, bless the LORD for the land He gave. | Gratitude preserves recognition of the Giver at the very moment the man experiences sufficiency. |
+| 11 | Forgetting is associated with failure to keep commandments. | Remembrance is a lived allegiance and not merely recall of information. |
+| 12 | Eat, be full, build and inhabit houses. | The disciple begins to live in the provision rather than experience it solely as emergency help. This new situation exposes whether he continues to recognize God. |
+| 13 | Herds, flocks, silver and gold increase. | The multiplication of resources is real, and can tempt the man to rely on what he has rather than the One who supplied it. Do not promise material prosperity. |
+| 14 | The heart is lifted up; the man forgets the LORD who brought him out of bondage. | Self-exaltation retrospectively appropriates God's work; bondage can recur within the inheritance. |
+| 15 | Recall the serpents, scorpions, drought and water out of the flinty rock. | The man has already received provision where his available resources could not produce it. God rather than the outward situation determines whether he can live. |
+| 16 | Manna unknown to the fathers; humbled and proved for good at the latter end. | Preparation has a prospective purpose; dependence learned in the wilderness is needed in the land. |
+| 17 | The man says in his heart that his power and hand produced wealth. | The central distortion occurs within: the recipient identifies himself as the source of the capacity he has received. |
+| 18 | Remember the LORD who gives power to get wealth in establishing His sworn covenant. | The man genuinely acts and acquires through power he receives; the Father's covenant, not self-generated authority, is the ground of possession. |
+| 19 | If Israel forgets, walks after other gods, serves and worships them, it will perish. | The inward claim to independence can grow into a transfer of allegiance to other sources of life. |
+| 20 | Israel will perish like the nations God destroys because they do not obey His voice. | The inheritance remains subject to the righteous judgment of the Giver. The disciple cannot retain the old allegiance and regard his position as an exemption from that judgment. |
+
+## Concordance and book-level evidence
+
+- H1697 *dabar* (words) in Deuteronomy 1:1; Devarim and Greek title research from Oxford Bibliographies and USCCB linked in 00. Contrast the king's own copy of God's law (17:18–20): his heart is not to be lifted above his brethren, like the warning in 8:14.
+- H2142 *zakar*, first Genesis 8:1 (God remembers Noah), 15 tokens in 14 Deuteronomy verses. H7911 *shakach*, 14 tokens in 13 Deuteronomy verses; 8:11, 14, 19 (double token) links forgetting, self-exaltation and other gods. First H7911 Genesis 27:45; 40:23 pairs remembering with forgetting Joseph; 41:51 uses forgetting in a distinct beneficial sense (Manasseh). Preserve contextual differentiation.
+- H5254 *nasah* first Genesis 22:1 (God tests Abraham); Exodus 16:4 tests whether Israel will walk in God's law; Deuteronomy 8:2,16 and 13:3 test the heart, particularly affection and obedience. H6031 humble in 8:2,3,16; the other senses of H6031 include affliction (26:6). Do not equate unjust human affliction with divine chastening.
+- H4161 *motsa*, rendered “every word that proceedeth” in 8:3. First Numbers 30:12 (proceeded out of lips), Numbers 33:2 (goings out), Deuteronomy 8:3 and 23:23 (what is gone out of lips); the key is what proceeds from the LORD. H4478 manna first Exodus 16:15; H3899 bread 8:3,9. Exodus 16:4,15,18,20,35; Joshua 5:12 demonstrates change from manna to fruit of land. John 6:32–35,49–51 independently distinguishes heavenly manna from true bread of life.
+- H3581 *koach*, first Genesis 4:12 strength of the ground; H2428 *chayil* first Genesis 34:29 wealth (also Deut 3:18 armed, 11:4 army, 33:11 substance). In 8:17–18 the same words for power, get/make (H6213) and wealth are retained while the giver and man's claim are distinguished. Do not reduce wealth here to money or a prosperity promise.
+- H5159 *nachalah*, 25 tokens in 22 Deuteronomy verses (first Genesis 31:14); Israel God's inheritance 4:20,9:26,29,32:9; the land Israel's inheritance 4:21,38,12:9,15:4,26:1; LORD Levi's inheritance 10:9,18:2. H3423 *yarash* first Genesis 15:3,4,7; possession and inheritance interrelated but not identical. Chapter 8 uses H3423, not H5159. Numbers 36 preserves tribal portions. Deut 11:10–12 and 12:8–9, Judges 21:24–25 establish the contrast of Father's sight with own eyes. John 17:10 and Luke 15:31 support reciprocity/belonging without collapsing the different relationships.
+- 29:4–6 repeats 8:3–4 (forty years, clothing, feet, distinct nourishment), while explicitly distinguishing the lack of heart to perceive, eyes to see and ears to hear. 30:6 identifies the LORD as the actor circumcising the heart; 10:16 voices the command to man. This preserves the BKV discovery of genuine provision before fullness of sight, without claiming an exact stage of historical salvation. 34:4,7,9 distinguishes Moses seeing from entering and Joshua receiving spirit of wisdom.
+- Book overview title intentionally retained. Only the requested chapters have been evaluated in the current form; remaining glosses and chapter-specific tests are open.
+
+Validation: retrieved exact Matthew 4:4 and John 14:23 text from the local KJV database before host disconnection. The final two-page structural, quotation, title/permalink, date and available-page index checks passed via equivalent working-session checks. The full-book validator is inappropriate for this deliberately partial pass; the local targeted check could not run because the host disconnected. No claim of a complete-book or local script pass.

@@ -1,6 +1,6 @@
 # BKV chapter completion register
 
-Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zephaniah, Malachi and Job completion. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zephaniah, Malachi and Job completion, plus a focused Deuteronomy 00 and 08 pass. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
@@ -22,7 +22,9 @@ Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judge
 
 **Job:** chapter 00 plus 01–42 written or revised in the functional Savior Test form. The overview distinguishes the LORD's testimony, Job's lament and unfolding understanding, the three friends' claims, and Elihu's intervention; traces the four uses of H2600, the hedging and creation language, the progression from hearing to sight, the four occurrences of H5159 and the daughters' inheritance, and the prayer for Job's friends. Older chapter 01–03 research is retained in Git history, with the valuable relationships incorporated and unsupported phonetic and numerical associations left provisional. Chapter titles and URLs aligned; owner review remains open. Second pass (2026-12-30): reviewed as a spiritual drama, clarified the cast and speech cycles, and expanded concordance research on Uz/counsel, comfort/repentance, blessing/cursing, name meanings and the daughters' inheritance. Revised chapter 00 and the affected chapter pages; no change in canonical coverage.
 
-**File coverage:** 620 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 569 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Job, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, Malachi, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**Deuteronomy:** focused pass on 00 and 08 only. Rebuilt the overview around the words of Moses, the Father's inheritance, remembrance and possession, and the distinction between divine provision and the gift of inward perception (29:4; 30:6). Chapter 08's functional MSFR and Matthew 4:4 test are complete; 00's initial glosses are provisional pending remaining chapters. Existing 01, 02, 06, 18, 19 and 20 remain unchanged, except that the index now links to 02 and uses its existing title. Owner review remains open.
+
+**File coverage:** 621 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 568 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Job, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, Malachi, 1 Corinthians, Galatians, Philippians, 1 Timothy, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -30,7 +32,7 @@ Snapshot: 2026-12-30, from the repository's main-branch root tree plus the Judge
 | Exodus | 30/40 | Yes | 30–39 | Not yet complete by file coverage |
 | Leviticus | 27/27 | Yes | None | Previously completed in Savior Test project; not re-audited in this pass |
 | Numbers | 9/36 | Yes | 1–3, 5–21, 25–30, 34 | Not yet complete by file coverage |
-| Deuteronomy | 6/34 | Yes | 3–5, 7–17, 21–34 | Not yet complete by file coverage |
+| Deuteronomy | 7/34 | Yes | 3–5, 7, 9–17, 21–34 | 00 and 08 reviewed in current method; other pages await individual review |
 | Joshua | 24/24 | Yes | None | Savior Test reviewed, 01–24; awaiting owner's live review |
 | Judges | 21/21 | Yes | None | Functional Savior Test re-review, 00–21; awaiting owner's live review |
 | Ruth | 4/4 | Yes | None | All chapter files present; edition not re-audited |

@@ -483,7 +483,8 @@ sections:
         bkv_title: The Failed Approach to the Promise Is Remembered
         url: /deuteronomy01/
       - chapter: 2
-        bkv_title: The Long Wilderness Circuit Comes to Its End
+        bkv_title: "Turn Northward"
+        url: /deuteronomy02/
       - chapter: 3
         bkv_title: Former Powers Are Defeated and the Inheritance Comes Into View
       - chapter: 4
@@ -496,7 +497,8 @@ sections:
       - chapter: 7
         bkv_title: The Inheritance Requires Separation from the Former Order
       - chapter: 8
-        bkv_title: Wilderness Dependence Must Be Remembered in Prosperity
+        bkv_title: "Man Doth Not Live by Bread Only"
+        url: /deuteronomy08/
       - chapter: 9
         bkv_title: The Inheritance Is Received by Grace Rather Than Self-Righteousness
       - chapter: 10
