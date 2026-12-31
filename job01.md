@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 1
 title: "Doth Job Fear God for Nought?"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Integrity"
@@ -23,6 +23,8 @@ God Himself describes Job as upright before anything is taken from him. He has a
 Satan asks whether Job fears God for nought. The same Hebrew word, *chinnam*, occurs when Laban asks Jacob why he should serve him for nought (Genesis 29:15). In Malachi 1:10 the LORD questions service for nought. The adversary supposes that Job's devotion amounts to payment for his prosperity: touch all that he has and he will curse God.
 
 Four messengers bring news of losses across the field, flocks, transport and household. Job tears his mantle, shaves his head, falls down and worships. He acknowledges that he came naked and that the LORD gave. We need to retain the distinctions between the LORD permitting the trial, Satan acting within the limit given him, and the messengers describing events. Even the phrase “fire of God” comes from a messenger. The LORD has already affirmed Job's integrity; we cannot attribute the loss to hidden wrongdoing.
+
+The audience has now heard God's testimony concerning Job before hearing the messengers or the friends who will try to explain the events. Notice also that the word for “curse” in Satan's challenge is *barak* (H1288), normally “bless,” used here euphemistically. He wants Job to reverse his relationship to the Giver. Instead Job answers in verse 21 with that same Hebrew word: “blessed be the name of the LORD.”
 
 ## The Savior Test
 

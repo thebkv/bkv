@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 21
 title: "What Profit Should We Have?"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Prosperity"
@@ -23,6 +23,8 @@ Job asks why wicked men may live long, raise families, enjoy wealth and die in c
 Job can see that the apparent increase of a household does not tell him what its owner loves. He himself refuses the counsel of the wicked, even while acknowledging their good fortune. Both the man who dies in abundance and the one who dies in bitterness return to the dust.
 
 In 21:30 Job speaks of a day of destruction. The disciple need not deny divine judgment because it is not manifested at the moment he expects it. Nor can he conclude from his own present loss that the Father has condemned him.
+
+The chapter ends with Job asking why his friends comfort him in vain (21:34, H5162). He has tested the conclusion underlying their assurances against what he knows of the world. The disciple can reject a false explanation without rejecting his relationship with God.
 
 ## The Savior Test
 

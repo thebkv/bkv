@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 33
 title: "I Have Found a Ransom"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Hearing"
@@ -23,6 +23,8 @@ Elihu identifies himself as formed of the same clay as Job, whose desire for a w
 He proposes that God may open the ear through a dream to withdraw man from his own purpose and pride; discipline can operate even when the man has not perceived God's voice. This offers a possibility of understanding beyond the three friends' demand that Job confess an antecedent wicked act.
 
 Elihu next describes the man near the pit and a messenger, an interpreter, one among a thousand. The language changes to gracious deliverance: “I have found a ransom.” The man prays, sees God's face with joy and receives righteousness. Elihu presents this as a possibility of God's repeated work towards life and light. He does not establish by it that all Job's pain was produced by the same cause.
+
+Job had asked for a daysman who could lay his hand on both him and God (9:33), and for someone to plead for him (16:21). Elihu now speaks of the messenger and ransom, and a man who sees God's face with joy (33:26). The descent from spoken explanations into a need for direct sight is becoming clearer. Jesus identifies Himself as the one who gives His life a ransom.
 
 ## The Savior Test
 

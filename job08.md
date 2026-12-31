@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 8
 title: "Enquire of the Former Age"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Bildad"
@@ -23,6 +23,8 @@ Bildad asks whether God perverts judgment. He supposes that Job's children may h
 His images of the plant deprived of water and the spider's web are recognizable pictures of fragile trust. A man who forgets God can indeed build a house that will not endure. Bildad's error is in confidently applying his principle to Job's household without knowing God's dealings with it.
 
 We have already heard the LORD describe Job as upright. The disciple can respect previous generations and still recognize that knowledge of a general principle does not supply the missing facts of a particular judgment.
+
+Bildad is the voice of what the disciple has learned from earlier authorities. The words of the fathers can contain truth, just as Jesus recognized that Moses taught concerning Him. Yet it is possible for the disciple to cling to conclusions passed down by others even when the circumstances demand a judgment he has never received from God.
 
 ## The Savior Test
 

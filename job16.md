@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 16
 title: "My Witness Is in Heaven"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Comfort"
@@ -23,6 +23,8 @@ Job imagines his friends' souls in his place. He says he could heap reproaches u
 Job feels that even the visible wasting of his body has become a witness against him. His friends scorn him, and he describes his suffering in terms of being delivered to ungodly men. Yet he declares that his witness is in heaven and his record is on high. He pours his tears unto God and wishes for someone to plead for a man as he would for his neighbour.
 
 The disciple can recognize this longing for an authority that knows the man apart from other people's verdicts. Job cannot yet receive an answer directly, but has turned his appeal toward the One who knows his heart.
+
+The word translated “comforters” is *nacham* (H5162), the same word used for the friends' intended comfort at 2:11. Job will describe himself as a comforter of mourners (29:25), repent after seeing God (42:6), and be comforted at the restoration (42:11). These related uses reveal how much the disciple needs the Father's actual consolation.
 
 ## The Savior Test
 

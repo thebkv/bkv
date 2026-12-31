@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 25
 title: "How Then Can Man Be Justified?"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Bildad"
@@ -23,6 +23,8 @@ Bildad acknowledges God's dominion, peace and light, which rises upon all. He th
 This is the shortest of the friends' speeches. Bildad can describe the disparity between God and man, but his words have brought Job no nearer to God. The question of how a man may be justified remains unanswered by their discourse.
 
 Job's suffering has not made him less worthy of God's hearing than another man. The disciple can confess his own need of God while continuing to trust that the Father who made him can receive him.
+
+The three friends have almost exhausted their discourse. Zophar has no third named speech, and Bildad's last response contains only six verses. The disciple's learned explanations have ceased to provide the living understanding he needs; Job will continue speaking until his own words are ended.
 
 ## The Savior Test
 

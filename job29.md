@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 29
 title: "I Was Eyes to the Blind"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Service"
@@ -23,6 +23,8 @@ Job remembers God's candle shining upon his head, guiding him through darkness. 
 Job explains why: he had delivered the poor who cried, searched out the cause he did not know, and defended those without helpers. He was eyes to the blind and feet to the lame. This directly contradicts the particular accusations Eliphaz made in chapter 22.
 
 In those days Job expected to live long in his nest. Others waited on his speech as for rain. His remembered authority and care were real, but he could not yet see beyond the life he anticipated for himself. When the LORD speaks of providing rain where no man is in 38:26–27, He will reveal that His care extends even beyond Job's field of service.
+
+Job formerly comforted the mourners (29:25, H5162). We can now see why he immediately recognized the failure of his friends, who came for just that purpose but supplied explanations in place of help. In chapter 42 he will return to the work of mercy from a deeper relationship with God.
 
 ## The Savior Test
 

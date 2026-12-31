@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 28
 title: "Where Shall Wisdom Be Found?"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Wisdom"
@@ -23,6 +23,8 @@ Man sets an end to darkness in the mines, breaks into rock, discovers precious t
 God sees the ends of the earth. He gives the winds their weight and the waters their measure, knows wisdom's way and declares it to man. Finally Job says that the fear of the Lord is wisdom, and to depart from evil is understanding. Compare the description of Job at the very beginning: he fears God and eschews evil.
 
 This is a striking return to the original relationship, now expressed as wisdom. The disciple need not discard what God had already established in him. He can recognize its source more fully, rather than attempt to arrive at God through the powers of his own investigation.
+
+There is a striking connection with Eliphaz, whose name Strong's relates to fine gold (*paz*, H6337). In all Job, that Hebrew word appears here at 28:17: the exchange for wisdom shall not be for jewels of fine gold. Even the most precious things the disciple has acquired cannot purchase the Father's wisdom.
 
 ## The Savior Test
 

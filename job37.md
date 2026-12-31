@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 37
 title: "Stand Still, and Consider"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Elihu"
@@ -23,6 +23,8 @@ Elihu's heart trembles as he speaks of God's thunder and lightning. He describes
 The same kind of event can serve a different purpose according to God's intention. This is a considerable change from the simple explanations with which Job's friends began. Elihu asks Job to stand still and consider whether he understands the clouds, the sky or the light. He admits that they cannot order what they should say because of darkness.
 
 The wind passes and clears the clouds, but Elihu has not established a complete explanation of the trial. The LORD will answer next, out of a whirlwind. The disciple can recognize the point at which he has heard enough about God and needs to receive God's own communication.
+
+This is the last human speech before God answers. Even the younger speaker who recognizes the Almighty as the source of understanding says that he cannot order his own speech because of darkness (37:19). The disciple's capacity to speak about God has reached its limit; the next voice belongs to the LORD.
 
 ## The Savior Test
 

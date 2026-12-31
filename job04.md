@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 4
 title: "Who Ever Perished, Being Innocent?"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Eliphaz"
@@ -23,6 +23,8 @@ Eliphaz remembers how Job strengthened feeble knees and supported those who were
 He recalls a mysterious night encounter: fear, trembling, a spirit whose form he could not discern, and a voice asking whether man can be more pure than his Maker. Even if the question concerning man's purity is sound, Eliphaz has not established that Job's calamity resulted from his sin.
 
 The disciple can recognize the temptation to take an experience of spiritual insight and make it the basis for judging what is hidden in another part of his kingdom. The LORD has already called Job upright. At the end God will expressly rebuke Eliphaz and his friends for what they have said of Him.
+
+Eliphaz's name is traditionally related to God and fine gold; his Temanite designation recalls the wisdom associated with Teman (Jeremiah 49:7). Within this drama he is the disciple drawing conclusions from what he has previously seen and heard. Chapter 28 will show that even fine gold (H6337, the proposed second element of Eliphaz's name) cannot buy wisdom.
 
 ## The Savior Test
 

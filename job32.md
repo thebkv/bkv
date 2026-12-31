@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 32
 title: "The Inspiration of the Almighty"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Elihu"
@@ -23,6 +23,8 @@ The friends have ceased because they cannot answer Job. Elihu has waited because
 Elihu says that there is a spirit in man and that the inspiration of the Almighty gives understanding. The word for inspiration is *neshamah* (H5397), the word used of the breath of life God breathes into man in Genesis 2:7. He finds that the length of a man's experience does not establish the wisdom of his judgment.
 
 Elihu describes himself as a vessel full of unvented wine, constrained to speak. He says he wishes to avoid partiality. The disciple may recognize a new possibility of understanding after his previous explanations have failed. We should remember, however, that Elihu is still a speaker whose claims must be tested; the LORD has yet to speak from the whirlwind.
+
+Elihu's name is commonly understood as “He is my God”; his father's name Barachel means “God has blessed” (H1288 and H410). The name of his father recalls the central relationship in chapters 1 and 2: Job blesses the LORD even when the outward blessings are removed. The word of the younger man suggests a further stage in recognizing the Giver as the source of understanding. Huz (Uz, H5780) and Buz are brothers in Genesis 22:21; Elihu's Buzite designation provides a further genealogical clue, though its individual role remains open.
 
 ## The Savior Test
 

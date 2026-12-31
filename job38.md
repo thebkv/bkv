@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 38
 title: "Where Wast Thou?"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Creation"
@@ -23,6 +23,8 @@ The LORD answers Job, but does not begin by explaining the council of chapters 1
 Job had wished his day to be darkness. God now asks him whether he has ever commanded the morning or knows where light and darkness dwell. The morning can shake the wicked out of the earth. God sends rain on the wilderness where no man lives, that tender herbs may grow.
 
 The LORD asks who placed wisdom within the inward parts and gave understanding to the heart (38:36). The disciple discovers that he has been considering the Maker through only a very small part of the kingdom. Even the insight with which he formerly questioned God was given him by God.
+
+The LORD's opening question is about darkening counsel by words without knowledge (38:2). The drama began in the land of Uz, a name Strong's associates with consulting (H5779). Now the man who has listened to competing counsel encounters the One who knows the creation and the man within it. God speaks beyond the knowledge that the counsellors and Job have claimed.
 
 ## The Savior Test
 

@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 11
 title: "Canst Thou by Searching Find Out God?"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Zophar"
@@ -24,9 +24,11 @@ His call to prepare the heart, put away iniquity and stretch out the hands to Go
 
 The disciple can hear this voice within himself whenever he tries to supply certainty about a spiritual condition he has not understood. God alone can disclose the actual error.
 
+Eliphaz offered his observations and Bildad appealed to his fathers. Zophar now wants God Himself to speak, but has already decided what God would say. Within the disciple this is the temptation to hear an answer he has supplied for himself as though it came from the Father.
+
 ## The Savior Test
 
-> Judge not, that ye be not judged. For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again.
+> JUDGE not, that ye be not judged. For with what judgment ye judge, ye shall be judged: and with what measure ye mete, it shall be measured to you again.
 >
 > Matthew 7:1–2
 

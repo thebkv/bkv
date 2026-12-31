@@ -2,10 +2,10 @@
 book: "Job"
 chapter: 0
 title: "Now Mine Eye Seeth Thee"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
-  - "The reason the disciple serves God."
+  - "The drama of the kingdom within and the reason the disciple serves God."
   - "God's real judgment and the limits of inherited explanations."
   - "The progression from hearing about God to seeing Him."
   - "Intercession, restoration and inheritance."
@@ -25,11 +25,46 @@ At the end, Job says that he had heard of God by the hearing of the ear, but now
 
 ## The Name
 
-*Job* is *Iyyov* (אִיּוֹב, H347; Paleo-Hebrew 𐤀𐤉𐤅𐤁). Strong's relates the name to *ayav* (H340), to be hostile to someone, and gives the sense of one hated or persecuted. The name is not a declaration that God hates Job. Quite the opposite: the LORD identifies him as His servant and testifies to his integrity.
+*Job* is *Iyyov* (אִיּוֹב, H347; Paleo-Hebrew 𐤀𐤉𐤅𐤁), approximately ee-YOV. Strong's relates the name to *ayav* (H340), to be hostile, and proposes one hated or persecuted. An alternative supported by ancient West Semitic personal names is “Where is my father?” (see the [Encyclopedia of the Bible, Job](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Job) and the [UBS Dictionary of Biblical Hebrew, H347](https://freely-given.org/OBD/UBS/Heb/%D7%90%D6%B4%D7%99%D6%BC%D6%B9%D7%95%D7%91.htm)). Both are interesting research clues; the Hebrew name's origin is not settled by the narrative alone.
+
+Where is my Father? Consider Job's search in 23:3–9, his confidence that God knows his way in 23:10, and his declaration in 42:5 that he now sees God. Jesus tells Philip that the man who has seen Him has seen the Father (John 14:8–9). The possibility that this question lies within Job's very name is worth considering. God's opening testimony establishes that Job is His servant; the trial does not mean the Father has ceased to love him.
 
 Throughout the book, Job experiences opposition to the relationship he has had with God. The adversary questions his fidelity, his friends become accusers, and Job comes to feel that God Himself regards him as an enemy (13:24; 19:11). At the end, the LORD Himself tells those friends to seek Job's prayer. God accepts the very man they have condemned.
 
-The name Uz (*Uts*, H5780) first appears in Genesis 10:23, among the children of Aram. Lamentations 4:21 associates the land of Uz with Edom, but the book of Job does not settle its precise geographical identification. Its function here is Job's inhabited land, the kingdom in which he has a household, responsibilities and substance. Earlier BKV notes connected the sound of Uz with English “us” and Job with “you.” These are English-language associations, not Hebrew derivations, and are not sufficient grounds for the inward meanings. The relationships in the book and Jesus' teaching supply the functional evidence.
+The name Uz (*Uts*, H5780) first appears in Genesis 10:23, among the children of Aram. Lamentations 4:21 associates the land of Uz with Edom, but the book of Job does not settle its precise geographical identification. We can sharpen its functional meaning by investigating the name itself. Strong's H5780 proposes a relationship to the verb *uts* (H5779, “consult”). The verb occurs in Judges 19:30, where Israel is called to take advice and speak its mind, and in Isaiah 8:10, where we read:
+
+> Take counsel together, and it shall come to nought; speak the word, and it shall not stand: for God is with us.
+
+In Job, the counsellors do indeed gather, offer advice, and speak their minds; God eventually speaks for Himself. If the proposed lexical relationship is sound, Uz can be understood as the inhabited kingdom in which the man forms, weighs and revises his understanding. Charles Fillmore, in his *Metaphysical Bible Dictionary*, entry “Uz,” likewise connects the land with the formation of conclusions in man's mind. This is a working gloss, grounded in the action of the book rather than the name alone.
+
+### An interesting note: You in the land of Us
+
+With the Hebrew name Job spoken roughly as *Yov* (or *Yob* as a simplified transliteration), the ear of an English-speaking disciple may hear an echo of “you”; the written name Uz may suggest “us.” Imagine the opening of the drama with yourself in Job's place, in the land of us. Wayne Stiles has independently used the Uz/Us play on words in his article [The Land of Uz in the Bible and the Land of Us](https://www.waynestiles.com/blog/the-land-of-uz-and-the-land-of-us/). This is an English-language mnemonic, not a claim that the Hebrew words mean the English pronouns or that the ancient author intended an English pun. The deeper reason to read the drama this way comes from Jesus' teaching about the kingdom within (Luke 17:21).
+
+## Job as a Play: The Drama Within the Disciple
+
+Job is particularly suited to reading as a play. The opening and closing narratives frame an extensive series of speeches in poetry. [Yale Bible Study's introduction to Job](https://yalebiblestudy.org/courses/wisdom-literature/lessons/job-prologue-study-guide/) describes this literary construction. The possibility of reading Job as a parable is even discussed in the Babylonian Talmud ([Bava Batra 15a:15–16](https://www.sefaria.org/Bava_Batra.15a?lang=bi)), where a sage proposes a parable and his interlocutor challenges that reading. We need not decide the historical question to recognize a drama within the disciple. Jesus often reveals spiritual relationships through stories whose distinct characters confront one another.
+
+The most important dramatic device is that the audience hears the LORD's judgment before Job or his companions know it. We enter the dialogue knowing that the LORD identifies Job as upright and that the trial was without cause (1:8; 2:3). As the characters speak, we can recognize how easily a man mistakes his own explanation for God's judgment. Jesus supplies the standard: judge righteous judgment instead of judging according to appearance (John 7:24).
+
+| Character | Part in the inward drama | Decisive evidence |
+| --- | --- | --- |
+| The LORD | The Father who knows the man, establishes the limits of the trial, reveals Himself and restores the kingdom. His testimony precedes the man's knowledge of it. | 1:8; 2:3, 6; 38:1; 40:8; 42:7–10 |
+| Satan | The adversarial voice that questions whether devotion to God is genuine or a bargain for protection, prosperity and bodily safety. | 1:9–11; 2:4–5; Luke 22:31–32 |
+| Job | The disciple himself: already faithful in much, suffering, seeking an explanation from God, and ultimately receiving His direct judgment and presence. | 1:1; 13:3; 19:25–27; 23:3–10; 42:5 |
+| Job's wife | The voice of immediate self-preservation within a close relationship also suffering the loss, urging him to yield the very integrity the adversary challenged. | 2:9–10; 19:17 |
+| The four messengers | Successive reports by which Job learns that his earthly security has collapsed. We can distinguish what is reported from the cause attributed to it. | 1:14–19 |
+| Eliphaz | The disciple's interpretation of his own experience and spiritual impressions; he mistakes what he has seen for sufficient grounds to judge an unseen cause. | 4:7–17; 5:27; 15:17–19; 22:5–9 |
+| Bildad | Received tradition and reasoning about divine justice; the disciple applies a rule learned from the fathers without knowing God's judgment in this case. | 8:3–8; 18:5–21; 25:4–6 |
+| Zophar | The disciple's certainty about hidden guilt and deserved recompense; he tries to compel repentance while conceding that he cannot search out God. | 11:5–7, 13–19; 20:2–5, 29 |
+| Elihu | An emerging ability to recognize that understanding comes from God's own inspiration and that the man cannot justify himself by condemning God. He remains a human speaker, subject to discernment. | 32:1–8; 33:14–28; 37:13, 19; 38:1 |
+| The daughters | Distinct aspects of the restored kingdom, each identified by name and expressly given an inheritance amongst their brothers. | 1:2–5; 42:13–15 |
+
+The three friends enter together as comforters, speak separately as accusers, and finally approach Job together with an offering. The Father receives Job's prayer for them. The disciple need not discard every capacity for experience, reasoning or discernment that he has used wrongly. These capacities can come under God's own judgment and serve the restored kingdom.
+
+Notice the order of the speeches. Eliphaz speaks three times (4–5, 15, 22), Bildad three times (8, 18, 25), and Zophar twice (11, 20). In the third round Zophar has no named speech, and Bildad's final speech is just six verses. Job continues his defence until 31:40; the three stop answering at 32:1. The younger Elihu, who has been listening, then speaks through chapter 37. Only thereafter does the LORD answer from the whirlwind. The disciple can exhaust one source of explanation after another and come to the point at which he is able to hear what he could not establish through his own discourse.
+
+Charles Fillmore's *Metaphysical Bible Dictionary* (see “Job,” “Uz,” “Eliphaz,” “Bildad,” “Zophar” and “Elihu”) similarly investigates the friends as aspects of the man's mentality and Elihu in relation to the Holy Spirit. We retain the insight that the entire conversation can occur in the disciple's own kingdom, while testing each part through Jesus and the order of the actual speeches. God has explicitly pronounced Job upright before the dialogue; we therefore do not reduce his initial fidelity to outer pretense, nor equate every utterance of Elihu with God's voice.
 
 ## The Progression
 
@@ -105,8 +140,8 @@ The friends begin by coming to mourn with Job. They sit with him seven days and 
 | Person | Name and evidence | Principal approach |
 | --- | --- | --- |
 | Eliphaz the Temanite | H464, Eliphaz, “God of gold”; the name also belongs to a son of Esau (Genesis 36:4, 11). Teman is associated with wisdom in Jeremiah 49:7. | He draws upon what he has seen, a night vision and inherited wisdom (4–5, 15). By chapter 22 he has supplied specific accusations for which he offers no evidence. |
-| Bildad the Shuhite | H1085, derivation uncertain. Shuhite (H7747) relates to Shuah, a son of Abraham and Keturah (Genesis 25:2). | He relies upon the judgments of the former age (8), describes the destruction of the wicked (18), and ends by contrasting God's greatness with man's littleness (25). |
-| Zophar the Naamathite | H6691, Strong's proposes “departing”; H5284 identifies an inhabitant of a place called Naamah. The exact place and a more specific inner equivalence remain open. | He confidently asserts concealed guilt and punishment (11), then describes wickedness as sweet to the taste but poison within, with inevitable loss of its gain (20). |
+| Bildad the Shuhite | H1085, derivation uncertain; Brown-Driver-Briggs records the proposal “Bel has loved.” Shuhite (H7747) relates to Shuah, a son of Abraham and Keturah (Genesis 25:2). Neither lexical clue establishes an individual interior role. | He relies upon the judgments of the former age (8), describes the destruction of the wicked (18), and ends by contrasting God's greatness with man's littleness (25). |
+| Zophar the Naamathite | H6691, Strong's proposes “departing” from H6852, whose first and only verb occurrence is Judges 7:3 (the fearful depart); another lexicon tradition suggests sparrow. H5284 identifies an inhabitant of Naamah. These are tentative lexical associations; Job’s speeches supply the function. | He confidently asserts concealed guilt and punishment (11), then describes wickedness as sweet to the taste but poison within, with inevitable loss of its gain (20). |
 | Elihu son of Barachel, the Buzite, of Ram | H453, “my God is He”; Barachel (H1292), “God has blessed”; Buzite (H940) is related to Buz (Genesis 22:21); Ram (H7410), high. These names are clues, not proof of identical individuals or a complete genealogy. | He waits for the elders, then objects both to their unsupported condemnation and to Job's attempt to justify himself rather than God (32). He speaks of inspiration, correction, ransom and God's wonders (33–37). |
 
 The friends repeat genuine things concerning God, consequences, and spiritual conduct. Their error is the authority with which they claim to know the cause of Job's suffering. When Jesus encounters the blind man in John 9:1–3, He rejects the disciples' proposal that his condition must demonstrate his sin or his parents' sin. He makes God's works the central concern of the encounter.
@@ -114,6 +149,30 @@ The friends repeat genuine things concerning God, consequences, and spiritual co
 Elihu introduces important ideas. He says that the inspiration of the Almighty gives understanding (32:8), and that God's voice can go unheard even when God has spoken once and again (33:14). He also says that a storm may be sent for correction, for God's land or for mercy (37:13). The same outward circumstance can serve different ends. He is not explicitly included in the LORD's rebuke of the three friends in chapter 42, but that does not establish that every charge he made against Job was right. He too speaks before the LORD Himself answers.
 
 In 32:8, “inspiration” translates *neshamah* (נְשָׁמָה, H5397), the word for the breath of life God breathes into man in Genesis 2:7. The understanding the disciple needs has its source in the One who gave him life.
+
+### The Friends Came to Comfort Him
+
+A single Hebrew word reveals much of the movement of this drama. *Nacham* (נָחַם, H5162) first occurs in Genesis 5:29, when Noah's father anticipates comfort concerning the work and toil of man's hands. Trace all seven uses in Job:
+
+| Passage | KJV meaning | Function within the drama |
+| --- | --- | --- |
+| 2:11 | Comfort him | The three friends' original intention. |
+| 7:13 | My bed shall comfort me | Job seeks relief in rest, but is troubled even there. |
+| 16:2 | Miserable comforters | His companions' words have become a further affliction. |
+| 21:34 | Comfort ye me in vain | Their assurances rest upon falsehood concerning the cause. |
+| 29:25 | Comforteth the mourners | Job remembers the genuine help he once supplied to others. |
+| 42:6 | Repent in dust and ashes | Job himself changes his relation to God following God's self-disclosure. |
+| 42:11 | Comforted him | His brethren and acquaintances return, eat with him and share his sorrow. |
+
+The Hebrew root has different senses according to its grammatical stem and context; repentance and consolation are not interchangeable translations. It is striking nevertheless that Job's own response when he sees God and the real comfort he receives afterward share the same word that first described his companions' intention. Jesus promises another Comforter, who will abide with the disciple (John 14:16). Job finds the help his former explanations could not give him.
+
+### Blessing, Cursing and the Son of Barachel
+
+Barachel (H1292), the father of Elihu, means God has blessed, from *barak* (H1288) and *El* (H410). The same verb occurs eight times in Job. It normally means bless, but in 1:5, 1:11, 2:5 and 2:9 it is used as a euphemism rendered “curse” in the KJV. In 1:10 Satan identifies the LORD's blessing of Job's work. In 1:21 Job answers the trial by blessing the name of the LORD. In 31:20 he recalls that the man warmed by the fleece of his sheep blessed him. Finally the LORD blesses Job's latter end (42:12).
+
+The adversary wants the relationship reversed: let the man who received blessing curse the Giver. Job instead blesses the LORD even when there is no apparent return. Much later, the son of the man whose name means God has blessed speaks of the inspiration of the Almighty. His own name, Elihu, means He is my God. This named relationship is a significant clue to the change from seeking an explanation of loss to recognizing God as the source of life and understanding.
+
+Elihu is a Buzite. Huz (the same Hebrew name as Uz, H5780) and Buz (H938) are brothers in Genesis 22:21; the name Buz has a proposed association with contempt. Job has described the man about to slip as despised by the man at ease (12:5, H937); Elihu has heard both the unjust condemnation of Job and Job's defence of himself. Ram (H7410) suggests elevation, but the name also belongs to other biblical figures. These genealogical links warrant further inquiry rather than a claim that the man is necessarily an identified descendant or a literal embodiment of the Holy Spirit.
 
 ## Where Shall Wisdom Be Found?
 
@@ -164,9 +223,9 @@ We should examine the individual names as clues:
 
 | Name | Lexical evidence | Research direction |
 | --- | --- | --- |
-| Jemima | H3224; Strong's gives a possible association with warmth and dove. | A named daughter, now expressly receiving inheritance. The dove association is a clue for further biblical testing, not a fixed equivalence. |
-| Kezia | H7103, cassia. | Compare cassia and the fragrance of the garments in Psalm 45:8. Further research is needed before assigning an individual inner function. |
-| Keren-happuch | H7163, horn of cosmetic or eye paint. | The description of the daughters' beauty and the recurring eye motif are suggestive; an exact functional association remains open. |
+| Jemima | H3224; a possible association with day/warmth or dove. | Compare the dove in Genesis 8:8–12 and the Spirit descending like a dove upon Jesus (Matthew 3:16). The daughter receives a name and a portion after the trial; her exact function remains a hypothesis. |
+| Kezia | H7103, cassia; compare the related H7102 in Psalm 45:8. | Fragrance associated with the garments of the king: a clue to the character of what can be received and expressed after restoration. The precise inner correspondence remains open. |
+| Keren-happuch | H7163, a horn of eye cosmetic, from *qeren* (H7161) and *puk* (H6320). | Compare painted appearance in 2 Kings 9:30 and Jeremiah 4:30 with God laying the afflicted and uncomforted city’s stones in fair colours in Isaiah 54:11 (all H6320). God-given beauty rather than self-manufactured appearance is a promising research direction; do not equate cosmetic with spiritual sight. |
 
 The restored household contains an explicit recognition of its distinct portions. We have seen throughout Numbers and Joshua the importance of each portion receiving its inheritance within the one kingdom. Job's ending opens a new avenue of research into that same relationship.
 
@@ -193,7 +252,7 @@ These glosses describe functions in the narrative and within the disciple, with 
 | Word, name or image | Biblical evidence | Working functional role |
 | --- | --- | --- |
 | Job | H347, 1:1, 8; 2:3; 42:5–10 | The man of genuine integrity undergoing the discovery of a direct knowledge of God. |
-| Uz | H5780; Genesis 10:23; Job 1:1; Lamentations 4:21 | Job's inhabited land, the place of his household and responsibilities; exact spiritual and geographic identity open. |
+| Uz | H5780; Genesis 10:23; Job 1:1; compare H5779 in Judges 19:30 and Isaiah 8:10 | The inhabited kingdom in which the disciple forms, tests and revises his conclusions; proposed counsel association, not a fixed literal definition. |
 | Perfect, upright | 1:1, 8; 2:3; 40:8; 42:7 | Genuine integrity known to God, distinct from the man's own claim to comprehend God's judgment. |
 | Fear the LORD | 1:1, 8–9; 2:3; 28:28 | Reverent orientation toward God independent of payment or outward success. |
 | Eschew / depart from evil | H5493; 1:1, 8; 2:3; 28:28 | Turning from what is opposed to God, identified as understanding. |
@@ -211,13 +270,15 @@ These glosses describe functions in the narrative and within the disciple, with 
 | As ashes / dust | 2:8; 30:19; 42:6; Genesis 2:7 | Recognition of man's creaturely condition and vulnerability; Job sits in ashes in suffering and later acknowledges God's authority there. |
 | Potsherd | 2:8 | A fragment of pottery with which Job attempts to tend the bodily affliction; any more specific inner equivalence remains provisional. |
 | Job's wife | 2:9–10; 19:17 | A close relationship sharing the consequences of the trial, in which the temptation to abandon integrity is voiced. |
-| Eliphaz | H464; 2:11; 4–5, 15, 22; 42:7–9 | A voice that treats experience, visionary impressions and inherited wisdom as sufficient to infer guilt. |
+| Eliphaz | H464; Genesis 36:4, 11; Job 4–5, 15, 22; 42:7–9 | The disciple's use of past observations and spiritual impressions to judge unseen causes; his confident conclusions must yield to God's judgment. |
 | Teman | H8489; Genesis 36:11, 34; Jeremiah 49:7 | A place associated with Edom and wisdom; Eliphaz bears this designation. |
-| Bildad | H1085; 2:11; 8, 18, 25; 42:9 | A voice making received principles of justice into a fixed explanation of another's condition. |
+| Bildad | H1085; 2:11; 8, 18, 25; 42:9 | The application of inherited teachings about justice without discerning the particular case; the man who knows the rule cannot thereby know God's verdict. |
 | Shuhite | H7747; Genesis 25:2; Job 2:11 | The descent or place association of Bildad; a separate inner equivalence remains open. |
-| Zophar | H6691; 2:11; 11, 20; 42:9 | A voice making confident accusations about guilt and its supposed recompense, while conceding that God exceeds man's search. |
+| Zophar | H6691; 2:11; 11, 20; 42:9 | The disciple's certainty that affliction exposes secret guilt; his reasoning seeks repentance before the actual error has been revealed. Derivation uncertain; cf. H6852. |
 | Naamathite | H5284; 2:11 | Zophar's place designation; the exact place and its individual correspondence remain open. |
 | Lament | 3; 6:2–4; 7:11; 42:5–6 | The honest expression of suffering before God; a cry for relief, not an instruction to seek death. |
+| Bless / curse (*barak*) | H1288; 1:5, 10–11, 21; 2:5, 9; 31:20; 42:12 | The relationship of blessing between man and God: the LORD blesses, the adversary urges a curse (euphemistic uses), Job blesses the Giver even in loss. |
+| Comfort / repent (*nacham*) | H5162; Genesis 5:29; Job 2:11; 7:13; 16:2; 21:34; 29:25; 42:6, 11 | Comfort sought and misdirected, repentance upon encountering God, and comfort actually received in restored fellowship. Different senses of the root are context-dependent. |
 | Night vision | 4:12–17; 33:14–17 | An experience through which a claim to understanding may come, requiring discernment of source and application. |
 | Vanishing brook | 6:15–21 | Counsel that proves unavailable as living help at the moment it is needed. |
 | Hireling | 7:1–2; 14:6; Luke 15:18–31 | Viewing the days of service according to their burden and anticipated wages. |
@@ -240,8 +301,10 @@ These glosses describe functions in the narrative and within the disciple, with 
 | Gate | 29:7, 12–17; 31:21 | Place of discernment and adjudication in the kingdom, where authority can serve or wrong the vulnerable. |
 | Blind and lame | 29:15; Matthew 21:14 | Those who need sight or help in walking; Job used his former capacities in their service. |
 | Covenant with eyes | 31:1, 7; Numbers 15:39; Matthew 5:28 | Recognition of the relation between sight, desire and fidelity; even a guarded gaze requires the Father's judgment. |
-| Elihu | H453, 32:2–8; 33–37 | A possibility of fresh understanding beyond the exhausted arguments of prior authorities, subject to God's own judgment. |
-| Barachel, Buzite, Ram | H1292, H940, H7410; 32:2 | Elihu's named genealogy, including associations with God's blessing and elevation; exact individual inward roles open. |
+| Elihu | H453, first 1 Samuel 1:1; Job 32:2–8; 33–37 | Recognition that God is the source of understanding, emerging after the earlier capacities exhaust their explanations; a human spokesman, whose claims still need testing. |
+| Barachel | H1292; 32:2, 6; H1288 and H410 | God has blessed; the father of the one who attributes understanding to the Almighty. The named relationship points to divine provision. |
+| Buzite | H940; Genesis 22:21 (Buz, H938, brother of Huz); Job 32:2, 6 | Elihu's descent designation, associated with Buz and possibly contempt; individual genealogy and symbolic role remain open. |
+| Ram | H7410; 32:2; Ruth 4:19 | High or exalted; designation of Elihu's kindred, with the individual relationship to other names of Ram unresolved. |
 | Inspiration / breath | H5397; Genesis 2:7; Job 32:8; 33:4; 34:14 | Life and understanding received from the Creator, rather than created by the speaker's experience. |
 | New wine vessel | 32:18–20 | Elihu's sense of being full of matter needing expression; distinguish his claim to inspiration from God's explicit speech. |
 | Opened ear | 33:16; 36:10, 15 | Receiving God's instruction, potentially amid distress, when the man's previous hearing was insufficient. |
@@ -261,7 +324,7 @@ These glosses describe functions in the narrative and within the disciple, with 
 | Turn captivity | 42:10; Zephaniah 3:20 | God's restoration of the man and his kingdom to fellowship and provision. |
 | Jemima | H3224; 42:14–15 | A named daughter receiving a distinct share; possible dove/warmth association remains open. |
 | Kezia | H7103; 42:14–15; Psalm 45:8 | A named daughter receiving a distinct share; cassia and fragrance association remains for testing. |
-| Keren-happuch | H7163; 42:14–15 | A named daughter receiving a distinct share; horn of cosmetic, with possible relation to beauty and the eye, requiring further evidence. |
+| Keren-happuch | H7163; 42:14–15; H7161, H6320; Isaiah 54:11 | A named daughter receiving a distinct share; the horn of cosmetic evokes beauty, with a possible contrast between self-adornment and God's adornment of the afflicted kingdom. |
 | Inheritance (*nachalah*) | H5159; 20:29; 27:13; 31:2; 42:15 | The portion received, culminating in the father giving the three named daughters inheritance among their brethren. |
 
 ## Chapters

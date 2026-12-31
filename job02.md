@@ -2,7 +2,7 @@
 book: "Job"
 chapter: 2
 title: "Still He Holdeth Fast His Integrity"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-30"
 focus:
   - "Integrity"
@@ -23,6 +23,8 @@ The LORD says that Job retains his integrity, although Satan moved against him w
 Now the adversary claims that a man will give everything for his life. The LORD permits the affliction but expressly reserves Job's life. Job sits among ashes with a potsherd, tending his sores. His wife urges him to abandon his integrity; he refuses to curse God. This is his act of allegiance under terrible pressure, not an assertion that his anguish is unreal.
 
 Eliphaz, Bildad and Zophar come from their own places to mourn and comfort him. For seven days and nights they remain with him without speaking, because his grief is so great. Only after Job speaks do their explanations begin. The disciple can distinguish the help he receives from compassionate presence from the injury he may later receive through premature judgment.
+
+The friends come with a genuine intention to comfort (*nacham*, H5162), a function they are capable of exercising before they speak. Their later speeches expose how our own experience, inherited teaching and confidence in judgment can cease to provide that help. The prayer and renewed fellowship at the end of the book will restore the relationship they came to establish.
 
 ## The Savior Test
 
