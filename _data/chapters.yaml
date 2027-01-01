@@ -1808,74 +1808,104 @@ sections:
       - chapter: 150
         bkv_title: Let Everything That Has Breath Praise the Lord
     - title: Proverbs
-      subtitle: 'The Book of Wisdom: Practical Rules for the Disciplined Consciousness'
+      subtitle: 'The Wisdom That Governs the Kingdom'
       chapters:
+      - chapter: 0
+        bkv_title: "The Wisdom That Governs the Kingdom"
+        url: /proverbs00/
       - chapter: 1
-        bkv_title: The Cry in the Streets
+        bkv_title: "The Cry in the Streets"
         url: /proverbs01/
       - chapter: 2
-        bkv_title: The Search for Wisdom Protects from the Evil Way
+        bkv_title: "Search for Wisdom as Treasure"
+        url: /proverbs02/
       - chapter: 3
-        bkv_title: Trust in the Lord with All Your Heart
+        bkv_title: "Trust in the Lord with All Your Heart"
         url: /proverbs03/
       - chapter: 4
-        bkv_title: 'Get Wisdom: Guard Your Heart Above All Else'
+        bkv_title: "Until the Perfect Day"
+        url: /proverbs04/
       - chapter: 5
-        bkv_title: Warning Against Strange Passions and Entanglements
+        bkv_title: "Drink from Thine Own Well"
+        url: /proverbs05/
       - chapter: 6
-        bkv_title: Warnings Against Sloth, Deceit, and Destructive Desire
+        bkv_title: "Keep the Lamp Burning"
+        url: /proverbs06/
       - chapter: 7
-        bkv_title: The Seductions of Folly Unveiled
+        bkv_title: "The House in the Night"
+        url: /proverbs07/
       - chapter: 8
-        bkv_title: Wisdom’s Eternal Call and Presence in Creation
+        bkv_title: "Before the Foundations of the Earth"
+        url: /proverbs08/
       - chapter: 9
-        bkv_title: 'The Two Feasts: The Invitation of Wisdom and Folly'
+        bkv_title: "The Two Tables"
+        url: /proverbs09/
       - chapter: 10
-        bkv_title: Wisdom and Folly Expressed in Speech and Labor
+        bkv_title: "A Well of Life"
+        url: /proverbs10/
       - chapter: 11
-        bkv_title: Integrity Guides the Upright to Safety
+        bkv_title: "He That Watereth"
+        url: /proverbs11/
       - chapter: 12
-        bkv_title: The Fruit of Truthful Words and Righteous Conduct
+        bkv_title: "The Root That Yields Fruit"
+        url: /proverbs12/
       - chapter: 13
-        bkv_title: The Life You Are Feeding
-        url: /proverbs13/  
+        bkv_title: "The Life You Are Feeding"
+        url: /proverbs13/
       - chapter: 14
-        bkv_title: Prudence Discerns the Path in Everyday Life
+        bkv_title: "Prudence Discerns the Path in Everyday Life"
         url: /proverbs14/
       - chapter: 15
-        bkv_title: A Soft Answer Turneth Away Wrath
+        bkv_title: "A Soft Answer"
+        url: /proverbs15/
       - chapter: 16
-        bkv_title: The Plans of the Heart and the Sovereign Direction
+        bkv_title: "The Lord Directeth His Steps"
+        url: /proverbs16/
       - chapter: 17
-        bkv_title: Refining the Heart and Avoiding Strife
+        bkv_title: "A Wise Servant Shall Have Rule"
+        url: /proverbs17/
       - chapter: 18
-        bkv_title: The Power of the Tongue and the Strong Tower
+        bkv_title: "The Strong Tower"
+        url: /proverbs18/
       - chapter: 19
-        bkv_title: Integrity, Discernment, and Discipline in the Home
+        bkv_title: "A Prudent Wife Is from the Lord"
+        url: /proverbs19/
       - chapter: 20
-        bkv_title: The Unwatched Life Stumbles into Deception
+        bkv_title: "The Candle of the Lord"
+        url: /proverbs20/
       - chapter: 21
-        bkv_title: The King’s Heart Is in the Hand of the Lord
+        bkv_title: "The King's Heart"
+        url: /proverbs21/
       - chapter: 22
-        bkv_title: A Good Name Is Rather to Be Chosen Than Great Riches
+        bkv_title: "A Bountiful Eye"
+        url: /proverbs22/
       - chapter: 23
-        bkv_title: Restraining Appetite and Applying the Mind to Truth
+        bkv_title: "Give Me Thine Heart"
+        url: /proverbs23/
       - chapter: 24
-        bkv_title: Through Wisdom a House Is Built
+        bkv_title: "Through Wisdom a House Is Built"
+        url: /proverbs24/
       - chapter: 25
-        bkv_title: It Is the Glory of God to Conceal a Matter
+        bkv_title: "The Glory of God to Conceal"
+        url: /proverbs25/
       - chapter: 26
-        bkv_title: The Portrayal of the Fool, the Sluggard, and the Meddler
+        bkv_title: "The Fool Wise in His Own Conceit"
+        url: /proverbs26/
       - chapter: 27
-        bkv_title: 'Boast Not of Tomorrow: Iron Sharpeneth Iron'
+        bkv_title: "Know the State of Thy Flocks"
+        url: /proverbs27/
       - chapter: 28
-        bkv_title: The Boldness of Righteousness and the Trap of Cover-Up
+        bkv_title: "He That Confesseth and Forsaketh"
+        url: /proverbs28/
       - chapter: 29
-        bkv_title: Where There Is No Vision, the People Perish
+        bkv_title: "Where There Is No Vision"
+        url: /proverbs29/
       - chapter: 30
-        bkv_title: 'The Words of Agur: Humility and Creation’s Marvels'
+        bkv_title: "What Is His Son's Name?"
+        url: /proverbs30/
       - chapter: 31
-        bkv_title: 'The Virtuous Life: Noble Strength and Practical Wisdom'
+        bkv_title: "Give Her of the Fruit of Her Hands"
+        url: /proverbs31/
     - title: Ecclesiastes
       subtitle: 'The Book of Examination: The Vanity of Earthly Pursuits Apart from
         God'

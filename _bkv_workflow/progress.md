@@ -1,6 +1,6 @@
 # BKV chapter completion register
 
-Snapshot: 2026-12-31, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zephaniah, Malachi and Job completion, plus a focused Deuteronomy 00 and 08 pass and completion and functional re-review of the three letters of John and James. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2026-12-31, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zephaniah, Malachi and Job completion, plus a focused Deuteronomy 00 and 08 pass and completion and functional re-review of the three letters of John and James, and completion of Proverbs. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
@@ -28,7 +28,9 @@ Snapshot: 2026-12-31, from the repository's main-branch root tree plus the Judge
 
 **James:** 00–05 reviewed and written in the functional Savior Test form. Preserved the original titles 01–04, complete extended readings and VBV editions as linked public extended pages, with the James 1 mirror illustration also retained in the current chapter. The overview follows Jacob's name, the twelve scattered tribes and the perfect and entire man, the only two occurrences of G616 describing the two births, G1078 in the natural face and the course of nature, G1252 in the divided hearer and the partial judge, the law of liberty, faith completed by works, the war among the members, and the restoration of the erring brother. Titles and URLs aligned. Owner review remains open.
 
-**File coverage:** 629 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 560 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Job, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, Malachi, 1 Corinthians, Galatians, Philippians, 1 Timothy, James, 1 John, 2 John, 3 John, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**Proverbs:** chapters 00–31 written or revised in the functional Savior Test form. Retained the original titles and full earlier studies for 01, 03, 13 and 14 as linked extended editions; preserved the existing chapter 01 and 13 images in the current readings. The new overview traces *mashal* (H4912, with the related research clue H4910), Solomon and the received hearing heart, Wisdom and the two tables, the progressive day, all uses of H5157 and H5159, all five occurrences of H2428, the three appointed measures H2706, and the four tree-of-life sayings. Connected the book's final household to the received provision of Deuteronomy 8, Job and James. All chapter index entries and URLs aligned. Owner review remains open.
+
+**File coverage:** 656 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 533 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Job, Proverbs, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, Malachi, 1 Corinthians, Galatians, Philippians, 1 Timothy, James, 1 John, 2 John, 3 John, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -51,7 +53,7 @@ Snapshot: 2026-12-31, from the repository's main-branch root tree plus the Judge
 | Esther | 10/10 | Yes | None | All chapter files present; edition not re-audited |
 | Job | 42/42 | Yes | None | Functional Savior Test reviewed, 00–42; awaiting owner's live review |
 | Psalms | 10/150 | No | 1–11, 13–22, 24–72, 74–81, 83–86, 88–90, 92–94, 96–117, 120–146, 148–150 | Not yet complete by file coverage |
-| Proverbs | 4/31 | No | 2, 4–12, 15–31 | Not yet complete by file coverage |
+| Proverbs | 31/31 | Yes | None | Functional Savior Test reviewed, 00–31; awaiting owner's live review |
 | Ecclesiastes | 2/12 | No | 3–12 | Not yet complete by file coverage |
 | Song of Solomon | 1/8 | No | 1–6, 8 | Not yet complete by file coverage |
 | Isaiah | 16/66 | Yes | 10–12, 14–23, 25–27, 30, 32–34, 36–52, 54–66 | Not yet complete by file coverage |

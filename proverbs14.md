@@ -2,6 +2,11 @@
 book: "Proverbs"
 chapter: 14
 title: "Prudence Discerns the Path in Everyday Life"
+version: "1.1"
+updated: "2026-12-31"
+focus:
+  - "The disciple receives true sight of the way he is taking and the household he is building."
+summary: "The proverbs contrast building and destroying a house, faithful and false witnesses, apparent righteousness and death, the backslider's own ways, mercy to the poor and the fear of the LORD."
 permalink: /proverbs14/
 ---
 
@@ -9,65 +14,20 @@ permalink: /proverbs14/
 
 ## 14 — PRUDENCE DISCERNS THE PATH IN EVERYDAY LIFE
 
-### Proverbs 14:5–14 — BKV Study (The Law of Internal Compensation)
+**MSFR:** The disciple can recognize the difference between the Father's understanding and his own apparently justified judgment by examining the condition of his household, the fruit of his choices and his treatment of its least esteemed members.
 
-Truth as Architecture: The Heart’s Integrity and the Path of Self-Justification
+The wise woman builds her house and the foolish woman tears it down with her own hands (14:1). The faithful witness sees and speaks truly; the scorner seeks wisdom without finding it, and the folly of fools is deceit (14:5–8). A disciple may seek answers and still be unwilling to see what he himself has been doing. The way that seems right to him can end in death (14:12).
 
----
+The heart knows its own bitterness and a stranger cannot share its joy (14:10). Even laughter may conceal grief (14:13). A man cannot establish the inward truth by the appearance he presents to others. The backslider in heart is filled with his own ways (14:14). The earlier study on internal compensation recognizes this important relationship; it does not follow that all suffering proves the sufferer's folly or that the man's own heart is the final judge. The LORD sees the heart (21:2).
 
-> “Every way of a man is right in his own eyes: but the LORD pondereth the hearts.” — Proverbs 21:2 KJV
-> “The heart knoweth his own bitterness; and a stranger doth not intermeddle with his joy.” — Proverbs 14:10 KJV
+The simple believe every word and inherit folly (14:15, 18, H5157). But the disciple who fears the LORD finds strong confidence and a fountain of life (14:26–27). He honours his Maker by having mercy on the poor (14:31). His treatment of something he has regarded as insignificant can reveal an area of his kingdom where his own sight has been governing him.
 
----
+## The Savior Test
 
-The Proverbs are the Applied Law—the psychological physics of the soul. These verses define the internal mechanism by which truth (integrity) and deception (folly) are immediately rewarded or punished within the heart, proving that the Source allows the mind to be filled with the harvest of its own choices.
+> If ye were blind, ye should have no sin: but now ye say, We see; therefore your sin remaineth.
+>
+> John 9:41
 
+Jesus exposes the condition of men who insist that they already see. The man who acknowledges his blindness can receive sight; the man confident in his own judgment may remain as he was. This is the danger of the apparently right way in Proverbs 14. Compare Judges 21:25.
 
-## BKV-NR Context — The Physics of Integrity
-
-This selection from Proverbs 14 moves the BKV-NR focus from the grand structure of Law (Exodus, Deuteronomy) to the Moment-by-Moment Application of Wisdom in the inner life. It outlines the inevitable results of Integrity of Perception (True Witness) versus Self-Deception (Folly). The central theme is the Law of Internal Compensation: the mind is ultimately filled, for good or ill, by the essence of its own intention and judgment. The Heart (The Seat of Experiential Awareness) is shown to be the final, silent witness to its own truth.
-
----
-
-# BKV-NR (Natural Reading)  
-The Law of Truthful Reflection
- * A True Witness (Integrity of Perception) will not lie: but a False Witness (Deceptive Thought-Form) will utter untruth.
- * A Scorner (Intellectual Arrogance) seeks wisdom and finds it not: but Knowledge (Humility) is easy unto the mind that understands.
- * The Wisdom of the Prudent Principle is to understand its own way: but the Folly of the Deceptive Principle is the deception of itself.
- * Fools make a mockery of the Atonement (guilt-offering): but among the Upright (aligned principles) there is favor.
-The Heart’s Compensation
- * The Heart (Inner Sanctuary of Emotion and Experience) knows its own bitterness; and a stranger (external principle or faculty) does not intermeddle with its joy.
- * There is a Way (Internal Pathway) which seems perfectly aligned (right) in its own perception, but the End of it is the pathway to Internal Fragmentation (death).
- * The Backslider (Principle of Regression) in the Will (heart) shall be filled with the harvest of his own chosen ways: and a good man shall be filled with the harvest of himself.
-
----
-
-## Commentary on the Action
-1 · The Witness and the Scorner (v. 5–6)
-The True Witness represents the principle of unflinching inner honesty. A true witness records internal events without self-serving distortion. The Scorner is the Principle of Intellectual Arrogance—the faculty that, convinced it already possesses truth, approaches deeper wisdom with scorn and cannot receive it. Humility (knowledge) is the prerequisite for all spiritual gain.
-2 · The Folly of Self-Deception (v. 8–9)
-Wisdom is simply the Prudence to know one’s own mental pathway. Folly is defined as Self-Deception—the mind deceiving itself about its own motives and trajectory. The fool mocks the concept of Atonement (Resolution of Guilt) because the self-deception prevents the necessary recognition of spiritual debt or error.
-3 · The Hidden Life of the Heart (v. 10)
-This is a core BKV principle. The Heart is the Sanctuary of Experiential Awareness. Its deepest pains (bitterness) and truest joys are non-transferable. No external observer or parallel faculty can truly know this space. This confirms that the final judge of internal integrity is the consciousness itself.
-4 · The Path of Fragmentation (v. 12)
-The Way that seemeth right is the path of Self-Justification—the egoic process of constructing a narrative that validates all personal choices, regardless of their truth. This path, though satisfying to the intellect, inevitably leads to Internal Fragmentation (death) because it severs the self from the Singular Cause and its reality.
-5 · The Law of Compensation (v. 14)
-This verse defines the ultimate Law of Internal Compensation. The Backslider (Regressive Will) is not externally punished; he is merely filled with his own ways—the harvest of the fragmentation, self-deception, and unpurged motives he has cultivated. Conversely, the good, aligned principle is filled with its own true essence. Every soul becomes the inevitable architecture of its own sustained thought.
-
----
-
-## Proverbs 14:5–14 — Symbolics Table
-| Symbol / Term | BKV Meaning | Inner Principle Represented |
-|---|---|---|
-| True Witness | Integrity of Perception | Honest, accurate recording of internal reality. |
-| False Witness | Deceptive Thought-Form | Lying narrative or self-justification. |
-| Scorner | Intellectual Arrogance | The principle that refuses external truth due to pride. |
-| Heart | Sanctuary of Experiential Awareness | The inner center of non-verbalized joy and sorrow. |
-| Way that Seemeth Right | Path of Self-Justification | The logical but fragmented pathway chosen by the ego. |
-| Backslider | Principle of Regression | The will that falls away from established truth. |
-| Filled with His Own Ways | Law of Internal Compensation | Receiving the inevitable harvest of one's own sustained choices. |
-
----
-
-## Core BKV Principle
-> Wisdom is the fidelity to truth within the heart; folly is the deception of the self. The mind is governed by the absolute Law of Compensation, ensuring that every principle is ultimately filled only with the inevitable harvest of its own sustained intention.
+[Read the original extended study]({{ '/proverbs14-extended/' | relative_url }}).
