@@ -2,6 +2,11 @@
 book: "Song of Solomon"
 chapter: 7
 title: "The Delights of Communion and Maturing Love"
+version: "1.1"
+updated: "2027-01-01"
+focus:
+  - "The beloved's desire becomes known and the disciple shares the work of cultivation with him."
+summary: "The beloved praises the woman's beauty and fruitfulness; she declares that she belongs to him and that his desire is toward her, and invites him to inspect the vineyards and receive the fruits she has laid up."
 permalink: /songofsolomon07/
 ---
 
@@ -9,140 +14,20 @@ permalink: /songofsolomon07/
 
 ## 07 — THE DELIGHTS OF COMMUNION AND MATURING LOVE
 
-### Song of Solomon 7 — BKV–NR (Symbolics Highlighted)  
-### *The Restored Soul, Celebrated by the Beloved*
+**MSFR:** The disciple comes to know himself as the recipient of the beloved's desire and can offer the fruit of the life entrusted to him, sharing the cultivation of the kingdom with its giver.
 
----
+The beloved praises her walk and compares the various members of her body to beautiful and well-fashioned things (7:1–9). The image of the palm tree and its clusters suggests a life in which beauty is expressed through provision and fruit. Compare Psalm 92:12–14. Her head is compared with Carmel (7:5, H3760, a fruitful field). Isaiah 35:1–2 brings Carmel together with Lebanon and Sharon in the picture of the wilderness blossoming and the revelation of God's glory. The original chapter's concern with a restored walk and fruitful communion can be retained while leaving the exact inward correspondence of each bodily feature open.
 
-## **1–2 — The Dance of Restoration**
-“How beautiful are your **steps** — your **walk** in harmony with God.
-Your **legs** are like a craftsman’s work: **stability**, **strength**,
-a foundation carved with intention.”
+Notice what she now says in 7:10: she is her beloved's, and his desire (*teshuqah*, H8669) is toward her. The word occurs in only three verses of the Old Testament. In Genesis 3:16 the woman's desire is toward her husband, who will rule over her; in Genesis 4:7 the desire is toward Cain, who is told to rule over it. In the Song, she begins with her belonging to him and recognizes his desire toward her. This is a remarkable reversal of direction in the language of desire. It does not establish a doctrine about the desirability of any earthly relation of domination. The disciple who once sought satisfaction may now understand that the one he seeks has desired him.
 
-The soul’s walk has changed.
-She no longer stumbles under guilt or shame.
-Her movements are confident —
-the dance of a healed spirit.
+In chapter 2 the beloved had called her to rise because the vines had tender grapes. Now she invites him to go to the fields and examine the vines with her (7:11–13). The tender grape (*semadar*, H5563) occurs only here and in 2:13, 15. Their concern is the same fruit, but the invitation now comes from her. There are fruits new and old which she has laid up for him. The disciple can share the beloved's concern for the parts of his kingdom where new life has begun to grow. Compare the householder who brings forth things new and old in Matthew 13:52.
 
-Her **inner center** — the **navel** — once hollow,
-is now like a **goblet of wine**:
-**joy** rising from the deep places.
+## The Savior Test
 
----
+> Ye have not chosen me, but I have chosen you, and ordained you, that ye should go and bring forth fruit, and that your fruit should remain: that whatsoever ye shall ask of the Father in my name, he may give it you.
+>
+> John 15:16
 
-## **3–4 — Affections and the Will Reordered**
-Her **breasts** — the **affections** —
-stand balanced, purified, whole.
+Jesus tells His disciples that He chose and appointed them to bring forth fruit which remains. The woman's recognition of the beloved's desire and her invitation to examine the fruit develop this relationship: the disciple discovers the giver's initiative and participates in the cultivation of what has been given.
 
-Her **neck** — the **will** —
-is a **tower** of dignity and strength.
-She no longer bends to lesser desires.
-She has an elevated perspective.
-
-Her **eyes** — **inner vision** —
-shine with clarity and peace.
-
----
-
-## **5 — The Crown of Identity**
-Her **head** is lifted like **Carmel** —
-a peak of **identity restored** and **majesty regained**.
-
-Her **hair**, her **visible glory**,
-falls like royal tapestry.
-The soul that once hid in shadows
-now shines openly.
-
----
-
-## **6 — The Beloved’s Delight**
-“How fair, how pleasant you are.”
-The Beloved delights not in perfection
-but in **transformation** —
-in what grace has made her become.
-
----
-
-## **7–8 — The Tree of Life Within**
-“You stand tall like a **palm tree** —
-a symbol of **fruitfulness** and **uprightness**.
-Your **clusters** are sweet —
-the **fruit of the Spirit** manifesting in your life.”
-
-The Beloved embraces her growth
-and rejoices in what she now carries.
-
----
-
-## **9 — The Wine of Speech**
-“Your **words** are like the **finest wine** —
-they bring **peace**, **comfort**, and **healing**.”
-
-Grace has softened her tongue.
-Her speech is now gentle and full of life.
-
----
-
-## **10 — Mature Identity**
-She answers:
-“I am my Beloved’s,
-and His **desire** — His **loving intention** — is toward me.”
-
-This is mature faith.
-No fear.
-No striving.
-Just belonging.
-
----
-
-## **11–12 — The Shared Walk**
-“Come, my Beloved. Let us walk in the **fields**
-and examine the **vineyards**.”
-
-The **fields** = the **ordinary moments** of life.
-The **vineyards** = the **soul’s growth**, the **inner garden**.
-
-This is partnership.
-The disciple now invites the Spirit
-into *every* part of life — not just the sacred hours.
-
----
-
-## **13 — The Fragrance of Desire Redeemed**
-The **mandrakes** — the **deep desires** — give off fragrance.
-Old longings and new longings
-blend together and rise toward the Beloved.
-
-Everything in her —
-past desires, future hopes,
-ancient yearning, fresh devotion —
-is opened to Him.
-
-All is fragrance.
-All is worship.
-
----
-
-# **Symbolics Table — Song of Solomon 7 (Expanded for Lexicon)**
-
-| **Symbol / Term (KJV/BKV Focus)** | **BKV Meaning** | **Inner Principle Represented** | **Scriptural Cross-Reference** |
-| :--- | :--- | :--- | :--- |
-| **Steps / Dance** | Walk in harmony with God | Spiritual conduct and progress | Psalm 37:23 |
-| **Legs** | Stability, strength, foundation | Foundation of action and character | 1 Corinthians 15:58 |
-| **Navel (Goblet)** | Emotional center renewed | Inner source of joy and life | Proverbs 3:8 |
-| **Breasts** | Purified, balanced affections | Emotional centers of nurturing and love | Song of Solomon 4:5 |
-| **Neck (Tower)** | Will aligned with God | The faculty of choice and dignity | Song of Solomon 4:4 |
-| **Eyes (Inner Vision)** | Clear spiritual vision | Spiritual discernment and peace | Psalm 119:18 |
-| **Head (Carmel)** | Restored identity; majesty | Highest peak of consciousness | Isaiah 35:2 |
-| **Hair (Glory)** | Visible honor; dignity | Spiritual beauty and manifestation | 1 Corinthians 11:15 |
-| **Palm tree** | Fruitfulness, uprightness | Spiritual growth, resilience, and vitality | Psalm 92:12 |
-| **Clusters** | Fruit of the Spirit | Manifestation of divine qualities | Galatians 5:22 |
-| **Words (Finest Wine)** | Peaceful, grace-filled speech | Speech that brings comfort and life | Proverbs 25:11 |
-| **Desire (Loving Intention)** | His loving intention is toward me | Mutual belonging and surrendered will | Song of Solomon 6:3 |
-| **Fields** | Ordinary moments of life | The common ground of daily experience | Matthew 13:38 |
-| **Vineyards** | The soul’s growth | Area of spiritual labor and cultivation | Isaiah 5:7 |
-| **Mandrakes** | Deep desires awakened and redeemed | Subconscious longings and fertility of spirit | Genesis 30:14 |
-
-
-
----
+[Read the original extended study]({{ '/songofsolomon07-extended/' | relative_url }}).

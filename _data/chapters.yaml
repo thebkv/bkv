@@ -1937,25 +1937,35 @@ sections:
       - chapter: 12
         bkv_title: Remember Your Creator in the Days of Your Youth
     - title: Song of Solomon
-      subtitle: 'The Book of Divine Love: The Communion of the Soul with the Beloved'
+      subtitle: 'His Desire Is Toward Me'
       chapters:
+      - chapter: 0
+        bkv_title: "His Desire Is Toward Me"
+        url: /songofsolomon00/
       - chapter: 1
-        bkv_title: The Soul’s Longing for the Beloved’s Presence
+        bkv_title: "Mine Own Vineyard Have I Not Kept"
+        url: /songofsolomon01/
       - chapter: 2
-        bkv_title: The Rose of Sharon and the Voice of the Beloved
+        bkv_title: "Through the Lattice"
+        url: /songofsolomon02/
       - chapter: 3
-        bkv_title: The Night Search and the Glorious Arrival
+        bkv_title: "I Sought Him, but I Found Him Not"
+        url: /songofsolomon03/
       - chapter: 4
-        bkv_title: The Beauty of the Beloved and the Garden Sealed
+        bkv_title: "My Garden, His Garden"
+        url: /songofsolomon04/
       - chapter: 5
-        bkv_title: The Slumbering Heart, the Search, and the Beloved’s Praise
+        bkv_title: "I Sleep, but My Heart Waketh"
+        url: /songofsolomon05/
       - chapter: 6
-        bkv_title: Reunited in Love and the Beauty of the Choice One
+        bkv_title: "I Am My Beloved's"
+        url: /songofsolomon06/
       - chapter: 7
-        bkv_title: The Delights of Communion and Maturing Love
+        bkv_title: "The Delights of Communion and Maturing Love"
         url: /songofsolomon07/
       - chapter: 8
-        bkv_title: 'Love Is Strong as Death: The Unquenchable Flame'
+        bkv_title: "My Vineyard Is Before Me"
+        url: /songofsolomon08/
 - section:
     number: 4
     name: Prophets
