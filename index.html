@@ -1,5 +1,6 @@
 ---
 layout: null
+updated: "2026-12-31"
 ---
 
 <!DOCTYPE html>
@@ -271,6 +272,307 @@ layout: null
       font-size: 0.86rem;
     }
 
+
+    /* A compact, non-quantitative map of the Bible's inward progression. */
+    .journey-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 9px;
+      padding: 1.35rem 1.4rem 1.15rem;
+      margin-bottom: 2.5rem;
+      overflow: hidden;
+    }
+
+    .journey-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .journey-header h2 {
+      color: var(--text-main);
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .journey-header a {
+      color: var(--accent-blue);
+      font-size: .82rem;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .journey-header a:hover, .journey-header a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .journey-intro {
+      color: var(--text-muted);
+      font-size: .93rem;
+      margin: .45rem 0 0;
+    }
+
+    .journey-plot {
+      position: relative;
+      height: 218px;
+      margin-top: .6rem;
+      isolation: isolate;
+    }
+
+    .journey-curve {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .journey-stages {
+      display: grid;
+      grid-template-columns: repeat(11, minmax(0, 1fr));
+      height: 100%;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .journey-stage {
+      position: relative;
+      min-width: 0;
+      text-align: center;
+    }
+
+    .journey-dot {
+      position: absolute;
+      left: 50%;
+      top: var(--point);
+      width: 10px;
+      height: 10px;
+      transform: translate(-50%, -50%);
+      border-radius: 50%;
+      background: var(--dot, var(--accent-blue));
+      border: 2px solid var(--bg-card);
+      box-shadow: 0 0 0 2px var(--dot, var(--accent-blue));
+    }
+
+    .journey-stage.end .journey-dot {
+      width: 14px;
+      height: 14px;
+      box-shadow: 0 0 0 2px var(--accent-gold), 0 0 22px rgba(245,181,27,.25);
+    }
+
+    .journey-stage-label {
+      position: absolute;
+      top: calc(var(--point) + 13px);
+      left: 0;
+      right: 0;
+      display: block;
+      padding: .16rem .18rem;
+      color: var(--text-main);
+      font-size: .79rem;
+      font-weight: 680;
+      line-height: 1.27;
+      text-decoration: none;
+      border-radius: 5px;
+      overflow-wrap: normal;
+    }
+
+    .journey-stage.above .journey-stage-label {
+      top: calc(var(--point) - 13px);
+      transform: translateY(-100%);
+    }
+
+    .journey-stage.end .journey-stage-label {
+      color: var(--accent-gold);
+    }
+
+    .journey-ref {
+      display: block;
+      margin-top: .25rem;
+      color: var(--text-muted);
+      font-size: .68rem;
+      font-weight: 400;
+      line-height: 1.3;
+    }
+
+    .journey-stage-label:hover, .journey-stage-label:focus-visible {
+      color: var(--accent-blue);
+      background: var(--bg-card-hover);
+      outline: 1px solid var(--border-color);
+      outline-offset: 2px;
+    }
+
+
+    .journey-inner {
+      display: grid;
+      grid-template-columns: minmax(0,1fr) minmax(0,1.5fr);
+      gap: .6rem 1.2rem;
+      align-items: center;
+      background: rgba(11,17,32,.45);
+      border: 1px solid var(--border-color);
+      border-radius: 7px;
+      padding: .75rem .9rem;
+      margin: -.25rem 0 .9rem;
+    }
+
+    .journey-inner a {
+      color: var(--accent-gold);
+      font: 700 1rem/1.25 var(--font-serif);
+      text-decoration: none;
+    }
+
+    .journey-inner a:hover, .journey-inner a:focus-visible {
+      text-decoration: underline;
+    }
+
+    .journey-gathering {
+      color: var(--text-main);
+      font-size: .83rem;
+      margin-top: .25rem;
+      line-height: 1.4;
+    }
+
+    .journey-inner small {
+      display: block;
+      color: var(--text-muted);
+      font-size: .7rem;
+      margin-top: .18rem;
+    }
+
+    .journey-births {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: .7rem;
+    }
+
+    .journey-birth {
+      padding-left: .65rem;
+      border-left: 2px solid var(--accent-blue);
+      font-size: .79rem;
+      line-height: 1.35;
+      color: var(--text-main);
+    }
+
+    .journey-birth:first-child { border-color: #d77f66; }
+    .journey-birth strong {
+      color: #a5e7f4;
+      font-weight: 700;
+    }
+    .journey-birth:first-child strong { color: #f1b29c; }
+
+    @media (max-width: 720px) {
+      .journey-inner { grid-template-columns: 1fr; margin-top: .9rem; }
+    }
+
+    @media (max-width: 480px) {
+      .journey-births { grid-template-columns: 1fr; }
+    }
+
+    .journey-echo {
+      display: grid;
+      grid-template-columns: minmax(130px, .85fr) repeat(3,minmax(0,1fr));
+      align-items: center;
+      gap: .65rem 1rem;
+      border-top: 1px solid var(--border-color);
+      padding-top: .8rem;
+      margin-top: .15rem;
+    }
+
+    .journey-echo-heading {
+      color: var(--accent-gold);
+      font: 700 1rem/1.25 var(--font-serif);
+    }
+
+    .journey-echo-item {
+      border-left: 1px solid var(--border-color);
+      padding-left: 1rem;
+      font-size: .85rem;
+      line-height: 1.35;
+      font-weight: 600;
+    }
+
+    .journey-echo-item small {
+      display: block;
+      color: var(--text-muted);
+      font-size: .73rem;
+      font-weight: 400;
+      margin-top: .2rem;
+    }
+
+    @media (max-width: 900px) {
+      .journey-plot { height: auto; margin-top: 1rem; }
+      .journey-curve { display: none; }
+      .journey-stages {
+        display: grid;
+        grid-template-columns: 1fr;
+        position: relative;
+      }
+      .journey-stages::before {
+        content: "";
+        position: absolute;
+        width: 2px;
+        left: 9px;
+        top: 21px;
+        bottom: 21px;
+        background: linear-gradient(to bottom, var(--accent-gold), #cc805c 24%, var(--accent-blue) 55%, var(--accent-gold));
+        opacity: .85;
+      }
+      .journey-stage {
+        min-height: 42px;
+        display: flex;
+        align-items: center;
+        text-align: left;
+        padding-left: 32px;
+      }
+      .journey-dot,
+      .journey-stage.end .journey-dot {
+        top: 50%;
+        left: 10px;
+      }
+      .journey-stage-label,
+      .journey-stage.above .journey-stage-label {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: .7rem;
+        width: 100%;
+        position: static;
+        transform: none;
+        font-size: .9rem;
+        padding: .4rem .35rem;
+      }
+      .journey-ref {
+        font-size: .75rem;
+        text-align: right;
+        margin-top: 0;
+      }
+      .journey-echo {
+        grid-template-columns: repeat(3, minmax(0,1fr));
+        margin-top: 1rem;
+        gap: .7rem .5rem;
+      }
+      .journey-echo-heading { grid-column: 1 / -1; }
+      .journey-echo-item { padding-left: .65rem; }
+    }
+
+    @media (max-width: 480px) {
+      .journey-card { padding: 1.1rem 1rem; }
+      .journey-header { gap: .45rem; }
+      .journey-echo { grid-template-columns: 1fr; }
+      .journey-echo-item {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: .5rem;
+      }
+      .journey-echo-item small { text-align: right; margin-top: 0; }
+    }
+
     @media (max-width: 720px) {
       body {
         padding: 2rem 1rem;
@@ -328,7 +630,85 @@ layout: null
   </a>
 
 </div>
-    
+
+    <figure class="journey-card" aria-labelledby="journey-title">
+      <div class="journey-header">
+        <h2 id="journey-title">From Eden to the New Jerusalem</h2>
+        <a href="{{ '/principles/' | relative_url }}#p006--the-fractal-nature-of-the-bible">Explore the principle (P006)</a>
+      </div>
+      <p class="journey-intro">The whole Bible as one spiritual story: the disciple's departure from God and return to his presence.</p>
+
+      <div class="journey-plot" id="journey-plot">
+        <canvas class="journey-curve" aria-hidden="true"></canvas>
+        <ol class="journey-stages">
+          <li class="journey-stage end" style="--point:18%;--dot:#f5b51b">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/genesis01/' | relative_url }}">Original perfection<span class="journey-ref">Eden · Gen 1–2</span></a>
+          </li>
+          <li class="journey-stage above" style="--point:48%;--dot:#db9a70">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/genesis03/' | relative_url }}">The fall<span class="journey-ref">Genesis 3–11</span></a>
+          </li>
+          <li class="journey-stage above" style="--point:79%;--dot:#d77f66">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/exodus01/' | relative_url }}">Captivity<span class="journey-ref">Egypt · Exodus 1</span></a>
+          </li>
+          <li class="journey-stage" style="--point:64%;--dot:#62c9e9">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/exodus14/' | relative_url }}">Deliverance<span class="journey-ref">Exodus 12–14</span></a>
+          </li>
+          <li class="journey-stage above" style="--point:48%;--dot:#62c9e9">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/deuteronomy00/' | relative_url }}">Wilderness<span class="journey-ref">Exodus–Deut.</span></a>
+          </li>
+          <li class="journey-stage" style="--point:31%;--dot:#62c9e9">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/joshua00/' | relative_url }}">Inheritance tested<span class="journey-ref">Joshua–Esther</span></a>
+          </li>
+          <li class="journey-stage" style="--point:51%;--dot:#80b3db">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/job00/' | relative_url }}">Inward discovery<span class="journey-ref">Job–Song</span></a>
+          </li>
+          <li class="journey-stage above" style="--point:41%;--dot:#62c9e9">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/isaiah00/' | relative_url }}">Called to return<span class="journey-ref">Isaiah–Malachi</span></a>
+          </li>
+          <li class="journey-stage" style="--point:28%;--dot:#9dddea">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/matthew00/' | relative_url }}">Christ revealed<span class="journey-ref">Matthew–John</span></a>
+          </li>
+          <li class="journey-stage" style="--point:22%;--dot:#b0dfd3">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/acts02/' | relative_url }}">Life in the Spirit<span class="journey-ref">Acts–Jude</span></a>
+          </li>
+          <li class="journey-stage end" style="--point:18%;--dot:#f5b51b">
+            <span class="journey-dot" aria-hidden="true"></span>
+            <a class="journey-stage-label" href="{{ '/revelation21/' | relative_url }}">Restoration<span class="journey-ref">Rev 21–22</span></a>
+          </li>
+        </ol>
+      </div>
+
+
+      <div class="journey-inner">
+        <div>
+          <a href="{{ '/james00/' | relative_url }}">Within the disciple: from Jacob to Israel</a>
+          <div class="journey-gathering">Scattered tribes &rarr; perfect and entire &rarr; twelve tribes, one city</div>
+          <small>James 1:1, 4 &middot; Revelation 21:12</small>
+        </div>
+        <div class="journey-births">
+          <div class="journey-birth"><strong>Man's own desire</strong> &rarr; sin &rarr; death<small>James 1:14–15</small></div>
+          <div class="journey-birth"><strong>The Father's will</strong> &rarr; word of truth &rarr; new life<small>James 1:18–21</small></div>
+        </div>
+      </div>
+
+      <figcaption class="journey-echo">
+        <div class="journey-echo-heading">Genesis returns in Revelation</div>
+        <div class="journey-echo-item">Tree of life <small>Genesis 2:9 &rarr; Revelation 22:2</small></div>
+        <div class="journey-echo-item">The river <small>Genesis 2:10 &rarr; Revelation 22:1</small></div>
+        <div class="journey-echo-item">God with man <small>Genesis 3:8 &rarr; Revelation 21:3</small></div>
+      </figcaption>
+    </figure>
+
     <div class="toc-controls">
       <button type="button" onclick="setAllBooks(true)">Expand all</button>
       <button type="button" onclick="setAllBooks(false)">Collapse all</button>
@@ -451,6 +831,62 @@ layout: null
   </div>
 
   <script>
+
+    function drawJourney() {
+      const plot = document.getElementById('journey-plot');
+      const canvas = plot && plot.querySelector('.journey-curve');
+      if (!canvas || getComputedStyle(canvas).display === 'none') return;
+      const rect = canvas.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(rect.width * dpr);
+      canvas.height = Math.round(rect.height * dpr);
+      const ctx = canvas.getContext('2d');
+      if (!ctx) return;
+      ctx.scale(dpr,dpr);
+      const points = Array.from(plot.querySelectorAll('.journey-dot'), dot => {
+        const b = dot.getBoundingClientRect();
+        return { x: b.left + b.width / 2 - rect.left, y: b.top + b.height / 2 - rect.top };
+      });
+      if (points.length < 2) return;
+      const trace = () => {
+        ctx.moveTo(points[0].x,points[0].y);
+        for(let i = 1; i < points.length; i++) {
+          const a = points[i-1], b = points[i], dx = (b.x-a.x)*.5;
+          ctx.bezierCurveTo(a.x+dx,a.y,b.x-dx,b.y,b.x,b.y);
+        }
+      };
+      // A subtle shaded valley, not a numerical y-axis.
+      ctx.beginPath();
+      trace();
+      ctx.lineTo(points[points.length-1].x,rect.height);
+      ctx.lineTo(points[0].x,rect.height);
+      ctx.closePath();
+      const shade = ctx.createLinearGradient(0,0,0,rect.height);
+      shade.addColorStop(0,'rgba(56,189,248,.075)');
+      shade.addColorStop(1,'rgba(56,189,248,0)');
+      ctx.fillStyle = shade;
+      ctx.fill();
+      const stroke = ctx.createLinearGradient(points[0].x,0,points[points.length-1].x,0);
+      stroke.addColorStop(0,'#f5b51b');
+      stroke.addColorStop(.2,'#d77f66');
+      stroke.addColorStop(.34,'#38bdf8');
+      stroke.addColorStop(.75,'#7bd4e6');
+      stroke.addColorStop(1,'#f5b51b');
+      ctx.beginPath();
+      trace();
+      ctx.lineWidth = 2.8;
+      ctx.lineCap = 'round';
+      ctx.strokeStyle = stroke;
+      ctx.stroke();
+    }
+    if (typeof ResizeObserver !== 'undefined') {
+      new ResizeObserver(drawJourney).observe(document.getElementById('journey-plot'));
+    } else {
+      window.addEventListener('resize', drawJourney);
+    }
+    window.addEventListener('load', drawJourney);
+
     function setAllBooks(open) {
       document.querySelectorAll('.book-card').forEach(card => {
         card.open = open;
