@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 15
 title: "Hast Thou Heard the Secret of God?"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "Eliphaz"
   - "Accusation"
@@ -23,6 +23,8 @@ Eliphaz says that Job casts off fear and restrains prayer, and that his own lips
 He describes the wicked man as continually afraid of a destroyer, wandering after bread and losing his branch before its time. These are images that closely resemble Job's present losses. But Job has not been shown to be the wicked man Eliphaz describes.
 
 The disciple may find himself measuring another man's spiritual condition by whether he speaks according to familiar forms. He can even make the expression of grief a reason to accuse the man of abandoning God. The authority of an inherited explanation cannot make those accusations true.
+
+Eliphaz appeals to men older than Job's father (15:10), and to wisdom received from the fathers (15:18). Job's possible name meaning “Where is my father?” gives this a further significance. Eliphaz seeks to settle the matter through ancestral authority when Job's need is for the Father's own judgment. The distinction does not invalidate the truth transmitted by earlier generations.
 
 ## The Savior Test
 

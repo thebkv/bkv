@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 23
 title: "He Knoweth the Way That I Take"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "Faith without sight"
   - "Refining"
@@ -23,6 +23,8 @@ Job wants to reach God's seat and learn what God would answer him. He goes forwa
 Then he states that God knows the way he takes and that, when tried, he will come forth as gold. His inability to see has not annulled God's knowledge of him. He remembers the steps and commandments that he has sought to keep and has esteemed God's words more than his necessary food.
 
 This is a profound change in the relationship between sight and faith. Job still wishes to present his cause and is troubled at God's presence, but he recognizes the difference between his knowledge of God and God's knowledge of him. The disciple may be receiving the nourishment of the Father's word before he has the direct sight given at the end of the book.
+
+This is one of the clearest expressions of the possible meaning of Job's name, “Where is my father?” The man cannot find God by searching in any direction, yet acknowledges that God knows where he is. Compare Genesis 3:9, where God asks Adam where he is, and Job 38:4, where God asks Job where he was when He laid the foundations of the earth. Jesus tells those who ask where His Father is that if they knew Him they would know His Father also (John 8:19).
 
 ## The Savior Test
 

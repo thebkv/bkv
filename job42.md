@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 42
 title: "Now Mine Eye Seeth Thee"
-version: "1.1"
-updated: "2026-12-30"
+version: "1.2"
+updated: "2026-12-31"
 focus:
   - "Direct sight"
   - "Repentance"
@@ -26,6 +26,8 @@ The LORD rebukes Eliphaz and his two friends for not speaking of Him rightly as 
 God restores his household and doubles the substance listed in chapter 1. He gives Job seven sons and three daughters, the same numbers of children; the later family must not be treated as erasing the loss of the first. This time the daughters are named, and Job gives them inheritance among their brethren (42:15). The disciple can recognize a kingdom where those previously unnamed portions receive an identified place and their own inheritance. The names themselves offer clues: Jemima is associated with dove or day; Kezia with cassia; Keren-happuch with a horn of eye cosmetic. Compare Isaiah 54:11, where the LORD promises to give the uncomforted city fair colours (the same H6320 found in the compound name), and Psalm 45:8, where the king's garments smell of cassia. These are further biblical associations, not settled individual equivalents. The restoration is God's gift, not a rule promising material compensation for suffering.
 
 The friends who arrived in chapter 2 to comfort Job now have to receive his intercession. *Nacham* (H5162), the word translated “comfort” in 2:11 and 42:11, also occurs in Job's repentance in 42:6. The disciple can see his own capacities for thought and judgment reconciled under God. The latter blessing (42:12, *barak*, H1288) also completes the prologue's challenge: Job blessed God in loss (1:21) and the LORD blesses him again. The Father's blessing cannot be bought by the man's service.
+
+There is a final relationship worth noticing. In 17:14 Job had called corruption his father; in 38:28 God had asked who was the father of the rain. Now Job has seen God, and the final explicit father in the book is Job himself giving his daughters inheritance among their brethren (42:15). He was already a father in chapter 1, and a father to the poor in chapter 29. The difference is the further sight he has received and the explicit provision of inheritance for the named daughters. Compare the Father whom Jesus reveals and who has life in Himself (John 5:26; 14:9). The disciple who has received of the Father can now recognize and provide for the distinct portions of his own kingdom under God's government.
 
 ## The Savior Test
 

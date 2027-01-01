@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 19
 title: "I Know That My Redeemer Liveth"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "Redeemer"
   - "Personal sight"
@@ -23,6 +23,8 @@ Job has become a stranger even to those who dwelt in his own house. His former c
 Then he makes a declaration he wishes graven in a rock for ever. He knows his redeemer lives, and says that he will see God for himself, with his own eyes. The Hebrew word for redeemer, *ga'al* (H1350), is first used in Genesis 48:16 when Jacob invokes the Angel who redeemed him from all evil to bless his grandchildren. It also describes the work of the near kinsman in Ruth.
 
 The disciple can recognize the shift from trying to establish his case before men to the expectation of a personal encounter with the One who can redeem him. When Job finally answers God in chapter 42, he says that his eye now sees Him.
+
+Read this in the light of 17:14, where Job had called corruption his father and the worm his mother and sister. He now declares the life of his redeemer and his own expectation of seeing God, despite the destruction of his body. He has begun to look beyond the life and relationships he can see. Jesus says that the Father has life in Himself and has given the Son to have life in Himself (John 5:26).
 
 ## The Savior Test
 

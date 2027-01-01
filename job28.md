@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 28
 title: "Where Shall Wisdom Be Found?"
-version: "1.1"
-updated: "2026-12-30"
+version: "1.2"
+updated: "2026-12-31"
 focus:
   - "Wisdom"
   - "Understanding"
@@ -25,6 +25,8 @@ God sees the ends of the earth. He gives the winds their weight and the waters t
 This is a striking return to the original relationship, now expressed as wisdom. The disciple need not discard what God had already established in him. He can recognize its source more fully, rather than attempt to arrive at God through the powers of his own investigation.
 
 There is a striking connection with Eliphaz, whose name Strong's relates to fine gold (*paz*, H6337). In all Job, that Hebrew word appears here at 28:17: the exchange for wisdom shall not be for jewels of fine gold. Even the most precious things the disciple has acquired cannot purchase the Father's wisdom.
+
+The word translated where in 28:12 and whence in 28:20 is *ʾayin* (אַיִן, H370), an interrogative related to *ʾay* (H335). Both questions ask from where wisdom comes. This is a particularly useful development of the possible name association “Where is my father?” Job learns that the One he has sought (23:3) knows the place of wisdom and understanding. James tells the man who lacks wisdom to ask it of God (James 1:5).
 
 ## The Savior Test
 

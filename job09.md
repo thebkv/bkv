@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 9
 title: "Neither Is There Any Daysman"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "Mediation"
   - "The insufficiency of self-justification"
@@ -23,6 +23,8 @@ Job recognizes that the One who makes the heavens and commands the sun cannot be
 He asks whether washing himself with snow water could make him clean before the Almighty. His confidence in self-justification is failing. Yet the suffering man also makes accusations concerning God's judgment, including the claim that God destroys perfect and wicked alike. The LORD will later ask Job whether he would condemn God in order to be righteous (40:8).
 
 Job finally longs for a daysman, someone who can lay a hand upon both parties so that he may speak without terror. Here the disciple can recognize the need for a relationship he cannot establish by his own argument.
+
+In 9:31 Job imagines being plunged into the ditch (*shachath*, H7845) even after washing himself. He later calls this corruption his father (17:14). Elihu uses the same word when describing deliverance from the pit through a ransom in chapter 33. The man cannot cleanse or establish himself by his own effort; he longs for the one who can bring him into a living relationship with God.
 
 ## The Savior Test
 

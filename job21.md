@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 21
 title: "What Profit Should We Have?"
-version: "1.1"
-updated: "2026-12-30"
+version: "1.2"
+updated: "2026-12-31"
 focus:
   - "Prosperity"
   - "Service without reward"
@@ -25,6 +25,8 @@ Job can see that the apparent increase of a household does not tell him what its
 In 21:30 Job speaks of a day of destruction. The disciple need not deny divine judgment because it is not manifested at the moment he expects it. Nor can he conclude from his own present loss that the Father has condemned him.
 
 The chapter ends with Job asking why his friends comfort him in vain (21:34, H5162). He has tested the conclusion underlying their assurances against what he knows of the world. The disciple can reject a false explanation without rejecting his relationship with God.
+
+Job's words in 21:16, “the counsel of the wicked is far from me,” will be repeated word for word by Eliphaz in 22:18. The same words do not establish that the two men have perceived the same truth. Job has openly acknowledged that wicked men may prosper, while Eliphaz has insisted that the ruin of Job's household establishes his wickedness. The disciple needs the Father's own knowledge even where both of his competing judgments are expressed using familiar religious language.
 
 ## The Savior Test
 

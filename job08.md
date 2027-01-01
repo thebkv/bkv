@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 8
 title: "Enquire of the Former Age"
-version: "1.1"
-updated: "2026-12-30"
+version: "1.2"
+updated: "2026-12-31"
 focus:
   - "Bildad"
   - "Inherited understanding"
@@ -25,6 +25,8 @@ His images of the plant deprived of water and the spider's web are recognizable 
 We have already heard the LORD describe Job as upright. The disciple can respect previous generations and still recognize that knowledge of a general principle does not supply the missing facts of a particular judgment.
 
 Bildad is the voice of what the disciple has learned from earlier authorities. The words of the fathers can contain truth, just as Jesus recognized that Moses taught concerning Him. Yet it is possible for the disciple to cling to conclusions passed down by others even when the circumstances demand a judgment he has never received from God.
+
+Bildad specifically directs Job to the search of the fathers (8:8, H1). If Job's name carries the question “Where is my father?”, this is a significant first answer within the drama. The disciple may turn to the wisdom he has inherited from earlier generations while still seeking the experience of knowing his Father for himself. Jesus tells the disciple that knowledge of the Father comes through the Son (Matthew 11:27).
 
 ## The Savior Test
 

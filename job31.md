@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 31
 title: "I Made a Covenant with Mine Eyes"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "Eyes and heart"
   - "Inheritance"
@@ -23,6 +23,8 @@ Job begins with a covenant with his eyes and asks what portion of God is there f
 His examination extends to his treatment of servants who share his Maker, the nourishment and clothing of the poor, his attitude to gold, his response to enemies and his welcome of strangers. He denies covering his transgressions as Adam did. This is a detailed account of the relationships in which his integrity is to be tested.
 
 He wants the Almighty to answer and imagines approaching Him as a prince with his case set in order. The words of Job are ended. Yet 32:1 will say that he is righteous in his own eyes. The eye by which he has guarded his conduct now needs to receive something beyond its own judgment.
+
+Job says that from his youth he brought up the vulnerable person as with a father (31:18). Compare his words in 29:16 and the inheritance he will give his daughters in 42:15. The goodness of these acts matters: God has not withheld His judgment of Job's integrity. The disciple who has already cared for other parts of his kingdom still needs to discover more fully the Father from whom his care comes.
 
 ## The Savior Test
 

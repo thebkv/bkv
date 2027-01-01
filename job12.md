@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 12
 title: "With Him Is Wisdom and Strength"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "Wisdom"
   - "Discernment"
@@ -23,6 +23,8 @@ Job recognizes that his friends have not told him anything unknown to him. Their
 He compares the ear's trying of words to the mouth's tasting of meat. There is understanding among the aged, yet the LORD has the wisdom by which they understand. He can remove the speech of the trusty, the strength of kings and the understanding of the aged. He can also bring hidden things into the light.
 
 The disciple need not refuse all instruction from others. He can recognize that the faculties which instruct and govern within his own kingdom are themselves dependent upon the Father and can be corrected by Him.
+
+Job says explicitly in 12:13 that God has counsel (*etsah*, H6098) and understanding. He has begun to distinguish the source from the counsel offered to him in the land of Uz. He praises the One who has the power to lead counsellors away spoiled (12:17). The disciple's former authorities need not govern the knowledge he receives from the Father.
 
 ## The Savior Test
 

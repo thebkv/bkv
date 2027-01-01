@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 18
 title: "His Own Counsel Shall Cast Him Down"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "Bildad"
   - "Darkness"
@@ -23,6 +23,8 @@ Bildad names the light of the wicked that will be extinguished. He describes a m
 Bildad concludes that such is the dwelling of him that knows not God. Yet the first chapters describe a man who fears God, and Job will eventually know God more fully. The disciple can find darkness in his present path without being able to decide from that darkness alone whether the Father has forsaken him.
 
 God's words at the end will distinguish what is actually proud from what He preserves. Bildad has not been given that sight, despite his confident descriptions of the fall of the wicked.
+
+Bildad says, “his own counsel shall cast him down” (18:7, *etsah*, H6098). This is a genuine danger for the disciple in the land of counsel, including the man who confidently pronounces such a judgment upon another. When the LORD asks who darkens counsel by words without knowledge (38:2), the same noun returns. The disciple has an opportunity to recognize himself in both the man Bildad describes and the counsellor who supposes that he knows the man's condition.
 
 ## The Savior Test
 

@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 38
 title: "Where Wast Thou?"
-version: "1.1"
-updated: "2026-12-30"
+version: "1.2"
+updated: "2026-12-31"
 focus:
   - "Creation"
   - "God's sovereignty"
@@ -24,7 +24,9 @@ Job had wished his day to be darkness. God now asks him whether he has ever comm
 
 The LORD asks who placed wisdom within the inward parts and gave understanding to the heart (38:36). The disciple discovers that he has been considering the Maker through only a very small part of the kingdom. Even the insight with which he formerly questioned God was given him by God.
 
-The LORD's opening question is about darkening counsel by words without knowledge (38:2). The drama began in the land of Uz, a name Strong's associates with consulting (H5779). Now the man who has listened to competing counsel encounters the One who knows the creation and the man within it. God speaks beyond the knowledge that the counsellors and Job have claimed.
+The LORD's opening question is about darkening counsel by words without knowledge (38:2, *etsah*, H6098). The drama began in the land of Uz, a name Strong's associates with consulting (H5779). Isaiah 8:10 pairs the verb with this very noun and declares that the opposing counsel shall come to nought because God is with us. The One whom Job has sought is now speaking. Job will repeat His question about counsel in 42:3 and acknowledge the limits of his understanding.
+
+God also asks, “Hath the rain a father? or who hath begotten the drops of dew?” (38:28). Job had once been a father to the poor and had been accustomed to men waiting for his words as for the rain (29:16, 23). He is shown a Father whose provision extends to places where no man lives. In the possible meaning of Job's name, “Where is my father?”, the disciple can recognize his need to know the actual source of all the life and understanding he has received.
 
 ## The Savior Test
 

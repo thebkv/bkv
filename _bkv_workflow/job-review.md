@@ -1,6 +1,6 @@
 # Job functional review
 
-Updated: 2026-12-30
+Updated: 2026-12-31
 
 Scope: 00–42. Read the full numbered KJV book in the local corpus, investigated the Hebrew terms and first/last uses in the local tagged BKV SQLite corpus, and consulted the repository principles, charter, chapter index, and existing Job 01–03. The local host disconnected during final staging; all 43 primary Jesus quotations were independently retrieved and compared against the KJV Gospel JSON transcription in the public [Bible-kjv repository](https://github.com/aruljohn/Bible-kjv). The structural checker logic was applied to the assembled pages and Jekyll index in the working session as a fallback, rather than claiming the disconnected local Python command ran.
 
@@ -83,3 +83,12 @@ Local BKV tagged KJV concordance checked: H5779 occurs in Judges 19:30 and Isaia
 Additional sources: Yale Bible Study, [Job prologue](https://yalebiblestudy.org/courses/wisdom-literature/lessons/job-prologue-study-guide/), for literary form; [Bava Batra 15a:15–16](https://www.sefaria.org/Bava_Batra.15a?lang=bi), for the ancient parable debate; [Encyclopedia of the Bible, Job](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Job) and UBS Hebrew Dictionary H347 for the alternative West Semitic name derivation “Where is my father?”; Strong's and BDB entries via Blue Letter Bible (H347, H5780, H5779, H464, H1085, H6691, H453, H1292, H940, H7410); local Charles Fillmore *Metaphysical Bible Dictionary*, character/name entries. Wayne Stiles independently develops the [Uz/Us association](https://www.waynestiles.com/blog/the-land-of-uz-and-the-land-of-us/). The owner-requested Yov/Yob/you and Uz/us mnemonic is preserved positively in 00, with no claim of attested Hebrew pronoun etymology. The underlying dramatic/inward interpretation rests on the actual narrative and Jesus' teachings.
 
 The repository validator was run against the actual local numbered KJV Markdown corpus. Its sole initial difference was the chapter-initial capitalization of Matthew 7:1 (JUDGE), now aligned with that corpus; the selected Savior Test remains unchanged.
+
+
+## Third editorial pass: Where Is My Father? (2026-12-31)
+
+Expanded Job 00 and 19 affected chapters (01, 05, 08, 09, 10, 12, 15, 17, 18, 19, 21, 22, 23, 28, 29, 31, 33, 38, 42). Retained all earlier MSFRs, primary Savior Tests, titles and permalinks. The proposed Iyyov/Ayyab(um) derivation remains provisional, as does the derivation of Uz from H5779; Job/you and Uz/us are mnemonic associations, not Hebrew pronouns or historical etymologies. The interrogatives H335 (where) and H370 (whence) are distinguished from the word for eye (H5869).
+
+Local tagged KJV concordance findings: *etsah* H6098 occurs nine times (5:13; 10:3; 12:13; 18:7; 21:16; 22:18; 29:21; 38:2; 42:3); 21:16 and 22:18 share the exact phrase about the counsel of the wicked. Isaiah 8:10 combines the verb H5779 and the noun H6098, concluding with “for God is with us” (compare Matthew 1:23). *Shachath* H7845 occurs in 9:31, 17:14 and five times in chapter 33 (33:18, 22, 24, 28, 30); Psalm 16:10 and Acts 2:31 illuminate the deliverance from corruption. The final explicit father in Job is Job himself giving his daughters inheritance (42:15), after the LORD's question about the father of rain (38:28) and Job's movement from hearing to sight (42:5). Compare John 5:26; 8:19; 14:8–9 and James 1:15, 18. These textual relationships are independently valuable even if the proposed name etymologies remain uncertain.
+
+Validation: the repository checker passed against the local numbered KJV corpus for Job 00–42 (all 43 index entries and exact quotations). A separate comparison confirms the existing MSFR lines, selected Savior Test quotations and references, titles and permalinks remain unchanged on every revised page. All 20 revised public pages have the new YAML date. Owner editorial review remains open.

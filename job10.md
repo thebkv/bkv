@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 10
 title: "Hast Thou Eyes of Flesh?"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "The Maker"
   - "The limits of human sight"
@@ -23,6 +23,8 @@ Job asks God whether He sees as man sees. The question is remarkable, because Jo
 The verb for God's fencing Job about with bones and sinews (10:11) is the same Hebrew verb that Satan used of the hedge about Job and his house (1:10). What God formed and sustained is now, in Job's experience, the very place of his anguish. He acknowledges that God granted him life and favour and preserved his spirit.
 
 He cannot reconcile this knowledge with what he is suffering. His questions have become accusations. The disciple can recognize this condition without treating Job's conclusion that God despises His handiwork as the truth of God's purpose.
+
+Job asks why God would shine upon the counsel (*etsah*, H6098) of the wicked (10:3). He is trying to understand the Maker's judgment through the circumstances he sees. The LORD will question the knowledge underlying such counsel in 38:2. Job remembers that God granted him life (10:12), an essential relationship to retain when he later calls corruption his father in 17:14.
 
 ## The Savior Test
 

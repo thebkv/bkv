@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 17
 title: "Where Is Now My Hope?"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "Hope"
   - "Surety"
@@ -20,7 +20,9 @@ permalink: /job17/
 
 Job asks for someone to stand surety with him. His friends' understanding has failed him, his eyes are dim from sorrow and his purposes are broken off. He still says that the righteous shall hold on his way and the man with clean hands shall grow stronger.
 
-Then he imagines the grave as his house and asks who will see his hope. We should hear the pain of a man whose former future has collapsed, without treating the grave as the refuge the disciple ought to seek.
+Then he imagines the grave as his house (17:13) and says, “I have said to corruption, Thou art my father: to the worm, Thou art my mother, and my sister” (17:14). The man whose name may carry the question “Where is my father?” now sees his family and future in terms of bodily decay. We should hear the pain of a man whose former future has collapsed, without treating the grave as the refuge the disciple ought to seek.
+
+The word for corruption (*shachath*, H7845) returns five times in chapter 33, where Elihu speaks of ransom from the pit and the light of the living. Compare Psalm 16:10 and Acts 2:31, and James 1:15–18, where sin brings forth death and the Father begets us of His own will. The relationship Job seeks is a life that the Father can give him beyond the mortal condition which he now sees.
 
 He has begun to ask for something beyond the explanations offered by his friends. The house in which he was secure no longer provides a ground on which he can rest. He needs to discover where the Father intends him to dwell.
 

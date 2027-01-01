@@ -2,8 +2,8 @@
 book: "Job"
 chapter: 5
 title: "We Have Searched It, So It Is"
-version: "1.0"
-updated: "2026-12-30"
+version: "1.1"
+updated: "2026-12-31"
 focus:
   - "Eliphaz"
   - "Discipline"
@@ -23,6 +23,8 @@ Eliphaz says that man is born to trouble and counsels Job to commit his cause to
 Some of the things Eliphaz says can be recognized elsewhere in Scripture. The problem is his confidence that he knows how they apply to Job. Job's children have died, yet Eliphaz describes the consequences of a foolish man's rooted habitation and ends by saying that he and the others have searched it and know it. The disciple can encounter a voice that explains God's workings so confidently that it has ceased to listen to the man who is suffering.
 
 God may correct His children, but the LORD's earlier declaration concerning Job gives us no warrant to diagnose a particular guilt here. Nor can we promise that every act of obedience will immediately remove earthly adversity.
+
+Eliphaz says in 5:13 that God overturns the counsel of the froward (*etsah*, H6098). He concludes the speech by asserting that the friends have searched and know the matter. Notice the difference between knowing that God can overturn human counsel and knowing that one's own counsel expresses God's judgment. This is the first of nine occurrences of *etsah* in Job; the LORD returns to the word in His opening question (38:2).
 
 ## The Savior Test
 
