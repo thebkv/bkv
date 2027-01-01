@@ -2,7 +2,7 @@
 book: "1 John"
 chapter: 4
 title: "He First Loved Us"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-31"
 focus:
   - Recognizing the Father's Spirit through Christ and the love received from God.
@@ -14,7 +14,7 @@ permalink: /1john04/
 
 ## 04 — HE FIRST LOVED US
 
-**MSFR:** The disciple learns to recognize what comes from the Father by its confession of Christ and by the love the Father produces in him; as he receives that love, the fear of judgment loses its hold.
+**MSFR:** The Father gives the disciple the love by which he can approach God without fear of condemnation and recognize the Father's life in his brother.
 
 John begins by telling the disciple not to believe every spirit. He tests what speaks to him by its confession that Jesus Christ is come in the flesh (4:1–6). The Word of life which the witnesses heard and handled (1:1) is the same Christ whom a deceiving spirit denies. A disciple cannot establish the divine origin of something merely by the force with which he experiences it. He looks to the Son in whom the Father has made himself known.
 

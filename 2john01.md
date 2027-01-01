@@ -2,7 +2,7 @@
 book: "2 John"
 chapter: 1
 title: "Abide in the Doctrine of Christ"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-31"
 focus:
   - Keeping the house open to the truth while refusing a teaching that denies Christ.
@@ -14,9 +14,9 @@ permalink: /2john01/
 
 ## 01 — ABIDE IN THE DOCTRINE OF CHRIST
 
-**MSFR:** The disciple preserves the place the Father and the Son have made within him by refusing to give authority to teaching that would separate him from the Son.
+**MSFR:** The disciple has begun to bring his household under the Father's government; he can recognize and refuse an authority which would take that place within him.
 
-The elder loves the elect lady and her children in the truth, which dwells in them and shall be with them for ever (1:1–3). He rejoices greatly that he has found of her children walking in truth. He does not say that he has found every child doing so. A disciple may have received truth and yet have parts of his own life which have not come under its government.
+The elder loves the elect lady and her children in the truth, which dwells in them and shall be with them for ever (1:1–3). He rejoices greatly that he has found of her children walking in truth. He does not say that he has found every child doing so. A disciple may have received truth and yet have parts of his own life which have not come under its government. For instance, he may believe that the Father is his source of life while he continues to seek security and recognition through what he possesses. Compare the scattered tribes addressed in James 1:1.
 
 The commandment which the household had from the beginning is that we love one another. The elder immediately defines this love in terms of walking after God's commandments (1:5–6). The disciple has a means of recognizing what belongs in his house, because he has already experienced something of the truth and the love of God.
 

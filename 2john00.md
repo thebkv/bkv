@@ -2,7 +2,7 @@
 book: "2 John"
 chapter: 0
 title: "The House Where Truth Abides"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-31"
 focus:
   - The disciple's discernment concerning what he allows into the kingdom within.
@@ -14,7 +14,7 @@ permalink: /2john00/
 
 ## 00 — THE HOUSE WHERE TRUTH ABIDES
 
-**MSFR:** The disciple who has received the truth learns to preserve his fellowship with the Father and the Son by discerning which teaching he receives, without abandoning the love he received from God.
+**MSFR:** Having received the Father and the Son, the disciple learns to govern his house according to the truth that abides within him, so that what he admits cannot displace the source of his life.
 
 The second letter of John is addressed by the elder to the elect lady and her children. The title John is traditionally associated with the writer; the Hebrew name means the LORD has been gracious (see [1 John 00]({{ '/1john00/' | relative_url }})). The letter itself does not identify the elder or establish whether the lady is a particular woman or a community and its members. Both readings preserve the relationships of a household in which the truth is known.
 

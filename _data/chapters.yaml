@@ -3243,22 +3243,26 @@ sections:
       - chapter: 13
         bkv_title: Brotherly Love, Unchanging Christ, and Sacrifices of Praise
     - title: James
-      subtitle: 'The Book of Practical Faith: Living Demonstration Over Merely Hearing'
+      subtitle: 'From Jacob to Israel: The Gathering of the Divided Disciple'
       chapters:
+      - chapter: 0
+        bkv_title: "From Jacob to Israel"
+        url: /james00/
       - chapter: 1
-        bkv_title: The Forgotton Face
+        bkv_title: "The Forgotten Face"
         url: /james01/
       - chapter: 2
-        bkv_title: The Empty Blessing
+        bkv_title: "The Empty Blessing"
         url: /james02/
       - chapter: 3
-        bkv_title: The Fire in the Mouth
+        bkv_title: "The Fire in the Mouth"
         url: /james03/
       - chapter: 4
-        bkv_title: The War in Your Members
+        bkv_title: "The War in Your Members"
         url: /james04/
       - chapter: 5
-        bkv_title: Warning to the Oppressive Rich, Patience, and Prayer of Faith
+        bkv_title: "Wait for the Precious Fruit"
+        url: /james05/
     - title: 1 Peter
       subtitle: 'The Book of Hope in Suffering: The Living Stone and Holy Priesthood'
       chapters:

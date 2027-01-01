@@ -2,7 +2,7 @@
 book: "1 John"
 chapter: 0
 title: "The Life of the Father in His Children"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-31"
 focus:
   - The experiential passage from darkness and death into fellowship with the Father and the Son.
@@ -14,11 +14,11 @@ permalink: /1john00/
 
 ## 00 — THE LIFE OF THE FATHER IN HIS CHILDREN
 
-**MSFR:** A disciple comes to know the life he receives from the Father through the Son, and recognizes that life by the way he sees, obeys, loves and abides.
+**MSFR:** The Father brings forth his own life in the disciple through the Son; the disciple can distinguish the life given by God from the life he has been deriving from the world.
 
 The name John (Greek *Iōannēs*, G2491; Hebrew *Yōḥānān*, H3110) means that the LORD has been gracious. The letter does not name its writer, though it stands in the tradition of John. He begins with what he and others have heard, seen and handled of the Word of life (1:1–3). Compare John 1:1–14. He writes of a life which was with the Father and has actually been manifested. He invites the reader to fellowship in that life.
 
-John returns to the same relationships at successive depths. A man walks in the light and acknowledges his sins. He learns to distinguish the Father's life from the desires of the world. The love which the Father bestows upon his children becomes visible in their likeness to him. They recognize the Spirit of God and love because he first loved them. Finally they have the witness of God within themselves concerning the life in his Son.
+John returns to the same relationships at successive depths. A man can receive light in which God shows him his sin while he still needs cleansing. He learns to distinguish the Father's life from the desires of the world. When he is born of God, he receives a life whose seed remains in him and cannot produce sin (3:9). John speaks of being sons now and of a likeness whose fullness has yet to appear (3:2). They recognize the Spirit of God and love because he first loved them. Finally they have the witness of God within themselves concerning the life in his Son.
 
 ### The progression of the three letters
 

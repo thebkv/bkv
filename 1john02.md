@@ -2,7 +2,7 @@
 book: "1 John"
 chapter: 2
 title: "The Anointing Abideth in You"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-31"
 focus:
   - Learning to recognize the Father's life through obedience, love and inward teaching.
@@ -14,9 +14,9 @@ permalink: /1john02/
 
 ## 02 — THE ANOINTING ABIDETH IN YOU
 
-**MSFR:** The disciple learns to distinguish the Father's life from the life he derives from the world, and receives the capacity to remain in the truth even when other voices claim authority over him.
+**MSFR:** God gives the disciple an inward means of knowing him, by which he can distinguish the Father's authority from the authority he once gave to his desires, appearances and the claims of other men.
 
-John writes so that the disciple may not sin, and gives him an advocate with the Father if he does sin. He can know that he knows God by keeping his commandments and walking as Jesus walked. The old commandment is also new because the true light is now shining (2:7–8). A man who hates his brother still walks in darkness, and the darkness has blinded his eyes (2:9–11). Compare the loss of sight in Judges: having received light, a man may still look according to his former desires.
+John writes so that the disciple may not sin, and gives him an advocate with the Father if he does sin. He can know that he knows God by keeping his commandments and walking as Jesus walked. The old commandment is also new because the true light is now shining (2:7–8). A man who hates his brother still walks in darkness, and the darkness has blinded his eyes (2:9–11). In the kingdom within, the disciple can recognize the part of himself which he rejects or refuses to sustain because it has little importance in his former estimation of himself. Compare the loss of sight in Judges and the poor brother in James 2:5. His judgment of the brother reveals whose eyes he is seeing through.
 
 John addresses children, fathers and young men (2:12–14). They know forgiveness, the Father, him who is from the beginning, and the strength by which they overcome the wicked one. Each has something received from God. They need not look to the world for completion.
 

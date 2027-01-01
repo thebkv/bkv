@@ -2,7 +2,7 @@
 book: "3 John"
 chapter: 0
 title: "The Prosperity of the Soul"
-version: "1.0"
+version: "1.1"
 updated: "2026-12-31"
 focus:
   - The true prosperity of the disciple seen in the reception of those who come for the name's sake.
@@ -14,7 +14,7 @@ permalink: /3john00/
 
 ## 00 — THE PROSPERITY OF THE SOUL
 
-**MSFR:** A disciple who prospers in the life of the Father receives and sustains what the Father sends, whereas a man who desires preeminence attempts to take control of the fellowship himself.
+**MSFR:** Within the disciple's kingdom, the Father's life can be shared among the many parts of his household; when the disciple wants the preeminence for himself, he withholds this provision and attempts to govern those parts in God's place.
 
 The elder writes to Gaius, whom he loves in the truth. The words of the greeting are particularly useful for the disciple who has studied Deuteronomy 8. The elder wishes that Gaius may prosper and be in health even as his soul prospers (1:2). In the verses that follow, the elder explains how he knows the man's soul is prospering: Gaius walks in truth, receives the brethren and strangers, and provides for their journey (1:3–8).
 
