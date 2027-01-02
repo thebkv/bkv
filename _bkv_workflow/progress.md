@@ -1,6 +1,6 @@
 # BKV chapter completion register
 
-Snapshot: 2027-01-01, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zephaniah, Malachi and Job completion, plus a focused Deuteronomy 00 and 08 pass and completion and functional re-review of the three letters of John and James, and completion of Proverbs and Song of Solomon. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
+Snapshot: 2027-01-01, from the repository's main-branch root tree plus the Judges functional re-review and 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Zephaniah, Malachi and Job completion, plus a unified review and completion of the Twelve Minor Prophets, plus a focused Deuteronomy 00 and 08 pass and completion and functional re-review of the three letters of John and James, and completion of Proverbs and Song of Solomon. Canonical chapter counts are from the local KJV corpus. Update this register after subsequent batches.
 
 **Joshua:** chapter 00 plus 01–24 reviewed in the current Savior Test form. Principal glosses and links included in 00; owner review on the site remains open.
 
@@ -32,7 +32,9 @@ Snapshot: 2027-01-01, from the repository's main-branch root tree plus the Judge
 
 **Song of Solomon:** 00–08 written or revised in the functional Savior Test form. The overview distinguishes the speakers and preserves the natural love poetry, traces all three occurrences of H8669 (Genesis 3:16; 4:7; Song 7:10), the three declarations of mutual belonging, all three occurrences of H6315 (day breaks/wind blows on garden), all six verses of H5782 (awakening), the three verses containing H5201 (keeping the vineyards), the lone H7965 (favour/peace) at 8:10, and the Eden garden, vineyard and voice relationships. Both night searches and the two invitations to the vineyards are linked. The original 07 title and full study are preserved as a linked extended edition. All chapter titles and URLs aligned; owner review remains open.
 
-**File coverage:** 663 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 526 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Job, Proverbs, Song of Solomon, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Zephaniah, Haggai, Malachi, 1 Corinthians, Galatians, Philippians, 1 Timothy, James, 1 John, 2 John, 3 John, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
+**The Twelve Minor Prophets:** all twelve 00 pages and all 67 canonical chapter pages are present in the current functional Savior Test edition or retain their already-reviewed reading with a new functional opening (Jonah). Completed Hosea 02–14 from quotation-only stubs; wrote the missing 26 chapters (Micah 01–07, Nahum 02–03, Habakkuk 01–03, Zechariah 01–14). Reworked the older Joel, Amos, Obadiah, Nahum and Haggai studies into the current edition, preserving 21 earlier extended studies as linked pages. Reviewed the twelve names, including Oshea/Joshua, Hosea's two dove passages, Jonah/Micah's shared sea-depth vocabulary, Micah's three occurrences of H5159, Haggai's feast date, and Zechariah's remembrance. Added the linked research page and refined P003; the proposed canonical progression is provisional. Zephaniah and Malachi retain their previous chapters and receive light 00 additions. All chapter titles and links are aligned. Owner review remains open.
+
+**File coverage:** 689 of 1189 canonical chapters have individual root Markdown chapter filenames after this batch. 500 do not. The books with every chapter file present: Genesis, Leviticus, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Esther, Job, Proverbs, Song of Solomon, Lamentations, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi, 1 Corinthians, Galatians, Philippians, 1 Timothy, James, 1 John, 2 John, 3 John, Jude, Revelation. These counts are a filename audit, not proof of a published live page or completion in the Savior Test edition. Combined chapter files, drafts outside the root, and alternative editions are not counted as individual pages. Earlier completed research outside the GitHub site must be reconciled separately.
 
 | Book | Individual chapter files | 00 exists | Missing chapter filenames | Editorial status |
 | --- | ---: | --- | --- | --- |
@@ -63,17 +65,17 @@ Snapshot: 2027-01-01, from the repository's main-branch root tree plus the Judge
 | Lamentations | 5/5 | Yes | None | All chapter files present; edition not re-audited |
 | Ezekiel | 4/48 | No | 2–11, 14–36, 38–48 | Not yet complete by file coverage |
 | Daniel | 12/12 | Yes | None | All chapter files present; edition not re-audited |
-| Hosea | 14/14 | No | None | All chapter files present; edition not re-audited |
-| Joel | 3/3 | Yes | None | All chapter files present; edition not re-audited |
-| Amos | 9/9 | Yes | None | All chapter files present; edition not re-audited |
-| Obadiah | 1/1 | No | None | All chapter files present; edition not re-audited |
-| Jonah | 4/4 | Yes | None | All chapter files present; edition not re-audited |
-| Micah | 0/7 | No | 1–7 | Not yet complete by file coverage |
-| Nahum | 1/3 | Yes | 2–3 | Not yet complete by file coverage |
-| Habakkuk | 0/3 | No | 1–3 | Not yet complete by file coverage |
+| Hosea | 14/14 | Yes | None | Functional Savior Test reviewed, 00–14; awaiting owner's live review |
+| Joel | 3/3 | Yes | None | Functional Savior Test reviewed, 00–03; awaiting owner's live review |
+| Amos | 9/9 | Yes | None | Functional Savior Test reviewed, 00–09; awaiting owner's live review |
+| Obadiah | 1/1 | Yes | None | Functional Savior Test reviewed, 00–01; awaiting owner's live review |
+| Jonah | 4/4 | Yes | None | Functional Savior Test reviewed, 00–04; awaiting owner's live review |
+| Micah | 7/7 | Yes | None | Functional Savior Test reviewed, 00–07; awaiting owner's live review |
+| Nahum | 3/3 | Yes | None | Functional Savior Test reviewed, 00–03; awaiting owner's live review |
+| Habakkuk | 3/3 | Yes | None | Functional Savior Test reviewed, 00–03; awaiting owner's live review |
 | Zephaniah | 3/3 | Yes | None | Functional Savior Test reviewed, 00–03; awaiting owner's live review |
-| Haggai | 2/2 | Yes | None | All chapter files present; edition not re-audited |
-| Zechariah | 0/14 | No | 1–14 | Not yet complete by file coverage |
+| Haggai | 2/2 | Yes | None | Functional Savior Test reviewed, 00–02; awaiting owner's live review |
+| Zechariah | 14/14 | Yes | None | Functional Savior Test reviewed, 00–14; awaiting owner's live review |
 | Malachi | 4/4 | Yes | None | Functional Savior Test reviewed, 00–04; awaiting owner's live review |
 | Matthew | 15/28 | Yes | 11, 14–15, 17–22, 24–25, 27–28 | Not yet complete by file coverage |
 | Mark | 3/16 | No | 3, 5–16 | Not yet complete by file coverage |

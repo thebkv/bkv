@@ -1,4 +1,5 @@
 ---
+updated: "2027-01-01"
 book: Jonah
 chapter: 2
 focus:
@@ -18,6 +19,10 @@ title: "The Prayer from the Belly of Sheol"
 *The Depth, the Turning, and the Life Brought Up Again*
 
 ---
+
+**MSFR:** God brings the disciple who had moved away from Him to the point at which he remembers the LORD, receives life he cannot bring forth himself, and is made available to hear the Father's word again.
+
+Jonah 2:3 describes the LORD casting him into the depths of the sea (H7993, H4688, H3220). Micah 7:19 uses the same three words of God casting sins into the sea. In Jonah the man is delivered from the place of corruption; in Micah God removes the iniquity itself. The dove of Hosea 11:11 is brought back at the LORD's call. Jesus explicitly connects the three days with His own death and restoration.
 
 ## BKV Insight
 

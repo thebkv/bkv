@@ -1,4 +1,5 @@
 ---
+updated: "2027-01-01"
 book: Jonah
 chapter: 3
 focus:
@@ -18,6 +19,10 @@ title: "The Second Call and Nineveh’s Repentance"
 *The Word Returns, the City Turns, and Judgment Is Withheld*
 
 ---
+
+**MSFR:** The disciple who has received deliverance is given the opportunity to obey the Father's word anew; God reveals His readiness to withhold judgment from those who receive that word and turn from their former conduct.
+
+The word is addressed to Jonah a second time and he obeys. Even the king of Nineveh leaves his seat and takes the posture of repentance. The LORD sees that they turn from their evil way, rather than simply noting their fasting. Jonah himself received deliverance that he could not produce; his own obedience now gives Nineveh an opportunity to encounter that same mercy.
 
 ## BKV Insight
 

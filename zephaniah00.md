@@ -3,7 +3,7 @@ book: "Zephaniah"
 chapter: 0
 title: "Hidden in the Day of the LORD"
 version: "1.0"
-updated: "2026-12-30"
+updated: "2027-01-01"
 focus:
   - "The protection of the humble remnant"
   - "Judgment in the kingdom within"
@@ -37,6 +37,13 @@ Consider where Zephaniah takes the disciple. The LORD searches Jerusalem and bri
 Charles Fillmore, in his *Metaphysical Bible Dictionary* entry on Zephaniah, associates the name with divine truth protected from misuse by the unredeemed outer self. Compare Jesus in Matthew 11:25, who thanks the Father for hiding things from the wise and prudent and revealing them to babes. He goes on to invite the weary to take His yoke and learn of Him, for He is meek and lowly in heart (11:28–29). The biblical connections give us a way to examine that possibility: the disciple may be receiving something of God which is still concealed from his former way of seeing and governing the kingdom.
 
 Zephaniah's genealogy extends back through Cushi, Gedaliah, Amariah and Hizkiah. Several of these names bear the name of the LORD. Hizkiah is the same Hebrew name as Hezekiah; the genealogy does not explicitly identify this ancestor as the king. The individual functions of these ancestors remain open for research.
+
+## The Name and the Twelve
+
+Zephaniah belongs to the closing sequence of the Minor Prophets: the LORD preserves the remnant (Zephaniah), the festive prophet calls for the restoration of His house (Haggai), the LORD remembers and returns to dwell there (Zechariah), and His messenger prepares the way for His coming (Malachi). The thematic connection is strengthened by the conclusion of Zephaniah in 3:17, Haggai 1:13, Zechariah 2:10–12 and Malachi 3:1. This is a research proposal about canonical progression, grounded in the individual books, rather than an assignment of fixed stages to every disciple.
+
+[Read the research on the names and progression of the Twelve]({{ '/the-twelve/' | relative_url }}).
+
 
 ## The Progression
 

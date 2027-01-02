@@ -1,4 +1,5 @@
 ---
+updated: "2027-01-01"
 layout: default
 title: Foundational Principles
 permalink: /principles/
@@ -333,6 +334,13 @@ When beginning research on a biblical book bearing an author's name:
 5. Confirm the understanding through the teaching of Jesus.
 
 The name becomes an initial research key. The book itself supplies the evidence.
+
+### The Twelve: names as book-level keys
+
+The twelve Minor Prophets provide a particularly fruitful test of P003. Establish the name and its root, compare their biblical occurrences, examine how the book develops the meaning through its own progression, and distinguish direct wordplay from thematic association. Micah 7:18 and Malachi 3:1 furnish particularly explicit examples. A name may also be expressed through a contrast, as in Jonah's resistance to the mercy he himself received. The inward functional role and the teaching of Jesus remain the tests of the discovery.
+
+[Read the research on the Twelve Minor Prophets]({{ '/the-twelve/' | relative_url }}).
+
 
 ### **Research distinction**
 

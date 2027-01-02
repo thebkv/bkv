@@ -1,4 +1,5 @@
 ---
+updated: "2027-01-01"
 book: Jonah
 chapter: 1
 focus:
@@ -18,6 +19,18 @@ title: "The Prophet Runs"
 *The Word, the Contrary Way, and the Descent into the Sea*
 
 ---
+
+**MSFR:** The disciple may hear the word of God and know who has spoken while directing his life elsewhere. God brings that contradiction into the light and reduces the freedom by which the disciple has moved away, while preserving him for renewed hearing.
+
+The direction of the prophet named Dove (H3124) has become contrary to the direction of the word he received. Compare Ephraim’s flight as a dove without heart (Hosea 7:11, H3123). The LORD sends a storm and the pagan sailors come to fear Him; the prophet is carried into a place from which he cannot bring himself out. Jesus’ question in Luke 6:46 reaches the decisive hinge of this chapter, and His sign of Jonah illuminates the descent.
+
+## The Savior Test
+
+> And why call ye me, Lord, Lord, and do not the things which I say?
+>
+> Luke 6:46
+
+Jesus addresses the contradiction of acknowledging Him as Lord while departing from what He says. Jonah's first response to the command to arise makes that contradiction visible; the rest of the chapter brings it into the open.
 
 ## BKV Insight
 
@@ -88,7 +101,7 @@ The chapter begins exposing the distance between knowing the truth and living un
 ---
 
 
-## The Savior Test
+## Further Savior Test Connections
 
 Jesus gives us the key to understanding Jonah's descent into the sea:
 

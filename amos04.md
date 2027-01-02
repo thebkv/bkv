@@ -2,6 +2,11 @@
 book: "Amos"
 chapter: 4
 title: "Prepare to Meet Your God: Failure to Heed Warning"
+version: "2.0"
+updated: "2027-01-01"
+focus:
+  - "God gives repeated opportunities to recognize the direction of one’s life; the disciple who seeks restoration of former comforts without returning to the Father is brought to face Him directly."
+summary: "The wealthy oppress the poor while bringing sacrifices and advertising their offerings."
 permalink: /amos04/
 ---
 
@@ -9,48 +14,18 @@ permalink: /amos04/
 
 ## 04 — PREPARE TO MEET YOUR GOD: FAILURE TO HEED WARNING
 
-### Amos 4 — The Law of Correction by Frustration  
-### *The Spirit uses famine, drought, and defeat to awaken the unresponsive soul.*
+**MSFR:** God gives repeated opportunities to recognize the direction of one’s life; the disciple who seeks restoration of former comforts without returning to the Father is brought to face Him directly.
 
-> *“Yet have ye not returned unto me, saith the LORD.”*  
-> — **Amos 4:6 KJV**
+The wealthy oppress the poor while bringing sacrifices and advertising their offerings. God recounts hunger, selective withholding of rain, damaged crops, pestilence and overthrow. Five times He says that Israel has not returned unto Him.
 
----
+Even the remnant plucked like a firebrand from the burning has not returned. God tells Israel to prepare to meet Him, identifying Himself as the maker of mountains and wind and the one who declares man’s thought to him. The disciple can be spared amid repeated interruptions and still miss the invitation those interruptions afford: to bring his hidden purpose before the Father.
 
-## **BKV–NR — Narrative Reading**
+## The Savior Test
 
-Amos 4 reveals the repeated pattern of Divine intervention designed not to punish, but to redirect. The Lord lists five specific acts of correction sent to the soul, all concluding with the plaintive refrain: **"Yet have ye not returned unto me."**  
-This chapter establishes the **Law of Correction by Frustration**: the Spirit exhausts every avenue of gentle discipline before resorting to the final, necessary measures.
+> A certain man had a fig tree planted in his vineyard; and he came and sought fruit thereon, and found none. Then said he unto the dresser of his vineyard, Behold, these three years I come seeking fruit on this fig tree, and find none: cut it down; why cumbereth it the ground? And he answering said unto him, Lord, let it alone this year also, till I shall dig about it, and dung it: And if it bear fruit, well: and if not, then after that thou shalt cut it down.
+>
+> Luke 13:6–9
 
-### **I. The Cows of Bashan (vv 1–3)**
-The wealthy women of Samaria are called **"Cows of Bashan"**.  
-* **Cows:** Symbolize **slow, heavy, Earth-bound faculties**—emotions and instincts dulled by indulgence.  
-* **Bashan:** A rich grazing land symbolizing **outer prosperity** gained at the expense of inner justice.  
+Jesus’ parable of the fig tree gives the unfruitful tree a further opportunity to bear fruit before its removal.
 
-These self-satisfied instincts will be dragged away with "hooks"—symbols of sudden awakening—signifying the end of comfortable self-deception.
-
-### **II. The Five Steps of Discipline (vv 6–11)**
-The Lord details five escalating measures sent to Israel (Awakened Identity):
-
-1. **Famine / Cleanness of Teeth (v 6):** Lack of spiritual nourishment.  
-2. **Drought / Withholding of Rain (v 7):** Absence of inspiration (grace withheld).  
-3. **Blight / Pestilence (v 9):** Corruption of potential—the fruit spoils.  
-4. **Death / Sword (v 10):** Dissolution of cherished faculties.  
-5. **Overthrow / Firebrands (v 11):** Total internal upheaval; the shock that breaks illusion.
-
-Each instance is an attempt by Providence to break inertia, proving that even disaster is an instrument of grace.  
-Every deprivation is a disguised invitation to *return*.
-
-### **III. The Call to Encounter (vv 12–13)**
-“Prepare to meet thy God, O Israel.”  
-This is not threat but invitation—the moment when avoidance must end.  
-The Lord, architect of wind and revealer of thought, calls the soul to *conscious encounter*.  
-To meet God is to see that every correction originated in love.
-
----
-
-## **Core BKV Principle — Amos 4**
-
-> **The Law of Correction by Frustration reveals that spiritual discipline is a series of escalating encounters—famine, drought, pestilence, and upheaval—all motivated by the desire to elicit a conscious return. The goal of every hardship is the inevitable, necessary moment of inner encounter.** 🕊️
-
----
+[Read the original extended study]({{ '/amos04-extended/' | relative_url }}).

@@ -2,6 +2,11 @@
 book: "Amos"
 chapter: 5
 title: "Let Justice Roll Down Like Waters"
+version: "2.0"
+updated: "2027-01-01"
+focus:
+  - "The Father redirects the disciple’s search from familiar holy places and ceremonies to Himself, where righteous judgment can be restored in the actual relationships of the kingdom."
+summary: "Amos laments fallen Israel."
 permalink: /amos05/
 ---
 
@@ -9,46 +14,18 @@ permalink: /amos05/
 
 ## 05 — LET JUSTICE ROLL DOWN LIKE WATERS
 
-### Amos 5 — The Law of Lament and Liturgy  
-### *True worship is justice and mercy, not empty ceremony.*
+**MSFR:** The Father redirects the disciple’s search from familiar holy places and ceremonies to Himself, where righteous judgment can be restored in the actual relationships of the kingdom.
 
-> *“But let judgment run down as waters, and righteousness as a mighty stream.”*  
-> — **Amos 5:24 KJV**
+Amos laments fallen Israel. The LORD tells the people to seek Him and live, rather than seek Bethel, Gilgal or Beersheba. He calls them to seek good and establish judgment in the gate, where they have hated reproof, taken bribes and turned the poor aside.
 
----
+The day of the LORD is darkness for those expecting it to vindicate them while they perpetuate injustice. God refuses their feasts, offerings and songs and says, ‘Let judgment run down as waters, and righteousness as a mighty stream.’ The disciple can practice forms that recall God while refusing His judgment in his own decisions. He receives correction where he has kept the gate, deciding what will be heard and who will receive their due.
 
-## **BKV–NR — Narrative Reading**
+## The Savior Test
 
-Amos 5 is a **funeral lament** over the soul. The prophet sings of consciousness estranged from its Source, contrasting the lifelessness of ritual with the vitality of living truth.
+> Woe unto you, scribes and Pharisees, hypocrites! for ye pay tithe of mint and anise and cummin, and have omitted the weightier matters of the law, judgment, mercy, and faith: these ought ye to have done, and not to leave the other undone.
+>
+> Matthew 23:23
 
-### **I. The False Center (vv 4–7)**
-“Seek Me, and ye shall live.”  
-The soul must abandon its **false centers**—**Bethel (House of God)**, **Gilgal (Rolling Away)**, and **Beersheba (Well of the Oath)**.  
-Once living symbols of promise, they have become rituals without Presence.  
-The instruction is to seek the **Living Lord**, not the location of worship.
+Jesus rebukes those who observe tithing while omitting judgment, mercy and faith.
 
-### **II. The Cosmic Power of God (vv 8–9)**
-The Creator who calls forth waters and turns dawn to darkness is invoked to remind the soul:  
-the power it attempts to confine in ritual governs the stars themselves.  
-True worship aligns with this universal, dynamic order—*life in motion*.
-
-### **III. The Condemnation of Liturgy (vv 21–23)**
-The Spirit rejects feasts, offerings, and songs performed without inner truth.  
-The ceremonies are “noise” when justice is absent.  
-Worship without compassion is self-validation, not communion.
-
-**Worship Without Justice:** The soul sacrifices while trampling the poor—its meek inner impulses.  
-**Liturgy of the Ego:** Religious form disguising spiritual emptiness.
-
-### **IV. The River of Justice (v 24)**
-“But let **Judgment (Mishpat)** roll like waters, and **Righteousness (Tsedeq)** as a mighty stream.”  
-Judgment is the **Law of Order**; Righteousness is the **State of Alignment**.  
-These must flow naturally and ceaselessly—unconfined by ritual—becoming the living river of the soul.
-
----
-
-## **Core BKV Principle — Amos 5**
-
-> **The true liturgy of the soul is the ceaseless flow of inner justice (Mishpat) and right alignment (Tsedeq). The Spirit rejects all outward forms of worship that do not manifest as active compassion and moral integrity within consciousness.** 🕊️
-
----
+[Read the original extended study]({{ '/amos05-extended/' | relative_url }}).

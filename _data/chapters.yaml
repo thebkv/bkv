@@ -2408,55 +2408,58 @@ sections:
       summary: The Twelve Voices of Spiritual Realignment
       books:
       - title: Hosea
-        subtitle: 'The Book of Unfailing Love: Redeeming the Unfaithful Consciousness'
-        chapters:
-        - chapter: 1
-          bkv_title: The House of Three Names
-          url: /hosea01/
-        - chapter: 2
-          bkv_title: The Wilderness and the Wedding
-          url: /hosea02/
-        - chapter: 3
-          bkv_title: The Price of Redemption
-          url: /hosea03/
-        - chapter: 4
-          bkv_title: The Knowledge That Was Lost
-          url: /hosea04/
-        - chapter: 5
-          bkv_title: The Wound No King Could Heal
-          url: /hosea05/
-        - chapter: 6
-          bkv_title: Mercy Before Sacrifice
-          url: /hosea06/
-        - chapter: 7
-          bkv_title: The Heart That Would Not Return
-          url: /hosea07/
-        - chapter: 8
-          bkv_title: The God They Claimed to Know
-          url: /hosea08/
-        - chapter: 9
-          bkv_title: The Feast Before the Exile
-          url: /hosea09/
-        - chapter: 10
-          bkv_title: Break Up the Fallow Ground
-          url: /hosea10/
-        - chapter: 11
-          bkv_title: How Shall I Give Thee Up?
-          url: /hosea11/
-        - chapter: 12
-          bkv_title: The Man Who Wrestled with God
-          url: /hosea12/
-        - chapter: 13
-          bkv_title: The Ransom from the Grave
-          url: /hosea13/
-        - chapter: 14
-          bkv_title: The Fruit of Returning
-          url: /hosea14/
-      - title: Joel
-        subtitle: 'The Book of Awakening: The Day of the Lord and the Outpouring Spirit'
+        subtitle: "Deliverer: God Redeems the Unfaithful and Restores Their Relationship with Him"
         chapters:
         - chapter: 0
-          bkv_title: The Day of the Lord
+          bkv_title: "There Is No Saviour Beside Me"
+          url: /hosea00/
+        - chapter: 1
+          bkv_title: "The House of Three Names"
+          url: /hosea01/
+        - chapter: 2
+          bkv_title: "The Wilderness and the Wedding"
+          url: /hosea02/
+        - chapter: 3
+          bkv_title: "The Price of Redemption"
+          url: /hosea03/
+        - chapter: 4
+          bkv_title: "The Knowledge That Was Lost"
+          url: /hosea04/
+        - chapter: 5
+          bkv_title: "The Wound No King Could Heal"
+          url: /hosea05/
+        - chapter: 6
+          bkv_title: "Mercy Before Sacrifice"
+          url: /hosea06/
+        - chapter: 7
+          bkv_title: "The Heart That Would Not Return"
+          url: /hosea07/
+        - chapter: 8
+          bkv_title: "The God They Claimed to Know"
+          url: /hosea08/
+        - chapter: 9
+          bkv_title: "The Feast Before the Exile"
+          url: /hosea09/
+        - chapter: 10
+          bkv_title: "Break Up the Fallow Ground"
+          url: /hosea10/
+        - chapter: 11
+          bkv_title: "How Shall I Give Thee Up?"
+          url: /hosea11/
+        - chapter: 12
+          bkv_title: "The Man Who Wrestled with God"
+          url: /hosea12/
+        - chapter: 13
+          bkv_title: "The Ransom from the Grave"
+          url: /hosea13/
+        - chapter: 14
+          bkv_title: "The Fruit of Returning"
+          url: /hosea14/
+      - title: Joel
+        subtitle: "The LORD Is God: Recognizing the Source of Life and Receiving His Spirit"
+        chapters:
+        - chapter: 0
+          bkv_title: "The LORD Is God"
           url: /joel00/
         - chapter: 1
           bkv_title: "The Harvest Is Gone"
@@ -2468,8 +2471,7 @@ sections:
           bkv_title: "The Valley of Decision"
           url: /joel03/
       - title: Amos
-        subtitle: 'The Book of Justice: Righteousness Flowing Like an Ever-Living
-          Stream'
+        subtitle: "Burden-Bearer: God Restores Judgment and Righteousness in His Kingdom"
         chapters:
         - chapter: 0
           bkv_title: "Let Judgment Run Down as Waters"
@@ -2478,94 +2480,115 @@ sections:
           bkv_title: "The Roar from Zion"
           url: /amos01/
         - chapter: 2
-          bkv_title: The Transgressions of Judah and Israel Laid Bare
+          bkv_title: "The Transgressions of Judah and Israel Laid Bare"
           url: /amos02/
         - chapter: 3
-          bkv_title: Can Two Walk Together Unless They Are Agreed?
+          bkv_title: "Can Two Walk Together Unless They Are Agreed?"
           url: /amos03/
         - chapter: 4
-          bkv_title: 'Prepare to Meet Your God: Failure to Heed Warning'
+          bkv_title: "Prepare to Meet Your God: Failure to Heed Warning"
           url: /amos04/
         - chapter: 5
-          bkv_title: Let Justice Roll Down Like Waters
+          bkv_title: "Let Justice Roll Down Like Waters"
           url: /amos05/
         - chapter: 6
-          bkv_title: Woe to Those Who Are at Ease in Zion
+          bkv_title: "Woe to Those Who Are at Ease in Zion"
           url: /amos06/
         - chapter: 7
-          bkv_title: Visions of Plumb Lines and Prophetic Confrontation
+          bkv_title: "Visions of Plumb Lines and Prophetic Confrontation"
           url: /amos07/
         - chapter: 8
-          bkv_title: The Basket of Summer Fruit and Famine of the Word
+          bkv_title: "The Basket of Summer Fruit and Famine of the Word"
           url: /amos08/
         - chapter: 9
-          bkv_title: The Unavoidable Judgment and the Fallen Tabernacle Raised
+          bkv_title: "The Unavoidable Judgment and the Fallen Tabernacle Raised"
           url: /amos09/
       - title: Obadiah
-        subtitle: 'The Book of Vindication: Overcoming the Pride of Edom'
-        chapters:
-        - chapter: 1
-          bkv_title: The Pride of the Rock-Dwellers Brought Low and Mount Zion Possessed
-          url: /obadiah01/
-      - title: Jonah
-        subtitle: 'The Book of Mission: The Resisting Prophet and the Mercy of God'
+        subtitle: "Servant of the LORD: The Overthrow of Pride and the Return of the Kingdom to God"
         chapters:
         - chapter: 0
-          bkv_title: The Unfinished Prophet
+          bkv_title: "The Kingdom Shall Be the LORD’s"
+          url: /obadiah00/
+        - chapter: 1
+          bkv_title: "The Pride of the Rock-Dwellers Brought Low and Mount Zion Possessed"
+          url: /obadiah01/
+      - title: Jonah
+        subtitle: "Dove: The Disciple Learns the Mercy of the Father"
+        chapters:
+        - chapter: 0
+          bkv_title: "The Unfinished Prophet"
           url: /jonah00/
         - chapter: 1
-          bkv_title: The Prophet Runs
+          bkv_title: "The Prophet Runs"
           url: /jonah01/
         - chapter: 2
-          bkv_title: The Prayer from the Belly of Sheol
+          bkv_title: "The Prayer from the Belly of Sheol"
           url: /jonah02/
         - chapter: 3
-          bkv_title: The Second Call and Nineveh’s Repentance
+          bkv_title: "The Second Call and Nineveh’s Repentance"
           url: /jonah03/
         - chapter: 4
-          bkv_title: The Prophet Under the Plant
+          bkv_title: "The Prophet Under the Plant"
           url: /jonah04/
       - title: Micah
-        subtitle: 'Who is like unto Jehovah?'
+        subtitle: "Who Is Like the LORD? Discovering His Judgment, Forgiveness and Mercy"
         chapters:
+        - chapter: 0
+          bkv_title: "Who Is a God Like Unto Thee?"
+          url: /micah00/
         - chapter: 1
-          bkv_title: 'The Lord Comes Forth: Lament for Samaria and Judah'
+          bkv_title: "The Lord Comes Forth"
+          url: /micah01/
         - chapter: 2
-          bkv_title: Woe to Scheme-Makers; The Breaker Goes Up Before Them
+          bkv_title: "The Breaker Goes Up Before Them"
+          url: /micah02/
         - chapter: 3
-          bkv_title: Oppressive Leaders Rebuked and Prophetic Integrity Affirmed
+          bkv_title: "Is Not the LORD Among Us?"
+          url: /micah03/
         - chapter: 4
-          bkv_title: Swords Beat into Plowshares in the Latter Days
+          bkv_title: "Swords Beat into Plowshares"
+          url: /micah04/
         - chapter: 5
-          bkv_title: Out of Bethlehem Comes the Ancient Ruler
+          bkv_title: "Out of Bethlehem Comes the Ancient Ruler"
+          url: /micah05/
         - chapter: 6
-          bkv_title: Do Justly, Love Mercy, and Walk Humbly
+          bkv_title: "Do Justly, Love Mercy, and Walk Humbly"
+          url: /micah06/
         - chapter: 7
-          bkv_title: Looking to the Lord Who Pardons Iniquity and Casts Sins Away
+          bkv_title: "Who Is a God Like Unto Thee?"
+          url: /micah07/
       - title: Nahum
-        subtitle: 'The Book of Execution: The Fall of the Violent City'
+        subtitle: "Consolation: God Ends the Rule of the Oppressor"
         chapters:
         - chapter: 0
           bkv_title: "The Fall of Nineveh"
           url: /nahum00/
         - chapter: 1
-          bkv_title: The Fall of the Stronghold  
+          bkv_title: "The Fall of the Stronghold"
           url: /nahum01/
         - chapter: 2
-          bkv_title: The Shielded Mighty Men and Nineveh Shattered
+          bkv_title: "The Lion’s Den Emptied"
+          url: /nahum02/
         - chapter: 3
-          bkv_title: 'Woe to the Bloody City: Unclean Power Undone'
+          bkv_title: "No Healing of Thy Bruise"
+          url: /nahum03/
       - title: Habakkuk
-        subtitle: 'The Book of Faith: The Just Shall Live by His Faith'
+        subtitle: "Embrace: Living by Faith and Rejoicing in God"
         chapters:
+        - chapter: 0
+          bkv_title: "The Just Shall Live by His Faith"
+          url: /habakkuk00/
         - chapter: 1
-          bkv_title: The Prophet Questions Injustice and the Chaldean Scourge
+          bkv_title: "How Long Shall I Cry?"
+          url: /habakkuk01/
         - chapter: 2
-          bkv_title: 'Standing Watch on the Rampart: The Just Shall Live by Faith'
+          bkv_title: "The Just Shall Live by His Faith"
+          url: /habakkuk02/
         - chapter: 3
-          bkv_title: 'The Prayer of Shigionoth: Rejoicing in God in Every Circumstance'
+          bkv_title: "Yet I Will Rejoice in the LORD"
+          url: /habakkuk03/
       - title: Zephaniah
-        subtitle: 'The LORD Hides and Restores the Remnant'
+        subtitle: "The LORD Has Hidden: He Preserves and Restores the Remnant"
         chapters:
         - chapter: 0
           bkv_title: "Hidden in the Day of the LORD"
@@ -2580,50 +2603,67 @@ sections:
           bkv_title: "The LORD in the Midst of Thee"
           url: /zephaniah03/
       - title: Haggai
-        subtitle: 'The Book of Priorities: Rebuilding the House of Presence'
+        subtitle: "Festive: Restoring the House of God's Presence"
         chapters:
         - chapter: 0
           bkv_title: "Consider Your Ways"
           url: /haggai00/
         - chapter: 1
-          bkv_title: 'Consider Your Ways: Build the House First'
+          bkv_title: "Consider Your Ways: Build the House First"
           url: /haggai01/
         - chapter: 2
-          bkv_title: The Desire of All Nations Comes and the Latter Glory Greater
+          bkv_title: "The Desire of All Nations Comes and the Latter Glory Greater"
           url: /haggai02/
       - title: Zechariah
-        subtitle: 'The Book of Visionary Restoration: The Branch and the Pierced One'
+        subtitle: "The LORD Has Remembered: Gathering the Kingdom and Preparing It for Its King"
         chapters:
+        - chapter: 0
+          bkv_title: "The LORD Has Remembered"
+          url: /zechariah00/
         - chapter: 1
-          bkv_title: 'Visions of Horsemen and Horns: Comfort for Zion'
+          bkv_title: "Return Unto Me"
+          url: /zechariah01/
         - chapter: 2
-          bkv_title: The Measuring Line and the Wall of Fire Around Her
+          bkv_title: "A Wall of Fire Round About Her"
+          url: /zechariah02/
         - chapter: 3
-          bkv_title: Filthy Garments Removed from the High Priest
+          bkv_title: "The Filthy Garments Removed"
+          url: /zechariah03/
         - chapter: 4
-          bkv_title: Not by Might, nor by Power, but by My Spirit
+          bkv_title: "Not by Might, nor by Power, but by My Spirit"
+          url: /zechariah04/
         - chapter: 5
-          bkv_title: The Flying Scroll and Wickedness Removed in a Basket
+          bkv_title: "Wickedness Removed from the Land"
+          url: /zechariah05/
         - chapter: 6
-          bkv_title: The Four Chariots and the Crowning of the Branch
+          bkv_title: "The Branch Shall Build the Temple"
+          url: /zechariah06/
         - chapter: 7
-          bkv_title: True Fasting Requires Justice and Mercy
+          bkv_title: "Did Ye at All Fast Unto Me?"
+          url: /zechariah07/
         - chapter: 8
-          bkv_title: 'Jealous for Zion: City of Truth Restored'
+          bkv_title: "The City of Truth"
+          url: /zechariah08/
         - chapter: 9
-          bkv_title: The Humble King Riding on a Colt
+          bkv_title: "Behold, Thy King Cometh"
+          url: /zechariah09/
         - chapter: 10
-          bkv_title: 'Rain in the Time of the Latter Rain: The Flock Gathered'
+          bkv_title: "They Shall Remember Me in Far Countries"
+          url: /zechariah10/
         - chapter: 11
-          bkv_title: The Broken Staves and Thirty Pieces of Silver
+          bkv_title: "Beauty and Bands"
+          url: /zechariah11/
         - chapter: 12
-          bkv_title: Looking on Him Whom They Have Pierced
+          bkv_title: "They Shall Look Upon Me Whom They Have Pierced"
+          url: /zechariah12/
         - chapter: 13
-          bkv_title: The Fountain Opened and the Shepherd Smitten
+          bkv_title: "A Fountain Opened for Sin and Uncleanness"
+          url: /zechariah13/
         - chapter: 14
-          bkv_title: 'The Feet Stand on Mount Olivet: Holy Unto the Lord'
+          bkv_title: "Holiness Unto the LORD"
+          url: /zechariah14/
       - title: Malachi
-        subtitle: 'My Messenger: Return unto Me'
+        subtitle: "My Messenger: Return unto Me and Prepare for His Coming"
         chapters:
         - chapter: 0
           bkv_title: "My Messenger"

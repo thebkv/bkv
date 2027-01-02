@@ -3,7 +3,7 @@ book: "Malachi"
 chapter: 0
 title: "My Messenger"
 version: "1.0"
-updated: "2026-12-30"
+updated: "2027-01-01"
 focus:
   - "The Father's love and the disciple's response"
   - "The inheritance and the return to God"
@@ -42,6 +42,13 @@ In Malachi we see the responsibility of one who is sent:
 The priest once turned many away from iniquity. The priests have now caused many to stumble at the law. In chapter 3 the LORD promises to send a messenger and come Himself to restore the service of the temple. Jesus explicitly identifies John the Baptist as the messenger who prepares the way (Matthew 11:10). We can distinguish the ministry that awakens and prepares the disciple from the cleansing and life he receives from the Lord.
 
 Charles Fillmore associates Malachi with the voice of conscience that calls attention to man's shortcomings. This is a useful supplementary association, provided we remember that a messenger in Scripture receives his commission from God and can direct the man beyond his own established understanding.
+
+## The Name and the Twelve
+
+The promise in Malachi 3:16 of a book of remembrance (*zikkaron*, H2146, from H2142) follows Zechariah, whose name bears the same root. Zechariah 10:9 says the scattered people will remember the LORD in far countries and turn again. The LORD’s remembrance and the people's responding remembrance lead into the preparation of His house for His coming. Read this alongside Haggai’s rebuilding and Zephaniah’s preservation of the humble remnant.
+
+[Read the research on the names and progression of the Twelve]({{ '/the-twelve/' | relative_url }}).
+
 
 ## The Progression
 

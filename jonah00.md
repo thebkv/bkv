@@ -1,4 +1,5 @@
 ---
+updated: "2027-01-01"
 book: Jonah
 chapter: 0
 focus:
@@ -19,6 +20,27 @@ title: "The Unfinished Prophet"
 *Call, Descent, Return, and the Deeper Work Still Remaining*
 
 ---
+
+**MSFR:** God redirects the disciple who has heard His word but resisted its commission, delivers him when he can no longer deliver himself, and brings him to the deeper correction of whether his judgment accords with the Father's mercy.
+
+## The Name in the Book’s Progression
+
+Jonah (*Yonah*, H3124, יוֹנָה, 𐤉𐤅𐤍𐤄) is the same word as *yonah* (H3123), dove. The dove is associated with the Spirit descending upon Jesus in Matthew 3:16. The prophet named Dove now gives us a picture of a man who hears God's word and resists its direction; the irony becomes sharper when he later objects to the mercy he himself has received.
+
+Hosea 7:11 calls Ephraim a ‘silly dove without heart’ calling to Egypt and going to Assyria; Hosea 11:11 promises the people will come trembling ‘as a dove out of the land of Assyria’ when the LORD gathers them. The two passages explicitly use the same noun as Jonah’s name. The direction of the dove and the disposition of its heart matter. Jonah’s first descent and second call change his direction; the final question concerns his heart. The already existing study below establishes that progression in detail.
+
+Compare Jonah 2:3 and Micah 7:19: the same words for casting (H7993), depths (H4688) and sea (H3220) describe first the man cast into the depths, then the people's sins cast into the depths by God. Next, the mercy Jonah resists (4:2) is the mercy Micah celebrates (7:18), while Nahum 1:3 takes up the LORD's covenant declaration of Exodus 34:6–7 to show judgment ending Nineveh's oppression. These are textual relationships rather than an assumption that every bird or every city must have the same function in every passage.
+
+## The Savior Test
+
+> For as Jonas was three days and three nights in the whale’s belly; so shall the Son of man be three days and three nights in the heart of the earth. The men of Nineveh shall rise in judgment with this generation, and shall condemn it: because they repented at the preaching of Jonas; and, behold, a greater than Jonas is here.
+>
+> Matthew 12:40–41
+
+Jesus directly connects Jonah’s descent to His own burial and the repentance of Nineveh to the response required of those who hear Him. The whole book carries the disciple beyond his restoration to the disposition of the Father he has encountered. Compare Jesus’ instruction in Luke 6:36 to be merciful as the Father is merciful.
+
+[Read the research on the names and progression of the Twelve]({{ '/the-twelve/' | relative_url }}).
+
 
 ## BKV Insight
 

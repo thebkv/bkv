@@ -1,4 +1,5 @@
 ---
+updated: "2027-01-01"
 book: Jonah
 chapter: 4
 focus:
@@ -18,6 +19,18 @@ title: "The Prophet Under the Plant"
 *Anger, Exposure, and the Mercy Jonah Does Not Want*
 
 ---
+
+**MSFR:** The Father exposes the disciple’s selective application of the mercy he himself received, and invites him to see the people and creatures of the kingdom with God's own compassion.
+
+Jonah is exceedingly glad over a gourd because it gives him shade and grieved to lose it, yet he is angry because God spared Nineveh. God places before him the contrast between the pity he feels for the creature that ministered to his comfort and the compassion of the Father for a city full of life. The prophet named Dove has obeyed the outward commission; his response to mercy reveals how much of his old judgment remains.
+
+## The Savior Test
+
+> Be ye therefore merciful, as your Father also is merciful.
+>
+> Luke 6:36
+
+Jesus directs the disciple to receive the Father's mercy as the measure of his own disposition. God's final question to Jonah remains open to the reader.
 
 ## BKV Insight
 

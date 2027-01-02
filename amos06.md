@@ -2,6 +2,11 @@
 book: "Amos"
 chapter: 6
 title: "Woe to Those Who Are at Ease in Zion"
+version: "2.0"
+updated: "2027-01-01"
+focus:
+  - "God exposes the self-assurance of the part of the disciple that enjoys the benefits of the inheritance while remaining indifferent to the affliction of another part."
+summary: "Those at ease in Zion and trusting Samaria lie on beds of ivory, eat, drink and make music like David, but are not grieved for Joseph’s affliction."
 permalink: /amos06/
 ---
 
@@ -9,54 +14,18 @@ permalink: /amos06/
 
 ## 06 — WOE TO THOSE WHO ARE AT EASE IN ZION
 
-### Amos 6 — The Law of Self-Deception  
-### *The fatal delusion of security and the consequences of spiritual complacency.*
+**MSFR:** God exposes the self-assurance of the part of the disciple that enjoys the benefits of the inheritance while remaining indifferent to the affliction of another part.
 
-> *“Woe to them that are at ease in Zion, and trust in the mountain of Samaria.”*  
-> — **Amos 6:1 KJV**
+Those at ease in Zion and trusting Samaria lie on beds of ivory, eat, drink and make music like David, but are not grieved for Joseph’s affliction. They put the day of trouble far away while bringing the seat of violence near.
 
----
+They will be the first taken captive; the great and little houses will be broken. The LORD challenges their claim to have taken horns by their own strength. As in Numbers 36, the distinct parts of Israel belong to one kingdom. The disciple may have cultivated a comfortable part of his life while neglecting the needs of the rest; he has mistaken his own privileged place for the health of the whole.
 
-## **BKV–NR — Narrative Reading**
+## The Savior Test
 
-Amos 6 exposes the soul’s **illusion of safety**—the belief that past revelation ensures present security.  
-This is the **Law of Self-Deception**: mistaking comfort for confirmation.
+> But God said unto him, Thou fool, this night thy soul shall be required of thee: then whose shall those things be, which thou hast provided? So is he that layeth up treasure for himself, and is not rich toward God.
+>
+> Luke 12:20–21
 
-### **I. Ease in Zion (vv 1–7)**
-**Zion** symbolizes inner sanctuary and authority.  
-To be “at ease in Zion” is to rest on memory rather than present obedience.  
-The self congratulates its past victories while ignoring its **“breach of Joseph”**—the fracture of integrity.  
+Jesus’ rich fool stores abundance for himself and fails to be rich toward God.
 
-The indulgent faculties—those reclining on ivory beds, drinking from bowls, playing idle songs—will be the **first to go into captivity**.  
-What once felt like safety becomes bondage.
-
-### **II. The Oath and the Turning of Justice (vv 8–14)**
-God swears by the **Excellency of Jacob**—the divine ideal of Overcoming itself—that arrogance will be corrected.  
-
-Two piercing questions follow:  
-1. *Can horses run upon the rock?* — Can human effort move on the firm law of Spirit?  
-2. *Will one plough there with oxen?* — Can natural means produce spiritual fruit?  
-Both imply futility. The soul has turned **Judgment into gall** (bitterness) and **Righteousness into hemlock** (poison).  
-Truth has become distasteful; virtue, inconvenient.  
-
-The result is inevitable: a new captivity that restores right proportion.
-
----
-
-## **Core BKV Principle — Amos 6**
-
-> **The Law of Self-Deception is the fatal spiritual error where the soul relies on past achievement (ease in Zion) while neglecting present integrity (the breach of Joseph). This complacency in the face of decay leads directly to inversion of values, where judgment becomes bitter and righteousness becomes poison.** 🕊️
-
----
-
-## **Structural Arc of Amos (Ch. 1–9)**
-
-| **Section** | **Chapters** | **Dominant Law** | **Inner Process** |
-| :--- | :--- | :--- | :--- |
-| **The Roar** | 1–3 | Law of Justice → Law of Agreement | Awakening of conscience |
-| **The Bridge** | 4–6 | Law of Frustration → Law of Lament → Law of Self-Deception | From external correction to internal recognition |
-| **The Visions** | 7–9 | Law of Measure → Law of Ripeness → Law of Restoration | From measured judgment to perfected harmony |
-
-
-
----
+[Read the original extended study]({{ '/amos06-extended/' | relative_url }}).

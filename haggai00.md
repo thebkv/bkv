@@ -2,6 +2,11 @@
 book: "Haggai"
 chapter: 0
 title: "Consider Your Ways"
+version: "2.0"
+updated: "2027-01-01"
+focus:
+  - "God redirects the returned disciple’s labour toward restoring the place of His presence, stirs the faculties entrusted with its service and promises a glory and blessing that originate in Him."
+summary: "The people have come out of Babylon but have given their attention to their own ceiled houses."
 permalink: /haggai00/
 ---
 
@@ -9,56 +14,44 @@ permalink: /haggai00/
 
 ## 00 — CONSIDER YOUR WAYS
 
-### Haggai 00 — The Metaphysical Prologue
-## *The Restoration of the Inner Sanctuary*
+**MSFR:** God redirects the returned disciple’s labour toward restoring the place of His presence, stirs the faculties entrusted with its service and promises a glory and blessing that originate in Him.
 
----
+## The Name
 
-> _“Now therefore thus saith the LORD of hosts; **Consider your ways**.”_ — **Haggai 1:5 KJV**
+Haggai (H2292, חַגַּי, 𐤇𐤂𐤉) derives from *chag* (H2282), feast or festival; Strong’s renders the name festive. Haggai 2:1 gives the precise date of the seventh month, twenty-first day. According to Leviticus 23:34–36 this is the seventh day of the Feast of Tabernacles, the day before the solemn eighth-day assembly. The prophet named Festive delivers the promise of the greater glory of the LORD’s house on that feast. Nahum 1:15 uses the root *chag* when inviting Judah to keep her feasts after the yoke is broken. Zechariah 14:16–21 takes the same feast up at the culmination of the restoration.
 
-The Book of **Haggai** is a short, urgent, and focused prophecy concerning the immediate necessity of **Spiritual Re-Prioritization**. It speaks to the soul at the very moment when complacency meets divine summons. The urgency is timeless: every consciousness must one day confront the question, **“Is it time?”**—and discover that the answer is always *now*.
+## The Progression
 
-The central theme is the restoration of the **Inner Sanctuary (Temple)**—the sacred center of awareness where motive, will, and divine intention meet. It is the heart of personal transformation: the space within where the **Presence** dwells and from which all true order proceeds.
+The people have come out of Babylon but have given their attention to their own ceiled houses. The LORD tells them to consider their ways, because the fruit of their work is failing to satisfy them. They begin to build when God stirs the spirits of Zerubbabel, Joshua and the remnant. His message is ‘I am with you.’ The disciple can listen to the invitation to make room for God after the recovery from captivity, rather than return to his former quest for satisfaction.
 
----
+God speaks of the latter house on the feast and of His Spirit remaining with the people. The questions put to the priests distinguish holy contact from the transmission of uncleanness. God promises blessing on the appointed day before the trees yield fruit, and makes Zerubbabel His signet. The point of the restored dwelling is the glory and fellowship of the One who inhabits it. It offers no guarantee that a disciple will receive material abundance in exchange for religious activity. Jesus at the Feast of Tabernacles identifies the water He offers with the Spirit received by those who believe (John 7:37–39).
 
-## Core BKV Premise — Misplaced Effort
+| Chapter | Minimum sufficient functional role |
+| --- | --- |
+| [01 · Consider Your Ways: Build the House First]({{ '/haggai01/' | relative_url }}) | The Father directs the disciple’s labour away from maintaining his private dwelling at the expense of God’s house and stirs the willing parts of his kingdom to restore the place of fellowship. |
+| [02 · The Desire of All Nations Comes and the Latter Glory Greater]({{ '/haggai02/' | relative_url }}) | God assures the disciple that His presence gives the restored house its glory, teaches him to receive cleansing rather than presume on sacred contact, and establishes a renewed authority within the kingdom. |
 
-The prophecy challenges the **Law of Misplaced Effort**: effort invested solely in the material and egoic self drains vitality and produces **leaking substance** and **inner barrenness** (the “bag with holes” and the “drought”).
-The soul’s productivity depends entirely on the condition of its **Inner Sanctuary**.
+## The Savior Test
 
-The command **“Consider your ways”** (Hag 1:5, 7) is a direct imperative for **immediate self-examination**—a call to trace every outward result back to its inward cause.
+> But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.
+>
+> Matthew 6:33
 
----
+Jesus directs the disciple to seek first the kingdom of God and His righteousness. The Father supplies what His children need.
 
-### **The Three-Part Internal Dynamic**
+## Principal Glosses
 
-1.  **Rebuke and Revelation (Chapter 1)** – **Spiritual Insight (Haggai)** confronts the **Governing Will (Zerubbabel)** and the **Priestly Conscience (Joshua)**, exposing the stagnation created by **Misplaced Effort**. This phase ends as the faculties awaken and the spirit stirs.
-2.  **Promise and Purification (2:1-9)** – The soul receives encouragement to transcend the fear of humble beginnings with the assurance of **Greater Glory**. The coming **Shaking** represents the purification of thought before illumination.
-3.  **Authentication and Sovereignty (2:10-23)** – The **Law of Transmission** is revealed: holiness is maintained from within. The **Governing Will** is sealed as the divine **Signet**, an instrument of **Authentic Authority** in the **Manifested Domain**.
+The following are contextual functional readings with their scriptural evidence, not automatic word substitutions. Where an individual meaning is uncertain, the narrative relationship governs the reading.
 
----
+| Name or expression | Biblical evidence | Working inward function |
+| --- | --- | --- |
+| Haggai | H2292; H2282; Leviticus 23:34–36; 2:1 | The festive occasion of God restoring fellowship in His house. |
+| Zerubbabel | H2216; 1:1, 14; 2:23 | The commissioned governor who receives God's stirring and signet; his name is associated with Babylon. |
+| Joshua son of Josedech | H3091; H3087; 1:1, 14; Zechariah 3:1–7 | The priestly office restored to service through divine cleansing and direction. |
+| House of the LORD | 1:4, 8; 2:7–9 | The place of God’s presence in the kingdom. |
+| Bag with holes | 1:6 | The accumulation that sustains no lasting satisfaction while the Father's house is neglected. |
+| Signet (chotham) | H2368; 2:23; Jeremiah 22:24 | God’s delegated authority and choice, rather than self-appointed government. |
 
-## **The Central Contrast — Where Fulfillment Resides**
+[Read the research on the names and progression of the Twelve]({{ '/the-twelve/' | relative_url }}).
 
-| BKV Principle | Symbolic Term | Psychological Condition | Resulting State |
-| :--- | :--- | :--- | :--- |
-| **Inner Alignment** | **Temple / House** | **Center of Consciousness / Inner Sanctuary** | **Greater Glory** and **Peace** |
-| **Self-Interest** | **Paneled Houses** | **Egoic Comfort / Material Preoccupation** | **Leaking Substance** and **Inner Barrenness (Drought)** |
-
----
-
-## **The Principle of Divine Activation**
-
-The Source intervenes twice:
-
-1.  **Withholding Energy (1:9)** – The Source withdraws **animating power** (“I blew upon it”) so that egoic projects collapse and self-evaluation begins.
-2.  **Stirring the Spirit (1:14)** – When the **Will** commits to obedience, the Source **activates** the inner faculties. Human initiative meets divine impulse, and true motion begins.
-
-Thus, **Action** initiates, but **Spirit** empowers.
-
----
-
-## **Core BKV Principle of Haggai**
-
-> **The soul must immediately cease Misplaced Effort and rebuild the Inner Sanctuary. Fulfillment and Glory arise only when the Governing Will and Priestly Conscience unite to restore the Center of Consciousness.**
+[Read the original extended study]({{ '/haggai00-extended/' | relative_url }}).
