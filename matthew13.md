@@ -1,141 +1,69 @@
 ---
 book: "Matthew"
 chapter: 13
-title: "The Parables of the Kingdom and the Hidden Treasure"
+title: "The Mysteries of the Kingdom"
+version: "2.0"
+updated: "2027-01-02"
+focus:
+  - "The disciple receives the word of the kingdom in his heart, where it can grow and bear fruit."
+  - "God gives him understanding of its value."
+  - "He learns to leave the final separation to God's appointed judgment."
+summary: "Jesus teaches the parables of the sower, tares, mustard seed, leaven, treasure, pearl and net, explains several to his disciples, and encounters unbelief in his own country."
 permalink: /matthew13/
 ---
 
 # MATTHEW 13
 
-## 13 — THE PARABLES OF THE KINGDOM AND THE HIDDEN TREASURE
+## 13 — THE MYSTERIES OF THE KINGDOM
 
-### Matthew 13 — BKV-NR (Tuned)
+**MSFR:** The disciple receives the word of the kingdom in his heart, where it can grow and bear fruit. God gives him understanding of its value. He learns to leave the final separation to God's appointed judgment.
 
-1 That same day Jesus went out of the **inner world** and sat by the **sea — the turmoil of unresolved personality**.  
+**Natural reading:** Jesus teaches the parables of the sower, tares, mustard seed, leaven, treasure, pearl and net, explains several to his disciples, and encounters unbelief in his own country.
 
-2 Great crowds gathered to him, so that he got into a boat and sat down, and the whole crowd stood on the shore.  
+## 13:1–9, 18–23 | The sower and four receptions
 
-3 And he told them many things in parables, saying:  
-“A **sower** went out to sow.  
+Jesus goes out of the house, teaches the multitude from a ship and describes four places to which seed falls. He later explains the meaning to his disciples. The wayside hearer fails to understand the word and the wicked one catches it away; the stony ground receives with joy but has no root and is offended in tribulation; the thorny ground is choked by worldly care and deceitfulness of riches; good ground hears, understands and bears fruit in differing amounts. The disciple can recognize these as experiences within his own heart. One teaching may penetrate and bear fruit while another remains vulnerable to familiar interests. Jesus gives the key himself. The four soils need not be assigned to four permanent classes of people.
 
-4 And as he sowed, some **seed — the word of God’s life —** fell on the **hard ground of the heart**, and the **distracting thoughts** came and snatched it away.  
+## 13:10–17, 34–35 | Why parables?
 
-5 Some fell on **shallow ground**, where the soil was thin. It sprang up quickly, but had no root.  
+The disciples ask why Jesus speaks in parables. He says that it is given to them to know the mysteries of the kingdom and cites Isaiah 6:9–10 concerning hearing without understanding and closed eyes. He blesses the eyes and ears of his disciples. Matthew also cites Psalm 78:2 on speaking in parables. The disciple can hear the same words as others and gradually receive understanding from God. Jesus' explanation establishes why the condition of the hearer matters as much as the outward wording. In BKV study this warns us against treating a symbolic dictionary as a substitute for receiving and understanding the teachings of Christ.
 
-6 When the **sun of testing** rose, it was scorched; and because it had no depth, it withered away.  
+## 13:24–30, 36–43 | Wheat and tares
 
-7 Some fell among **thorns — the cares and riches of this world** — and the thorns grew up and choked it.  
+An enemy sows tares while men sleep. The servants ask to gather them, but the householder tells them to let both grow, lest they uproot wheat, until harvest. Jesus explicitly identifies the sower as the Son of man, field as the world, good seed as children of the kingdom, tares as children of the wicked one, enemy as devil, harvest as end of the world and reapers as angels. Inwardly the disciple can recognize mixed influences growing among the aspects of his life; he can learn not to presume that his present judgment is able to make the final separation. God reveals what belongs to His kingdom in His appointed course. Jesus' identification of seed in this parable differs from the sower; preserve it.
 
-8 But some fell on **good soil — a heart open to God —** and it bore fruit, a hundredfold, sixty, and thirty.  
+## 13:31–33 | Mustard seed and leaven
 
-9 He who has ears, let him hear.”  
+The grain of mustard seed grows from a small seed into a great herb, and leaven which a woman hides in three measures of meal leavens the whole. The disciple may receive something of the kingdom whose eventual effect is far greater than he can see at its beginning. The leaven here illustrates the kingdom's influence throughout the meal. In 16:12 Jesus uses leaven for false doctrine; the thing's function in each passage, not a single positive or negative gloss, determines our use. The three measures are specified; the text gives no exact trifold inward code.
 
-10 The disciples came and said, “Why do you speak to them in parables?”  
+## 13:44–46 | Treasure and the pearl
 
-11 He answered, “To you it has been given to know the mysteries of the **Inner Kingdom**, but to them it has not been given.  
+A man finds hidden treasure, sells all and buys the field with joy. A merchant seeking goodly pearls finds one of great price and sells all to buy it. One finds what is hidden and the other recognizes the incomparable object of his search. In both cases the discovery changes the value of everything the man previously owned. The disciple begins to value the kingdom this way when he experiences what God has given him rather than agreeing with its value merely in theory.
 
-12 For to the one who has, more will be given and he will have abundance; but from the one who has not, even what he has will be taken away.  
+## 13:47–53 | The net and the instructed scribe
 
-13 This is why I speak to them in parables:  
-Seeing, they do not see; hearing, they do not hear, nor understand.  
+A net gathers every kind and is drawn to shore; the good are gathered and the bad cast away. Jesus again associates final separation with angels. He asks the disciples whether they have understood all these things, then likens the instructed scribe to a householder who brings out new and old treasures. The disciple's earlier scriptural knowledge can become useful as he receives understanding from Jesus. Compare the way Jesus expounds Moses and the prophets in Luke 24:27.
 
-14 And in them is fulfilled the prophecy of **Yahweh is Salvation**:  
-‘You will hear and not understand,  
-you will see and not perceive.  
+## 13:54–58 | Familiarity and unbelief
 
-15 For this people’s heart has grown dull,  
-their ears are heavy,  
-their eyes they have closed;  
-lest they should see with their eyes,  
-hear with their ears,  
-understand with their heart,  
-and turn, and I would heal them.’  
+In his own country the people know Jesus' family and occupation through his father, marvel at his wisdom and works, and are offended in him. He does not many mighty works there because of unbelief. The disciple can know the familiar outward facts about something and thereby refuse what God reveals through it. Jesus' earlier teaching about the ear and heart becomes visible in the response of his own country.
 
-16 But blessed are your eyes, for they see, and your ears, for they hear.  
+## Names and meanings
 
-17 Truly I say to you, many prophets and righteous longed to see what you see and did not, to hear what you hear and did not.”  
+| Name or thing | Association | Inward role |
+| --- | --- | --- |
+| Esaias | The LORD saves | Isaiah's words concerning hearing and seeing without understanding. |
+| Seed / soil | Word and reception in the sower | Jesus' explicit map of what happens to the word in the hearer. |
+| Wheat / tares | Children of kingdom / wicked one in the second parable | Distinguish the growing influences and the authority of the final separator. |
+| Mustard / leaven | Small beginning and pervasive growth | The kingdom can develop across the disciple's life from what first appears small. |
+| Treasure / pearl | Hidden value / sought value | Discovery of the kingdom reorders what the disciple values. |
+| Net / angels | Means of gathering / reapers and separators | The appointed separation belongs to God. |
+| Mary, James, Joses, Simon, Judas | Miriam uncertain; James=Jacob; Joses=Joseph; hearing; praise | Named family known to the townspeople; their familiarity contributes to offense. Matthew does not identify separate inward faculties for these siblings. |
 
-18 “Hear then the parable of the sower.  
+## The Savior Test
 
-19 When anyone hears the **word of the Inner Kingdom** and does not understand, the **evil one — the unresolved mind —** snatches away what was sown in the heart. This is the **seed on the hard ground**.  
+> But he that received seed into the good ground is he that heareth the word, and understandeth it; which also beareth fruit, and bringeth forth, some an hundredfold, some sixty, some thirty.
+>
+> Matthew 13:23
 
-20 The **seed on rocky ground** is the one who hears and receives with joy,  
-
-21 yet has no root in himself. He endures for a while, but when trouble or persecution arises, he falls away.  
-
-22 The **seed among thorns** is the one who hears, but the **cares of life and the lure of riches** choke the word, and it bears no fruit.  
-
-23 But the **seed in good soil** is the one who hears and understands. He bears fruit — in one a hundredfold, in another sixty, in another thirty.”  
-
-24 He put another parable before them, saying:  
-“The **Inner Kingdom** is like a man who sowed good seed in his field.  
-
-25 But while his men slept, an enemy came and sowed weeds among the wheat and went away.  
-
-26 When the plants came up and bore grain, the weeds appeared also.  
-
-27 The servants of the master said, ‘Sir, did you not sow good seed? How then are there weeds?’  
-
-28 He said, ‘An enemy has done this.’ The servants asked, ‘Shall we pull them up?’  
-
-29 But he said, ‘No, lest in pulling the weeds you root up the wheat also.  
-
-30 Let both grow together until the harvest; and at harvest time I will say to the reapers, “Gather the weeds first and bind them to burn, but gather the wheat into my barn.”’”  
-
-31 He told them another parable:  
-“The **Inner Kingdom** is like a mustard seed, the smallest of all seeds, yet when it grows it becomes the largest of garden plants, a tree where the birds come and nest in its branches.”  
-
-33 He told them another:  
-“The **Inner Kingdom** is like leaven a woman took and hid in three measures of flour, till all was leavened.”  
-
-34 Jesus said all these things in parables to the crowds; without a parable he said nothing to them.  
-
-35 This fulfilled what was spoken by the prophet:  
-“I will open my mouth in parables;  
-I will speak what has been hidden since the foundation of the world.”  
-
-36 Then he left the crowd and went into the **inner world**. His disciples came and said, “Explain to us the parable of the weeds.”  
-
-37 He answered, “The one who sows the good seed is the **Reborn Human**.  
-
-38 The field is the **outer world**. The good seed are the children of the **Inner Kingdom**. The weeds are the children of the evil one.  
-
-39 The enemy who sowed them is the devil. The harvest is the end of the age, and the reapers are angels.  
-
-40 Just as the weeds are gathered and burned, so it will be at the close of the age.  
-
-41 The **Reborn Human** will send his angels, and they will gather out of his **Inner Kingdom** all causes of sin and lawlessness,  
-
-42 and throw them into the fiery furnace. There will be weeping and gnashing of teeth.  
-
-43 Then the righteous will shine like the sun in the **higher realm** of their **Father**. He who has ears, let him hear.  
-
-44 “The **Inner Kingdom** is like treasure hidden in a field. A man found it, and in his joy he sold all he had and bought that field.  
-
-45 Again, the **Inner Kingdom** is like a merchant seeking fine pearls.  
-
-46 When he found one pearl of great price, he sold all he had and bought it.  
-
-47 Again, the **Inner Kingdom** is like a net cast into the **sea of restless humanity**, gathering fish of every kind.  
-
-48 When it was full, they drew it ashore, sat down, and sorted the good into vessels but threw away the bad.  
-
-49 So it will be at the close of the age. The angels will separate the evil from the righteous  
-
-50 and throw them into the fiery furnace, where there will be weeping and gnashing of teeth.  
-
-51 Jesus said, “Have you understood all this?” They said, “Yes.”  
-
-52 And he said, “Therefore every scribe trained for the **Inner Kingdom** is like a master of a house, bringing out of his treasure what is new and what is old.”  
-
-53 When Jesus had finished these parables, he departed from there.  
-
-54 Coming to his hometown, he taught in their synagogue, so that they were astonished and said, “Where did this man get this wisdom and mighty works?  
-
-55 Is not this the carpenter’s son? Is not his mother called Mary? And his brothers James, Joseph, Simon, and Judas?  
-
-56 And all his sisters with us? Where then did this man get all these things?”  
-
-57 And they took offense at him. But Jesus said, “A prophet is not without honor except in his hometown and in his own house.”  
-
-58 And he did not do many mighty works there because of their unbelief.
+Jesus tells the disciple exactly how the word is received and becomes productive. The understanding he receives is recognizable by its fruit. The rest of the chapter enlarges that discovery through multiple images of growth, value and separation.

@@ -1,120 +1,66 @@
 ---
 book: "Matthew"
 chapter: 8
-title: "Authority Over Sickness, Storms, and Unclean Powers"
+title: "Authority Under the Father"
+version: "2.0"
+updated: "2027-01-02"
+focus:
+  - "Jesus reveals authority over circumstances that have held the disciple in fear and bondage."
+  - "Through faith the disciple can receive that authority."
+  - "He also discovers the attachments that can still cause him to refuse Christ."
+summary: "Jesus cleanses a leper, heals a centurion's servant and many others, stills a storm, and casts devils out of two men in the country of the Gergesenes."
 permalink: /matthew08/
 ---
 
 # MATTHEW 08
 
-## 08 — AUTHORITY OVER SICKNESS, STORMS, AND UNCLEAN POWERS
+## 08 — AUTHORITY UNDER THE FATHER
 
-#Matthew08
+**MSFR:** Jesus reveals authority over circumstances that have held the disciple in fear and bondage. Through faith the disciple can receive that authority. He also discovers the attachments that can still cause him to refuse Christ.
 
-## Chapter 8 Key Notes
-- **Separated One (Leper)** — One cut off, excluded; symbol of sin or separation (*Leviticus 13–14*).  
-- **Outsider of Authority (Centurion)** — Gentile commander, foreign to covenant, yet perceives true authority. Symbol of faith beyond boundaries.  
-- **The Struggling Ones (Israel)** — From Jacob’s renaming; those wrestling with God (*Genesis 32:28*). Here, insiders by name but lacking living faith.  
-- **All Nations (East and West)** — Gathering of people into God’s Reign from beyond Israel (*Isaiah 59:19*).  
-- **Separation (Outer Darkness)** — Being cut off from God’s presence, exclusion from light.  
-- **Oppressive Forces (Demons)** — Destructive impulses, spiritual bondage.  
-- **Unclean Lives (Swine)** — Wasted or destructive existence.  
-- **Chaos of the Mind (Sea)** — Symbol of restlessness, nations, instability (*Isaiah 57:20; Daniel 7:2–3; Revelation 21:1*).  
-- **Turmoil (Storm)** — Fear, chaos, testing of faith.  
-- **Reborn Humanity (Son of Man)** — The phrase spans Scripture:  
-  - In Hebrew (*ben ʾādām*), it means mortal, frail human (Ezekiel).  
-  - In Psalm 8, “man” and “son of man” mark a hinge: frailty yet destined for glory.  
-  - In Daniel 7, “one like a son of man” contrasts with beastly powers and receives everlasting dominion.  
-  - In the Gospels, Jesus applies it to himself: humility, suffering, and glory in one.  
-Thus, in Bible Key, *Son of Man* = **Reborn Humanity** — the pattern of salvation: humanity restored, crowned, and ruling through him.  
+**Natural reading:** Jesus cleanses a leper, heals a centurion's servant and many others, stills a storm, and casts devils out of two men in the country of the Gergesenes.
 
----
+## 8:1–4 | The leper's request
 
-## Matthew 8 (BKV Symbolic-Only Restatement)
+A leper approaches Jesus after he descends the mountain. He believes Jesus can cleanse him if he wills. Jesus touches him, cleanses him and directs him to the priest according to Moses' command (Leviticus 14). The man receives what his own condition and separation had prevented him from securing. Inwardly the disciple can approach Christ with the part of himself he considers unclean, trusting the Savior's willingness and power rather than concealing it.
 
-1. When Jesus came down from the **Elevated State of Mind**, great crowds followed him.  
+## 8:5–13 | Authority understood at a distance
 
-2. A **Separated One** came and knelt before him, saying, “Lord, if you will, you can make me clean.”  
+In Capernaum the centurion asks Jesus concerning his servant. He considers himself unworthy to receive Jesus under his roof, yet recognizes that a word is sufficient. He describes his own position as a man under authority, able to command others because he stands within that order. Jesus marvels at his faith. Many will sit with Abraham, Isaac and Jacob while some children of the kingdom are cast out. The disciple discovers that reception of God's authority depends on faith rather than his outward standing. The centurion recognizes the relation of authority before seeing its result. This is a foundational example for P001.
 
-3. Jesus stretched out his hand and touched him, saying, “I will; be clean.” And immediately he was cleansed.  
+## 8:14–17 | Service restored
 
-4. Jesus said, “Tell no one, but go, show yourself to the priest and offer the gift Moses commanded, as a testimony.”  
+Jesus touches Peter's wife's mother; her fever leaves and she ministers to them. He casts spirits out with his word and heals the sick. Matthew identifies fulfilment of Isaiah 53:4. The disciple receives restoration from Christ so that what had been occupied with its own distress can serve. The account is about actual healing; an inward meaning should never imply that physical illness proves a person's spiritual condition or that healing eliminates the need for care.
 
-5. When he entered Capernaum, an **Outsider of Authority** came to him, appealing,  
+## 8:18–22 | Following at a cost
 
-6. “Lord, my servant lies paralyzed at home, suffering terribly.”  
+One scribe offers to follow anywhere. Jesus tells him the Son of man has nowhere to lay his head. Another wants first to bury his father. Jesus asks him to follow. The disciple can admire the authority he has witnessed but still seek an arrangement in which his former expectations take priority. Jesus discloses the cost of following him before the next demonstration on the sea.
 
-7. Jesus said, “I will come and heal him.”  
+## 8:23–27 | A storm and little faith
 
-8. The **Outsider of Authority** replied, “Lord, I am not worthy to have you under my roof, but only say the word, and my servant will be healed.  
+The disciples follow Jesus into a ship. A tempest arises while he sleeps. They appeal to him in fear; he questions their little faith and rebukes the winds and sea. They marvel at his authority. The disciple may truly be following Jesus and simultaneously feel overwhelmed by what appears outside. The Savior's presence in the boat precedes the cessation of the storm. This gives the disciple grounds to trust him even while the storm is apparent.
 
-9. For I too am under authority, with soldiers beneath me. I say to one, ‘Go,’ and he goes; to another, ‘Come,’ and he comes; and to my servant, ‘Do this,’ and he does it.”  
+## 8:28–34 | A city asks him to leave
 
-10. When Jesus heard this, he marveled and said, “Truly, with no one among **the Struggling Ones** have I found such faith.  
+Jesus encounters two men possessed by devils. The devils recognize him and ask to enter the swine. He permits them; the herd perishes and the city begs Jesus to depart. Notice the contrasting responses: the demons recognize his authority, yet the inhabitants ask him to leave after a loss. The disciple can desire deliverance until he sees what the removal of the old influences may cost him. Jesus' question in 16:26 provides the later measure of profit and loss.
 
-11. Many will come from the **All Nations** and recline at table with **Faith (Abraham)**, **Laughter (Isaac)**, and **Supplanter (Jacob)** in the **Reign of Heaven**,  
+## Names and meanings
 
-12. while the sons of the kingdom will be thrown into **Separation**. There will be weeping and gnashing of teeth.”  
+| Term | Association | Inward role |
+| --- | --- | --- |
+| Moses | Drawn out (Exodus 2:10) | The law concerning cleansing and restoration to the community. |
+| Capernaum | Village of Nahum or consolation | Place where the centurion approaches Jesus. |
+| Abraham / Isaac / Jacob | Multitude / laughter / supplanter | The history of promise received; those from afar can share the kingdom through faith. |
+| Peter | Rock or stone | His household receives Jesus' healing and returns to service. |
+| Esaias | The LORD saves | Isaiah's prophecy of the servant bearing infirmities. |
+| Son of man | Title Jesus uses | The one who exercises authority yet does not secure worldly comfort for himself. |
+| Ship / tempest | Vessel and violent disturbance | The disciple's experience of following Christ while fear still arises. |
+| Gergesenes / swine | KJV place-name; herd of unclean animals in the Mosaic law | The circumstances in which Christ liberates the men while the community prefers its former security. No fixed etymology asserted. |
 
-13. And to the **Outsider of Authority** Jesus said, “Go; let it be done for you as you have believed.” And his servant was healed at that very moment.  
+## The Savior Test
 
-14. When Jesus entered Peter’s house, he saw his mother-in-law lying sick with a fever.  
+> Go thy way; and as thou hast believed, so be it done unto thee.
+>
+> Matthew 8:13
 
-15. He touched her hand, and the fever left her, and she rose and served him.  
-
-16. That evening they brought to him many oppressed by **Oppressive Forces**, and he cast them out with a word and healed all who were sick.  
-
-17. This was to fulfill what was spoken by the prophet Isaiah: “He took our illnesses and bore our diseases.”  
-
-18. When Jesus saw a crowd around him, he gave orders to go to the other side.  
-
-19. A scribe came and said, “Teacher, I will follow you wherever you go.”  
-
-20. Jesus said, “Foxes have holes, and birds of the air have nests, but **Reborn Humanity** has nowhere to lay his head.”  
-
-21. Another disciple said, “Lord, let me first go and bury my father.”  
-
-22. Jesus said, “Follow me, and leave the dead to bury their own dead.”  
-
-23. When he got into the boat, his disciples followed him.  
-
-24. And behold, a great **Turmoil** arose on the **Chaos of the Mind**, so that the boat was being swamped; but he was asleep.  
-
-25. They went and woke him, saying, “Lord, save us! We are perishing.”  
-
-26. He said, “Why are you afraid, O you of little faith?” Then he rose and rebuked the winds and the **Chaos of the Mind**, and there was a great calm.  
-
-27. They marveled, saying, “What sort of man is this, that even winds and the **Chaos of the Mind** obey him?”  
-
-28. When he came to the other side, to the country of the Gadarenes, two men oppressed by **Oppressive Forces** met him, coming out of the tombs, fierce so that no one could pass that way.  
-
-29. They cried out, “What have you to do with us, Son of God? Have you come to torment us before the time?”  
-
-30. A herd of many **Unclean Lives** was feeding at some distance.  
-
-31. The forces begged him, “If you cast us out, send us into the **Unclean Lives**.”  
-
-32. He said, “Go.” So they came out and went into the **Unclean Lives**, and behold, the whole herd rushed down the steep bank into the **Chaos of the Mind** and drowned.  
-
-33. The herdsmen fled, went into the city, and told everything, especially what had happened to those oppressed by the forces.  
-
-34. And behold, all the city came out to meet Jesus, and when they saw him, they begged him to depart from their region.  
-
----
-
-## References (for this chapter)
-- Leviticus 13–14 — Laws of leprosy, cleansing, and exclusion  
-- Genesis 32:28 — Jacob renamed Israel, “One who struggles with God”  
-- Psalm 8:4–6 — “What is man… or son of man… crowned with glory and honor”  
-- Isaiah 59:19 — Nations gathered from east and west  
-- Isaiah 53:4 — “He took our illnesses and bore our diseases” (quoted in v.17)  
-- Daniel 7:13–14 — Reborn Humanity (Son of Man) receiving dominion and glory  
-- Psalm 107:28–30 — God calming storm and waves  
-- Isaiah 57:20 — The wicked like the troubled sea  
-- Daniel 7:2–3 — Nations rising from the sea  
-- Revelation 21:1 — New creation, “there was no more sea”  
-- Isaiah 65:17 — Creation at peace under God’s reign  
-
----
-BKV-Project-GUID: 567a129b-db83-4ca4-af95-493b4d8ed523  
-BKV-Chapter-GUID: 1d2b09fb-94cf-4c6e-9314-44e33f98f12a
+Jesus answers the centurion in accordance with the faith he has expressed. The disciple sees in this encounter an authority grounded in relation to its source, received through faith. That relationship helps him understand the other demonstrations in this chapter.

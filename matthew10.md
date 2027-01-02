@@ -1,154 +1,76 @@
 ---
 book: "Matthew"
 chapter: 10
-title: "The Twelve Commissioned and Sent Among Wolves"
+title: "Freely Ye Have Received"
+version: "2.0"
+updated: "2027-01-02"
+focus:
+  - "Jesus gives the disciple authority to serve those whom God seeks to restore."
+  - "He teaches him to depend on the Father for provision, speech and protection."
+  - "The disciple gives freely what he has received and learns where his allegiance lies."
+summary: "Jesus gives the twelve authority and sends them to the lost sheep of Israel, instructing them in proclamation, provision, persecution, allegiance and reception."
 permalink: /matthew10/
 ---
 
 # MATTHEW 10
 
-## 10 — THE TWELVE COMMISSIONED AND SENT AMONG WOLVES
+## 10 — FREELY YE HAVE RECEIVED
 
-#Matthew10
+**MSFR:** Jesus gives the disciple authority to serve those whom God seeks to restore. He teaches him to depend on the Father for provision, speech and protection. The disciple gives freely what he has received and learns where his allegiance lies.
 
-## Chapter 10 Key Notes
-- **Sent Ones** — Carriers of authority, commissioned to act.  
-- **Hearing (Simon)**, **Rock (Peter)**, **Gift of Yahweh (Matthew)**, **Beloved (David)**, **Supplanter (Jacob/James/Israel)**, etc. — Historical name meanings give symbolic depth.  
-- **Heaven-backed Authority** — Real divine sanction to act.  
-- **Unclean Forces** — Impulses of destruction, separation from God.  
-- **Reign of Heaven** — God’s rule active in human lives.  
-- **Peace** — Wholeness, reconciliation in God’s presence.  
-- **Dust of Feet** — Testimony of rejection, leaving behind defilement.  
-- **Sheep among Wolves** — Innocent humanity sent into hostility.  
-- **Serpents and Doves** — Wisdom joined with purity.  
-- **Assemblies of Exclusion (Synagogues)** — Systems of judgment.  
-- **Spirit of your Father** — God’s living voice within.  
-- **Division in Inner Worlds (Households)** — Conflict when truth confronts allegiance.  
-- **Taking the Cross** — Embracing the way of surrender.  
-- **Losing and Finding Life** — Letting go of self-preservation to discover true life.  
-- **Receiving the Sent = Receiving Christ = Receiving the Father** — Chain of divine presence through the messenger.  
-- **Cut off and Hopeless (Dead)** — Separated from life in God, beyond human hope.  
-- **Those in Need of Healing Spiritually (Sick)** — Brokenness requiring God’s wholeness.  
-- **House = Inner Dwelling** — An individual’s foundation of life and consciousness.  
-- **Household = Inner World** — Collective sphere of allegiance, loyalty, and relational consciousness.  
+**Natural reading:** Jesus gives the twelve authority and sends them to the lost sheep of Israel, instructing them in proclamation, provision, persecution, allegiance and reception.
 
----
+## 10:1–4 | Authority received
 
-## Matthew 10 (BKV Fully Symbolic Restatement)
+Jesus calls his twelve disciples and gives them power against unclean spirits and to heal disease. This follows the prayer for labourers in 9:38. The disciple can recognize that the authority comes from the Savior who sends him. The names of the twelve matter, but Matthew gives no separate inward definition for every apostle. Their relation to Jesus and their actions in Scripture provide the necessary evidence.
 
-1. Jesus called to him his twelve **sent ones**, and gave them **heaven-backed authority** over **unclean forces**, to cast them out and to heal every **disease** and every **affliction**.  
+| Apostle or associated name | Name association | Function or research clue |
+| --- | --- | --- |
+| Simon, called Peter | Hearing / rock | Receives Christ's call and later revelation from the Father; still needs correction (16:17–23). |
+| Andrew | Manly | Leaves the nets with his brother at Christ's call (4:18–20). |
+| James son of Zebedee | Jacob, supplanter | Leaves ship and father; witnesses transfiguration and Gethsemane. |
+| John his brother | The LORD is gracious | Shares these experiences and receives the commission with the twelve. |
+| Zebedee | The LORD has given | Father whose sons leave the ship to follow Jesus (4:21–22). |
+| Philip | Lover of horses | One commissioned by Jesus; compare his request to see the Father in John 14:8–9. |
+| Bartholomew | Son of Tolmai | Receives authority with the twelve; individual inward role open. |
+| Thomas | Twin | Receives commission; compare his later encounter with the risen Jesus (John 20:24–29). |
+| Matthew the publican | Gift of the LORD | Leaves the receipt of custom; learns to give freely. |
+| James son of Alphaeus | Jacob / Alphaeus uncertain | Distinct from Zebedee's son; individual role open. |
+| Lebbaeus, surnamed Thaddaeus | Proposed association with heart or courage; disputed | Receives power and commission; individual inward role open. |
+| Simon the Canaanite | Hearing / title associated with zeal, compare Luke 6:15 | Receives commission; do not infer Canaanite ethnicity from the KJV spelling. |
+| Judas Iscariot | Praise / Iscariot disputed | Receives the commission and later betrays Jesus. The receiving of authority does not settle allegiance. |
 
-2. The names of the twelve **sent ones** are these: first, **Hearing (Simon)**, who is called **Rock (Peter)**, and **Manly (Andrew)** his brother; **Supplanter (James)** son of **Gift of God (Zebedee)**, and **Yahweh is Gracious (John)** his brother;  
+## 10:5–15 | The first mission
 
-3. **Lover of Horses (Philip)** and **Son of Furrows (Bartholomew)**; **Twin (Thomas)** and **Gift of Yahweh (Matthew)** the **debt-collector**; **Supplanter (James)** son of **Change (Alphaeus)**, and **Heart (Thaddaeus)**;  
+Jesus sends the twelve to the lost sheep of the house of Israel before the Gentile or Samaritan cities. He tells them to announce the kingdom at hand and to heal, cleanse, raise the dead and cast out devils. They give freely as they received and depend upon hospitality rather than accumulating supplies for the mission. The disciple first encounters the need to restore what belongs to God's people and has become lost. The final commission in 28:19 broadens the outward scope to all nations. The widening scope also invites the disciple to examine which parts of his own life he has yet to bring under the Father's government. Jesus distinguishes receptive houses from those that refuse the message; the disciple need not force reception.
 
-4. **Hearing (Simon)** the **Burning with Zeal (Zealot)**, and **Praise (Judas)** Iscariot, who betrayed him.  
+## 10:16–23 | Sheep among wolves
 
----
+Jesus calls them sheep among wolves and asks for the wisdom of serpents and harmlessness of doves. They may be delivered before councils and rulers, and the Spirit of their Father will give them speech. Even family ties may become places of opposition. The disciple can discover genuine spiritual direction without acquiring a guarantee of approval or safety. Jesus equips him to exercise discernment and depend on the Father rather than rehearsing a defense of himself. He also tells the disciples to flee persecution from one city to another.
 
-5. Jesus sent out these twelve, instructing them: “Do not go among the **nations** or enter into the towns of the **foreigners (Samaritans)**,  
+## 10:24–33 | Fear and the Father
 
-6. but go rather to the **lost sheep of the Struggling Ones (Israel)**.  
+Jesus reminds them that a disciple is not above his master. If the master of the house is called Beelzebub, his household can expect similar judgment. Jesus teaches them to fear God rather than those who can only kill the body, then reminds them of sparrows and numbered hairs. The disciple's allegiance begins to change when he knows the Father cares for him more deeply than outward circumstances suggest. Confessing Christ before men becomes a natural consequence of the relationship he receives.
 
-7. And proclaim as you go, saying, ‘The **Reign of Heaven** has drawn near.’  
+## 10:34–42 | Loyalties and reception
 
-8. Heal those **in need of healing spiritually**, raise the **cut off and hopeless**, cleanse the **separated ones**, cast out **unclean forces**. Freely you received; freely give.  
+Jesus speaks of a sword that divides relations and of taking up the cross. He calls for love of himself above even the closest natural ties. The disciple may encounter contradictory loyalties within what he has always called his family and life. Jesus speaks of losing life for his sake and finding it. The chapter finishes with the reception of a prophet, righteous man or little one and even a cup of cold water. The smallest sincere reception belongs to the mission as surely as the great demonstrations.
 
-9. Acquire no gold or silver or copper for your belts,  
+## Principal terms
 
-10. no bag for the journey, or two tunics, or sandals, or staff; for the **worker** deserves his food.  
+| Name or symbol | Association | Inward role |
+| --- | --- | --- |
+| Israel | Jacob's new name (Genesis 32:28) | The life called to belong to God; lost aspects require restoration. |
+| Gentiles / Samaritans | Other peoples / inhabitants of Samaria | Outside the initial mission boundary; the risen Jesus later sends disciples to all nations. |
+| Sodom and Gomorrha | Cities judged in Genesis 19 | Evidence of the seriousness of refusing God's messenger. |
+| Sheep / wolves / serpent / dove | Vulnerability, predation, prudence, harmlessness | Jesus' own images distinguish discernment from aggression. |
+| Beelzebub | Name associated with a hostile ruling power (compare 2 Kings 1) | Accusation through which the former religious judgment rejects Christ and his household. |
+| Cross / cup of water | Cost of allegiance / simple provision | Loss of the former life for Christ and reception of the messenger in a tangible act. |
 
-11. Whatever **city** or **village** you enter, find who in it is **worthy**, and stay there until you depart.  
+## The Savior Test
 
-12. As you enter the **inner world**, greet it.  
+> Heal the sick, cleanse the lepers, raise the dead, cast out devils: freely ye have received, freely give.
+>
+> Matthew 10:8
 
-13. If the **inner world** is **worthy**, let your **peace** rest upon it; but if it is not **worthy**, let your **peace** return to you.  
-
-14. And if anyone will not receive you or listen to your words, shake off the **dust of your feet** when you leave that **inner world** or **town**.  
-
-15. Truly, I say to you, it will be more bearable on the day of **judgment** for **Burning (Sodom)** and **Submersion (Gomorrah)** than for that **town**.  
-
----
-
-16. “Behold, I am sending you as **sheep among wolves**; so be wise as **serpents** and innocent as **doves**.  
-
-17. Beware of people, for they will deliver you over to **councils** and flog you in their **assemblies of exclusion (synagogues)**,  
-
-18. and you will be dragged before **governors** and **kings** for my sake, to bear witness before them and the **nations**.  
-
-19. When they deliver you over, do not be anxious about how you are to **speak** or what you are to **say**, for what you are to **say** will be given to you in that hour.  
-
-20. For it is not you who **speak**, but the **Spirit of your Father** speaking through you.  
-
----
-
-21. Brother will deliver brother to **death**, and the father his child, and children will rise against parents and have them put to **death**.  
-
-22. You will be hated by all for my **name’s sake**. But the one who **endures** to the end will be **saved**.  
-
-23. When they persecute you in one **town**, flee to the next, for truly, you will not have gone through all the **towns of the Struggling Ones** before the **Reborn Humanity** comes.  
-
----
-
-24. A **disciple** is not above his **teacher**, nor a **servant** above his **master**.  
-
-25. It is enough for the **disciple** to be like his **teacher**, and the **servant** like his **master**. If they called the **master of the inner world** **Prince of Forces (Beelzebul)**, how much more will they malign those of his **inner world**!  
-
----
-
-26. “So have no fear of them, for nothing is **covered** that will not be **revealed**, or **hidden** that will not be **known**.  
-
-27. What I tell you in the **dark**, say in the **light**, and what you hear **whispered**, proclaim on the **housetops**.  
-
-28. Do not fear those who **kill** the body but cannot **kill** the soul. Rather, fear the one who can destroy both soul and body in **Valley of Burning Refuse (Gehenna)**.  
-
-29. Are not two **sparrows** sold for a penny? And not one of them will fall to the ground apart from your **Father**.  
-
-30. Even the **hairs of your head** are all numbered.  
-
-31. Fear not, therefore; you are of more **value** than many **sparrows**.  
-
----
-
-32. So everyone who **acknowledges** me before others, I also will **acknowledge** before my **Father** who is in **heaven**,  
-
-33. but whoever **denies** me before others, I also will **deny** before my **Father** who is in **heaven**.  
-
----
-
-34. “Do not think that I have come to bring **peace** to the earth. I have not come to bring **peace**, but a **sword**.  
-
-35. For I have come to set a **man** against his **father**, and a **daughter** against her **mother**, and a **daughter-in-law** against her **mother-in-law**.  
-
-36. A person’s **enemies** will be those of his own **inner world**.  
-
----
-
-37. Whoever loves **father** or **mother** more than me is not **worthy** of me; and whoever loves **son** or **daughter** more than me is not **worthy** of me.  
-
-38. Whoever does not take up his **cross (way of surrender)** and follow me is not **worthy** of me.  
-
-39. Whoever finds his **life (self-preservation)** will **lose** it, and whoever **loses** his **life** for my sake will **find** it.  
-
----
-
-40. “Whoever **receives** you **receives** me, and whoever **receives** me **receives** him who sent me.  
-
-41. The one who **receives** a **prophet** because he is a **prophet** will **receive** a **prophet’s reward**, and the one who **receives** a **righteous person** because he is righteous will **receive** a **righteous person’s reward**.  
-
-42. And whoever gives one of these **little ones** even a cup of **cold water** because he is a **disciple**, truly, I say to you, he will by no means **lose** his **reward**.”  
-
----
-
-## References (for this chapter)
-- Genesis 32:28 — Israel as “One who struggles with God”  
-- Daniel 7:13–14 — Reborn Humanity given dominion  
-- Hosea 2:19–20 — God as Bridegroom, source of renewal  
-- Ezekiel 34:5–6 — Sheep scattered without shepherd  
-- Matthew 16:24 — Taking up the cross  
-- 2 Corinthians 5:17 — New Creation  
-- Jeremiah 20:9 — Fire of prophetic witness  
-
----
-BKV-Project-GUID: 567a129b-db83-4ca4-af95-493b4d8ed523  
-BKV-Chapter-GUID: 9e53c2b7-12c8-40c4-8d84-38922a3437f1
+Jesus explicitly connects the works he commissions with receiving freely. The disciple exercises the authority of Christ as one who receives from God and serves. Its exercise belongs with the dependence and allegiance taught throughout the rest of the chapter.

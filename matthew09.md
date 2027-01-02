@@ -1,138 +1,64 @@
 ---
 book: "Matthew"
 chapter: 9
-title: "Forgiveness Spoken, the Harvest Plentiful, and New Wine"
+title: "Forgiveness, New Wine and the Opened Eyes"
+version: "2.0"
+updated: "2027-01-02"
+focus:
+  - "Jesus delivers the disciple from conditions that have kept him bound and unable to serve."
+  - "The disciple learns to receive the new life of Christ and extend the mercy he has received."
+summary: "Jesus forgives and heals a man with palsy, calls Matthew, answers questions about fasting, heals several people and calls for labourers for the harvest."
 permalink: /matthew09/
 ---
 
 # MATTHEW 09
 
-## 09 — FORGIVENESS SPOKEN, THE HARVEST PLENTIFUL, AND NEW WINE
+## 09 — FORGIVENESS, NEW WINE AND THE OPENED EYES
 
-#Matthew09
+**MSFR:** Jesus delivers the disciple from conditions that have kept him bound and unable to serve. The disciple learns to receive the new life of Christ and extend the mercy he has received.
 
-## Chapter 9 Key Notes
-- **Released Debts** — Forgiveness, lifting the weight of sin; paralysis = being bound.  
-- **Religious Separatists** — Teachers clinging to form and status (scribes/Pharisees).  
-- **Dishonoring God** — Claiming divine authority falsely (blasphemy).  
-- **Inner Reasonings of the Heart** — Hidden judgments and motives (thoughts).  
-- **Corrupt Judgment** — Twisted discernment (evil in hearts).  
-- **Reborn Humanity (Son of Man)** — Frailty → restoration → glory; humanity restored in Christ.  
-- **Heaven-backed Authority** — True divine power to act.  
-- **The Source of Joy and Renewal** — Christ as covenant presence, reason for celebration.  
-- **New Creation** — God’s new life, not containable in old forms.  
-- **Restored Daughter** — Death overturned by touch.  
-- **Hem of Garment** — Faith’s contact with Christ’s life draws power.  
-- **Sight Restored** — Inner perception renewed.  
-- **Speech Restored** — Freedom to proclaim God’s works.  
-- **Sheep without a Shepherd** — Lost humanity without guidance.  
-- **Harvest** — Humanity ready for restoration.  
+**Natural reading:** Jesus forgives and heals a man with palsy, calls Matthew, answers questions about fasting, heals several people and calls for labourers for the harvest.
 
----
+## 9:1–8 | Thy sins be forgiven thee
 
-## Matthew 9 (BKV Fully Symbolic Restatement)
+Men bring a man with palsy lying on a bed. Jesus sees their faith, forgives his sins, and, in response to the scribes' accusation, commands him to rise, carry the bed and go home. Jesus explicitly demonstrates the Son of man's authority on earth to forgive sins. The disciple can discover a condition in which he has become dependent upon what supported his immobility. Christ both removes the burden of sin and enables the man to carry what previously carried him. The text does not establish that every illness is caused by personal sin.
 
-1. Crossing over, Jesus came into *his own city*.  
+## 9:9–13 | Matthew called from the receipt of custom
 
-2. They brought to him one **bound and unable to move forward**. Seeing their **faith**, Jesus said, “Take heart, child; your **debts are released**.”  
+Jesus calls Matthew, who rises and follows him. Publicans and sinners come to sit with Jesus and his disciples. When Pharisees object, Jesus describes the physician and sick and directs them to learn Hosea 6:6. The disciple may have grown confident in his spiritual standing while despising the part of himself or another person in need of healing. Jesus comes among those who need him. Matthew's name is associated with the gift of God, a significant contrast to his former occupation; Jesus later instructs the twelve to give freely.
 
-3. Some of the **religious separatists** said within themselves, “This is **dishonoring God**.”  
+## 9:14–17 | New wine
 
-4. Jesus, knowing their **inner reasonings of the heart**, said, “Why do you turn to **corrupt judgment** within yourselves?  
+John's disciples ask why Jesus' followers do not fast. Jesus speaks of the bridegroom whose presence changes the condition of the wedding company; he foretells a time of fasting after the bridegroom is taken. The new patch and new wine require the appropriate material and vessels. The disciple learns to distinguish the preparation of an earlier spiritual condition from life in the presence of Christ. He cannot maintain every former habit of religious judgment and expect it to contain what God now gives him. Both the new wine and the bottles are preserved in Jesus' account.
 
-5. Which is easier—to say, ‘Your **debts are released**, or to say, ‘Rise and walk’?  
+## 9:18–26 | Two intertwined experiences
 
-6. But so that you may know that **Reborn Humanity** has **heaven-backed authority** on earth to forgive—he said to the one bound—‘Rise, take up your **bed**, and go home.’”  
+A ruler asks Jesus to come to his daughter who has died. On the way a woman with a twelve-year issue of blood touches his garment. Jesus tells her that her faith has made her whole. At the ruler's house he puts the mocking crowd out, takes the girl by the hand and raises her. Within the disciple a condition of continuing depletion and a condition that appears beyond life both come to Christ. The woman approaches in faith and the ruler asks for Jesus' presence. Do not derive a numerical system from twelve years here; the text gives the duration and the persistence of the woman's suffering.
 
-7. And he rose and went.  
+## 9:27–34 | Sight and speech
 
-8. The **crowds were filled with awe**, glorifying God who had given such **authority to humanity**.  
+Two blind men address Jesus as son of David. He asks whether they believe he is able, then touches their eyes. A dumb man possessed with a devil is brought to him and speaks after deliverance. The blind men spread his fame despite the warning; the crowd marvels and the Pharisees attribute his work to the prince of devils. The disciple can receive sight and still need to learn obedience. The inward religious judgment that calls God's work devilish becomes a decisive problem in chapter 12.
 
----
+## 9:35–38 | Compassion and harvest
 
-9. Passing on, Jesus saw Matthew (**Gift of Yahweh**) at the **tax booth** and said, “Follow me.” He rose and followed.  
+Jesus teaches, heals and sees scattered multitudes as sheep having no shepherd. He has compassion and asks his disciples to pray to the Lord of the harvest for labourers. The disciple who receives mercy can now participate in what he has received for others. Chapter 10 begins with Jesus giving the twelve authority.
 
-10. As Jesus reclined at table in the **house**, many **debt-collectors** and **sinners** came and sat with him and his **followers**.  
+## Names and meanings
 
-11. When the **religious separatists** saw this, they said, “Why does your **teacher** eat with **debt-collectors** and **sinners**?”  
+| Name or thing | Association | Inward role |
+| --- | --- | --- |
+| Matthew | Gift of the LORD | Leaves the receipt of custom upon receiving Christ's call. |
+| Publicans / Pharisees | Tax collectors / religious party | The need Jesus meets and the judgment that resists his mercy. |
+| John / bridegroom | The LORD is gracious / husband at a wedding | The work of preparation and Christ's presence in a new relationship. |
+| New wine / bottles | Fermenting wine / vessels | The life now received requires a capacity able to receive it. |
+| Daughter / garment | Child / clothing | The ruler seeks restored life for his child, the woman reaches in faith toward Jesus. |
+| David | Beloved; king | The blind recognize Jesus as the promised son of David. |
+| Sheep / shepherd / harvest | Flock and work of gathering | Aspects of life needing Christ's care; labourers are sent by the Lord. |
 
-12. Jesus answered, “It is not the **whole** who need a **physician**, but the **sick**.  
+## The Savior Test
 
-13. Learn what this means: **I desire mercy, not sacrifice.** For I came not to call the **self-righteous**, but those in **need**.”  
+> They that be whole need not a physician, but they that are sick. But go ye and learn what that meaneth, I will have mercy, and not sacrifice: for I am not come to call the righteous, but sinners to repentance.
+>
+> Matthew 9:12–13
 
----
-
-14. Then the **disciples of John (Yahweh is Gracious)** asked, “Why do we and the **religious separatists** fast, but your disciples do not?”  
-
-15. Jesus said, “Can the **guests** mourn while **the Source of Joy and Renewal** is with them? Days will come when the **Source** is taken away, and then they will fast.  
-
-16. No one **sews** a **new piece** onto an **old garment**, for the **tear** grows worse.  
-
-17. Neither is **New Creation** poured into **old skins**. If it is, the skins **burst**, the **life** is spilled, and both are lost. **New Creation** must be placed into **fresh skins**, and then both are preserved.”  
-
----
-
-18. As he was speaking, a **synagogue ruler** knelt before him, saying, “My **daughter** has just died. Come, lay your **hand** on her, and she will **live**.”  
-
-19. Jesus rose and went with him, his **disciples** following.  
-
-20. A **woman** who had suffered twelve years with a **flow of blood** came behind and touched the **Hem of his Garment**,  
-
-21. saying, “If I only **touch**, I will be **made whole**.”  
-
-22. Jesus turned, saw her, and said, “Take heart, **daughter**; your **faith** has made you **whole**.” And instantly she was **healed**.  
-
-23. Coming to the **ruler’s house**, he saw the **mourners** and **musicians**.  
-
-24. He said, “Go away, for the **girl** is not dead but **sleeping**.” And they **laughed**.  
-
-25. But when the **crowd** was sent out, he went in, took her by the **hand**, and she **arose**.  
-
-26. And **news** spread throughout the **land**.  
-
----
-
-27. As Jesus passed on, two **blind men** followed, crying, “Have **mercy** on us, Son of **Beloved (David)**.”  
-
-28. He asked, “Do you believe I am **able** to do this?” They said, “Yes, Lord.”  
-
-29. Then he **touched** their **eyes**: “According to your **faith**, be it to you.”  
-
-30. Their **eyes were opened**. Jesus warned them sternly, “Tell no one.”  
-
-31. But they **spread** his **fame** everywhere.  
-
----
-
-32. As they went, a **mute man** oppressed by an **Oppressive Force** was brought to him.  
-
-33. When the **force** was cast out, the **mute spoke**. The **crowds marveled**, “Never has this been seen in **the Struggling Ones**.”  
-
-34. But the **religious separatists** said, “He casts out **forces** by the **prince of forces**.”  
-
----
-
-35. Jesus went through all the **towns** and **villages**, teaching, proclaiming the good news of the **Reign**, and healing every **disease** and **affliction**.  
-
-36. Seeing the **crowds**, he was moved with **compassion**, for they were like **Sheep without a Shepherd**.  
-
-37. He said to his **followers**, “The **harvest** is abundant, but the **workers** few.  
-
-38. Pray the **Lord of the harvest** to send out **workers** into his **harvest**.”  
-
----
-
-## References (for this chapter)
-- Genesis 32:28 — Israel as “One who struggles with God”  
-- Psalm 8:4–6 — Frailty of man, son of man crowned with glory  
-- Daniel 7:13–14 — One like a son of man receiving dominion  
-- Mark 2:10 — Authority of the Son of Man to forgive sins  
-- Hosea 2:19–20 — God as covenant Bridegroom, source of joy  
-- 2 Corinthians 5:17 — New creation in Christ  
-- Isaiah 35:5–6 — Blind see, mute tongue sings  
-- Ezekiel 34:5–6 — Sheep scattered without shepherd  
-- Matthew 28:19–20 — Commission into the harvest  
-
----
-BKV-Project-GUID: 567a129b-db83-4ca4-af95-493b4d8ed523  
-BKV-Chapter-GUID: 610effd0-74eb-46a0-bfc7-02d3e6f5829f
+Jesus explains why he receives publicans and sinners. He comes as a physician to those who need him and calls them to repentance. His mercy opens a new relationship to God for the disciple whose inward condition had previously left him unable to rise and serve.
