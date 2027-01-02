@@ -14,7 +14,7 @@ permalink: /ecclesiastes01/
 
 ## 01 — THE KING WHO HAD EVERYTHING
 
-**MSFR:** Under the government of his own eye and understanding, the disciple can continually acquire experiences and knowledge and still return to the same hunger; he begins to recognize the need for life from a source beyond what he can acquire.
+**MSFR:** The disciple seeks to satisfy his soul through what he sees, hears and learns. When the same hunger returns, he begins to recognize his need for life from the Father.
 
 The Preacher repeatedly asks what profit (*yithron*, H3504, surplus or gain) a man has from his labour under the sun (1:3). The sun, wind and rivers continue their courses, yet the sea is not filled (1:4–7). In verse 8 the Preacher finds the same condition within the man: his eye is not satisfied with seeing, nor his ear filled with hearing. A disciple may change the things he sees and hears without ever changing the source from which he seeks his life. He can acquire another experience and return to precisely the same hunger.
 

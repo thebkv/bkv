@@ -13,7 +13,7 @@ Before writing or revising BKV chapters:
 7. Validate the KJV quotations, headings, metadata, page URLs, chapter index and ordinary reading. See [validation instructions](_bkv_workflow/savior-test-charter.md#publishing-and-validation).
 8. Do not rewrite unrelated public pages or silently change existing approved interpretations. Preserve history. Publish to the site's branch only when the user has authorized publication; otherwise prepare the changes for review. Joshua 00–24 is authorized for publication and subsequent review on the site.
 
-Avoid em dashes in prose, the words quiet/quietly, abstract agency, meta-commentary about what a text is doing, aphoristic contrasts, fragments, artificial hooks, and jargon. Keep subjects and verbs direct. Use KJV. Use names and meanings as clues, not as automatic substitutions.
+Avoid em dashes in prose, the words quiet/quietly, abstract agency, meta-commentary about what a text is doing, aphoristic contrasts, fragments, artificial hooks, and jargon. Keep subjects and verbs direct. Read the MSFR aloud and divide overloaded sentences at the functional hinge; prefer two complete, direct sentences over one long chain of clauses. Apply the charter's readability check before publishing. Use KJV. Use names and meanings as clues, not as automatic substitutions.
 
 The user has final editorial authority. Record later corrections in the relevant chapter and, when they establish a generalizable rule, in the charter or principles as appropriate.
 

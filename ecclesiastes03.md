@@ -14,7 +14,7 @@ permalink: /ecclesiastes03/
 
 ## 03 — HE HATH MADE EVERY THING BEAUTIFUL IN HIS TIME
 
-**MSFR:** The disciple receives his appointed work and experiences the changes God permits without assuming that he can bring the whole work of God to completion by his own timing or understanding.
+**MSFR:** The disciple learns to receive the work God gives him in its proper season. He cannot determine the timing or completion of the Father's whole work.
 
 In 3:1–8 the Preacher names fourteen pairs of times. Birth and death, planting and plucking up, breaking down and building up, losing and keeping all belong in the account. Within the disciple there may be things he has to relinquish before he can receive, and things that need time to grow before he can gather their fruit. The distinctions matter. A man who treats every time as a time to build may try to preserve what God is removing. The poem describes the contrasting events of life; it does not give the disciple a general permission for every act mentioned.
 

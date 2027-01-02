@@ -14,7 +14,7 @@ permalink: /ecclesiastes11/
 
 ## 11 — THOU KNOWEST NOT HOW
 
-**MSFR:** The disciple can act upon the good he has received from God without first knowing which of his works will prosper; he entrusts their development to God while remaining accountable for his own work.
+**MSFR:** The disciple can sow the good God has given him without knowing which seed will prosper. He entrusts the growth to God and remains responsible for his own work.
 
 At the beginning of the chapter the Preacher counsels casting bread upon the waters, giving a portion to seven and to eight, and sowing despite uncertainty (11:1–4). He could withhold everything until he knows what evil may come or which conditions will ensure a harvest. If he waits for that assurance, he will neither sow nor reap. Bread (*lechem*, H3899) and seed belong to the imagery of nourishment and increase. The precise significance of seven and eight is left open here. The man gives beyond a single recipient in circumstances in which he cannot foresee every result.
 

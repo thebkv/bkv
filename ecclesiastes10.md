@@ -14,7 +14,7 @@ permalink: /ecclesiastes10/
 
 ## 10 — A LITTLE FOLLY
 
-**MSFR:** When the disciple allows a small uncorrected disposition to govern his thoughts, speech or appetite, it can impair the gifts of wisdom he has already received and bring the rest of his household into disorder.
+**MSFR:** The disciple may have received genuine wisdom, yet allow a small resentment or desire to govern his thoughts and actions. In doing so he can bring his whole household into disorder.
 
 Dead flies spoil the savour of the apothecary's ointment (*shemen*, H8081, 10:1; compare 7:1). A thing of little size changes the quality of the whole mixture. The disciple may have received genuine wisdom and yet protect one small resentment, desire or falsehood. The effects appear in the way he speaks and acts. In 10:2–3 the man reveals his heart in his walk. Scripture distinguishes right and left in various contexts; this saying itself assigns the wise and foolish hearts to opposite sides. It does not require us to label every biblical use of left or right with one meaning.
 

@@ -14,7 +14,7 @@ permalink: /ecclesiastes05/
 
 ## 05 — GOD HATH GIVEN HIM POWER TO EAT
 
-**MSFR:** As the disciple comes before the Father to hear Him instead of bargaining with Him, he can begin to receive his portion from God rather than accumulating things which he has no power to use for life.
+**MSFR:** When the disciple comes before the Father to hear Him, he begins to learn how to receive his portion. God gives both the good itself and the power to enjoy it.
 
 The Preacher begins at the house of God (5:1). A man can fill the place of sacrifice with his own activity and still fail to hear. He can speak promises before God which his flesh never fulfils (5:2–6). As the disciple approaches the presence of the Father, he discovers the difference between hearing His words and multiplying his own. The same man who talks continually before God may also be the man who continually tries to increase the goods in his hand.
 

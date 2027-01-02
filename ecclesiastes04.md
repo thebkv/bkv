@@ -14,7 +14,7 @@ permalink: /ecclesiastes04/
 
 ## 04 — THEY HAD NO COMFORTER
 
-**MSFR:** The disciple who labours as a separate self can increase his power and possessions while the vulnerable parts of his kingdom remain without help; he begins to recognize his need for communion and a teachable heart.
+**MSFR:** The disciple can increase his own power and possessions while the vulnerable parts of his kingdom go without help. He needs the Father's comfort and the humility to receive help.
 
 Twice in the opening verse the Preacher tells us that the oppressed had no comforter. Their oppressors have power, and they have tears (4:1). Within the disciple the exercise of power may be quite real while the part of him that suffers receives no comfort. He may even envy another man's work (4:4), treating the good that another receives as a diminution of his own. The inactive fool consumes his own flesh (4:5); the man who fills both hands with striving is also afflicted (4:6). Neither condition brings the man the rest he seeks.
 

@@ -14,7 +14,7 @@ permalink: /ecclesiastes09/
 
 ## 09 — A LITTLE CITY AND A POOR WISE MAN
 
-**MSFR:** The disciple can receive deliverance through wisdom which has little standing in his kingdom, yet return to the rule of outward strength if he disregards the voice through which he was delivered.
+**MSFR:** The disciple can receive deliverance through wisdom which he would otherwise disregard. If he forgets the One who gave it, he may return to trusting his own strength.
 
 The righteous, the wise and their works are in the hand of God (9:1). The Preacher cannot distinguish either love or hatred by all that is before men, because the same event of death comes to them all (9:2–3). He recognizes hope in being joined to the living (9:4), and speaks of the dead having no further portion in things done under the sun (9:6). This is a description of their relation to earthly activity. It need not be made into a denial of the resurrection Jesus reveals (John 11:25–26).
 

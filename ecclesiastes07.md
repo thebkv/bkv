@@ -14,7 +14,7 @@ permalink: /ecclesiastes07/
 
 ## 07 — GOD HATH MADE MAN UPRIGHT
 
-**MSFR:** The disciple begins to recover the wisdom by which he can live in his inheritance when he acknowledges the crookedness of his own judgments and inventions before God and receives correction.
+**MSFR:** The disciple begins to live wisely in his inheritance when he acknowledges how far his own judgments have departed from God's order and receives correction.
 
 A good name is better than precious ointment (*shem*, H8034; *shemen*, H8081, 7:1). Both terms recur together in Song of Solomon 1:3. The Preacher values the character of a man's life above its pleasant outward savour, and the end of a thing above its beginning (7:8). At the house of mourning the living man lays his own end to heart (7:2). He becomes able to hear a wise man's rebuke rather than continually seeking impressions that please him (7:5–6). The disciple who has been living through his senses begins to welcome the correction that he formerly avoided.
 

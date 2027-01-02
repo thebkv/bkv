@@ -14,7 +14,7 @@ permalink: /ecclesiastes06/
 
 ## 06 — THE STRANGER EATETH IT
 
-**MSFR:** The disciple can be presented with every opportunity to partake of the Father's good and yet remain unable to receive it; while his appetite governs him, another disposition can consume the portion entrusted to him.
+**MSFR:** The disciple may receive an abundance of good from God and still have no power to enjoy it. He may allow desires foreign to the Father's kingdom to consume his portion.
 
 The man in 6:2 already has riches, wealth and honour from God. He wants nothing of all that he desires. Yet God has not given him the power (*shalat*, H7980) to eat thereof, and a stranger eats it. Read this immediately after 5:19, where God gives precisely that power. The two experiences cannot be distinguished by counting possessions. Within the disciple there may be an abundance of Scripture, understanding, gifts or opportunities which he has received but from which he is still unable to live. His attention and powers may be serving something foreign to the Father's government. The stranger's exact identity remains open.
 

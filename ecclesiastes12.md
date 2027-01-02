@@ -14,7 +14,7 @@ permalink: /ecclesiastes12/
 
 ## 12 — REMEMBER NOW THY CREATOR
 
-**MSFR:** The disciple learns to live from relationship with the Creator who gave him life while his bodily faculties are still available to him; he receives the words of the one Shepherd and recognizes the Father's claim upon his whole being, including what is hidden.
+**MSFR:** While he still has the strength to serve, the disciple remembers the Creator who gave him life. He learns to hear the one Shepherd and live by His words, even in the hidden parts of his kingdom.
 
 The Preacher begins with 'Remember now thy Creator' (12:1). His earlier investigation followed the eye, ear, mouth and hands as the man sought to acquire life through them. Here he describes a house whose keepers tremble, whose grinders cease and whose windows grow dark (12:2–5). The natural picture is a poetic account of the deterioration of the bodily faculties with age, although there is no explicit identification for every image. The disciple who has looked to those faculties as the source of his life can remember the One who gave them while he can still employ them in His service.
 

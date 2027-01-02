@@ -14,7 +14,7 @@ permalink: /ecclesiastes02/
 
 ## 02 — WHOSE SHALL THOSE THINGS BE?
 
-**MSFR:** When the disciple treats the works of his hands as the source of his life, he remains unable to secure their fruit or its future; God gives him the ability to receive and enjoy his actual portion.
+**MSFR:** The disciple who seeks life in his own works cannot secure their fruit or control who receives it. God gives him the power to enjoy his own portion.
 
 The king deliberately tests his own heart. He withholds nothing that his eyes desire, and his wisdom remains with him (2:1–10). Notice the repetition of 'I made me', 'I builded me', 'I planted me' and 'I gathered me'. The disciple can employ real powers of understanding and construction to enlarge a kingdom that is still centred upon himself. The Preacher experiences actual pleasure in these works (2:10), which he calls his portion (*cheleq*, H2506). When he examines the whole enterprise, however, he finds no enduring profit (*yithron*, H3504) under the sun (2:11).
 

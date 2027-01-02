@@ -48,6 +48,10 @@ Distinguish what Scripture states, what you infer and what remains open. Quote o
 
 Use plain, natural English. Let people act and speak. Show the disciple something specific he can recognize in himself. Avoid giving abstract ideas human intentions, describing what the text is doing, or closing with a slogan. Follow the requested format. For a chapter, place the heading “## The Savior Test” immediately before the confirming quotation and explain the correspondence briefly. Give the reader the discovery and the evidence needed to examine it.
 
+### Readability check before publication
+
+Read the MSFR aloud as if speaking to a disciple who has never read the BKV. Prefer a direct subject and verb, one functional relationship per sentence, and concrete wording. If a sentence contains several dependent clauses or makes the reader hold a long list in mind before reaching the discovery, divide it into two complete sentences. Preserve who acts, what the disciple experiences, and what comes from the Father. Keep the actual functional discovery rather than shortening it into a generic moral or a narrative summary. Apply the same quick check to the inward reading and the Savior Test explanation; avoid sentence-length targets that encourage staccato fragments.
+
 ## Public chapter form
 
 Use the existing Jekyll root-page convention (two-digit file number, the existing permalink, book, integer chapter, title, version, updated, focus and summary). Set `updated: "YYYY-MM-DD"` to the actual date of the current revision on every newly written or revised public page, including chapter 00. Update it with each substantive revision. The focus and summary must describe the actual chapter; never use them to make claims not supported by the natural reading.

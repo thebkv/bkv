@@ -14,7 +14,7 @@ permalink: /ecclesiastes08/
 
 ## 08 — A TIME AND JUDGMENT
 
-**MSFR:** The disciple who sees evil continue without immediate correction can mistake God's patience for permission; he learns to remain under the Father's authority even when he cannot determine the time or manner of judgment.
+**MSFR:** When evil continues without immediate judgment, the disciple may mistake God's patience for permission. He learns to trust the Father's judgment even when he cannot see how or when God will act.
 
 Wisdom changes the man's countenance (8:1), and a wise man's heart discerns time and judgment (8:5). The Preacher begins with the king's commandment and the man's oath to God (8:2–4). He tells the subject not to leave the king's presence hastily. Yet in 8:9 he also sees a man exercising rule over another to his own hurt. The earthly king therefore cannot simply be equated with God in every verse. The disciple needs to distinguish his loyalty to the Father's order from the authority of a disposition that has assumed rule within him.
 
