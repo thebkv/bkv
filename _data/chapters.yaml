@@ -1907,35 +1907,47 @@ sections:
         bkv_title: "Give Her of the Fruit of Her Hands"
         url: /proverbs31/
     - title: Ecclesiastes
-      subtitle: 'The Book of Examination: The Vanity of Earthly Pursuits Apart from
-        God'
+      subtitle: 'From Vanity to the Creator'
       chapters:
+      - chapter: 0
+        bkv_title: "From Vanity to the Creator"
+        url: /ecclesiastes00/
       - chapter: 1
-        bkv_title: The King Who Had Everything
+        bkv_title: "The King Who Had Everything"
         url: /ecclesiastes01/
       - chapter: 2
-        bkv_title: Pleasure, Possessions, and Labor Tested Without Satisfaction
+        bkv_title: "Whose Shall Those Things Be?"
         url: /ecclesiastes02/
       - chapter: 3
-        bkv_title: To Everything There Is a Season and a Time
+        bkv_title: "He Hath Made Every Thing Beautiful in His Time"
+        url: /ecclesiastes03/
       - chapter: 4
-        bkv_title: Oppression, Envy, and the Value of Companionship
+        bkv_title: "They Had No Comforter"
+        url: /ecclesiastes04/
       - chapter: 5
-        bkv_title: Guard Your Steps When Going to the House of God
+        bkv_title: "God Hath Given Him Power to Eat"
+        url: /ecclesiastes05/
       - chapter: 6
-        bkv_title: Wealth Without the Capacity to Enjoy Is Vanity
+        bkv_title: "The Stranger Eateth It"
+        url: /ecclesiastes06/
       - chapter: 7
-        bkv_title: Wisdom for Adversity and the Search for Rectitude
+        bkv_title: "God Hath Made Man Upright"
+        url: /ecclesiastes07/
       - chapter: 8
-        bkv_title: Obeying Authority and the Mystery of Injustice
+        bkv_title: "A Time and Judgment"
+        url: /ecclesiastes08/
       - chapter: 9
-        bkv_title: 'One Event Comes to All: Live Purposefully Today'
+        bkv_title: "A Little City and a Poor Wise Man"
+        url: /ecclesiastes09/
       - chapter: 10
-        bkv_title: A Little Folly Spoils Wisdom’s Reputation
+        bkv_title: "A Little Folly"
+        url: /ecclesiastes10/
       - chapter: 11
-        bkv_title: 'Cast Your Bread Upon the Waters: Action Before the Unknown'
+        bkv_title: "Thou Knowest Not How"
+        url: /ecclesiastes11/
       - chapter: 12
-        bkv_title: Remember Your Creator in the Days of Your Youth
+        bkv_title: "Remember Now Thy Creator"
+        url: /ecclesiastes12/
     - title: Song of Solomon
       subtitle: 'His Desire Is Toward Me'
       chapters:
