@@ -688,3 +688,148 @@ h2[id],
 h3[id] {
     scroll-margin-top: 80px;
 }
+
+
+/* Study hubs and principle reading pages (scoped to avoid changing chapters). */
+.bkv-study-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .35rem .4rem;
+    align-items: center;
+    padding: .55rem 0 .85rem;
+    margin: 0 0 .8rem;
+    border-bottom: 1px solid $border;
+    font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+    font-size: .74rem;
+    line-height: 1.35;
+}
+.bkv-study-nav a {
+    display: inline-block;
+    color: $muted-text;
+    text-decoration: none;
+    border: 1px solid transparent;
+    border-radius: 5px;
+    padding: .4rem .52rem;
+    font-weight: 600;
+}
+.bkv-study-nav a:hover,
+.bkv-study-nav a[aria-current] {
+    color: $blue;
+    background: $surface;
+    border-color: $border;
+}
+.bkv-study-nav a:focus-visible,
+.bkv-directory-card:focus-visible,
+.bkv-reading-toc summary:focus-visible,
+.bkv-reading-links a:focus-visible,
+.bkv-reading-footer a:focus-visible {
+    outline: 2px solid $blue;
+    outline-offset: 3px;
+}
+
+.bkv-directory-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .8rem;
+    margin: 1.3rem 0 1.65rem;
+    align-items: stretch;
+}
+.bkv-directory-single { grid-template-columns: 1fr; }
+.bkv-directory-card,
+.markdown-body a.bkv-directory-card,
+.main-content a.bkv-directory-card {
+    position: relative;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: .32rem;
+    background: $surface;
+    border: 1px solid $border;
+    color: $parchment;
+    border-radius: 8px;
+    padding: .9rem 2.4rem .9rem 1.05rem;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+.bkv-directory-card:hover,
+.markdown-body a.bkv-directory-card:hover,
+.main-content a.bkv-directory-card:hover {
+    border-color: #41516f;
+    background: $surface-hover;
+    text-decoration: none;
+}
+.bkv-card-title {
+    font: 700 clamp(1rem, 1.8vw, 1.22rem)/1.35 "Montserrat", "Helvetica Neue", Arial, sans-serif;
+    color: $blue;
+}
+.bkv-card-id {
+    font: 650 .68rem/1.4 "Montserrat", "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: .045em;
+    color: $muted-text;
+}
+.bkv-card-description {
+    font-size: 1rem;
+    color: $text-soft;
+    line-height: 1.48;
+}
+.bkv-card-arrow {
+    position: absolute;
+    top: .95rem;
+    right: .95rem;
+    font: 600 1rem/1.3 "Montserrat", Arial, sans-serif;
+    color: $blue;
+}
+.bkv-directory-card:hover .bkv-card-title { color: $gold; }
+.bkv-directory-grid .bkv-directory-card.bkv-directory-primary {
+    grid-column: 1 / -1;
+    border-left: 3px solid $gold;
+    background: linear-gradient(100deg, #20273a, $surface 72%) !important;
+}
+.bkv-directory-primary .bkv-card-id { color: $gold; }
+.bkv-directory-primary .bkv-card-title { font-size: clamp(1.15rem, 2vw, 1.4rem); }
+.bkv-reading-toc {
+    margin: 0 0 1.45rem;
+    border: 1px solid $border;
+    background: $surface;
+    border-radius: 7px;
+    padding: .75rem 1rem;
+    font-family: "Montserrat", Arial, sans-serif;
+    font-size: .8rem;
+    line-height: 1.45;
+}
+.bkv-reading-toc summary { color: $gold; font-weight: 700; cursor: pointer; }
+.bkv-reading-links {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: .5rem .9rem;
+    padding: .85rem 0 .25rem;
+}
+.bkv-reading-links a { text-decoration: none; overflow-wrap: anywhere; }
+.bkv-reading-links a:hover { text-decoration: underline; }
+.bkv-reading-footer {
+    display: flex;
+    align-items: flex-start;
+    gap: .65rem 1rem;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    font: 600 .77rem/1.5 "Montserrat", Arial, sans-serif;
+    border-top: 1px solid $border;
+    margin: 2.3rem 0 1rem;
+    padding-top: 1.05rem;
+}
+.bkv-back-top { margin-left: auto; }
+@media(max-width: 620px) {
+    .bkv-directory-grid, .bkv-reading-links { grid-template-columns: 1fr; }
+    .bkv-study-nav { font-size: .7rem; gap: .2rem .15rem; }
+    .bkv-study-nav a { padding: .35rem .4rem; }
+    .bkv-directory-card { padding: .85rem 2.3rem .85rem .9rem; }
+    .bkv-card-description { font-size: .96rem; }
+    .bkv-reading-footer { justify-content: flex-start; }
+    .bkv-back-top { margin-left: 0; }
+}
+@media print {
+    .bkv-study-nav, .bkv-reading-toc, .bkv-reading-footer { display: none; }
+    .bkv-directory-card { background: #fff !important; border-color: #bbb !important; }
+    .bkv-card-title, .bkv-card-description, .bkv-card-id { color: #111; }
+}

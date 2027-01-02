@@ -5,11 +5,13 @@ permalink: /the-twelve/
 updated: "2027-01-01"
 ---
 
+{% include study-nav.html active="research" %}
+
 # THE TWELVE
 
 ## FROM DELIVERANCE TO THE COMING OF THE LORD
 
-The twelve Minor Prophets are traditionally gathered as the Book of the Twelve. Each bears a name which may provide a key to the role of its individual book within the kingdom of the disciple. The names and related Hebrew expressions below have been checked against the KJV and the Strong's entries in the BKV source corpus. The correspondences range from direct wordplay to thematic associations, and must be distinguished accordingly. The study is governed by [P000, P003, P005 and P006]({{ '/principles/' | relative_url }}).
+The twelve Minor Prophets are traditionally gathered as the Book of the Twelve. Each bears a name which may provide a key to the role of its individual book within the kingdom of the disciple. The names and related Hebrew expressions below have been checked against the KJV and the Strong's entries in the BKV source corpus. The correspondences range from direct wordplay to thematic associations, and must be distinguished accordingly. The study is governed by [P000]({{ '/principles/p000/' | relative_url }}), [P003]({{ '/principles/p003/' | relative_url }}), [P005]({{ '/principles/p005/' | relative_url }}) and [P006]({{ '/principles/p006/' | relative_url }}).
 
 | Prophet | Meaning of the name | A scriptural key | Minimum sufficient functional role |
 | --- | --- | --- | --- |
@@ -18,7 +20,7 @@ The twelve Minor Prophets are traditionally gathered as the Book of the Twelve. 
 | [Amos]({{ '/amos00/' | relative_url }}) | Laden; burden-bearer (H5986) | 2:13; 7:10–15 | God Restores Judgment and Righteousness in His Kingdom |
 | [Obadiah]({{ '/obadiah00/' | relative_url }}) | Servant of the LORD (H5662) | 1:3, 21 | The Overthrow of Pride and the Return of the Kingdom to God |
 | [Jonah]({{ '/jonah00/' | relative_url }}) | Dove (H3124) | 4:2, 11; Hosea 7:11; 11:11 | The Disciple Learns the Mercy of the Father |
-| [Micah]({{ '/micah00/' | relative_url }}) | Who is like the LORD? (H4318) | 7:18–19 |  |
+| [Micah]({{ '/micah00/' | relative_url }}) | Who is like the LORD? (H4318) | 7:18–19 | Discovering His Judgment, Forgiveness and Mercy |
 | [Nahum]({{ '/nahum00/' | relative_url }}) | Consolation (H5151) | 1:7, 13–15 | God Ends the Rule of the Oppressor |
 | [Habakkuk]({{ '/habakkuk00/' | relative_url }}) | Embrace, traditional derivation (H2265) | 2:1–4; 3:17–19 | Living by Faith and Rejoicing in God |
 | [Zephaniah]({{ '/zephaniah00/' | relative_url }}) | The LORD has hidden (H6846) | 2:3; 3:12, 17 | He Preserves and Restores the Remnant |
@@ -79,3 +81,6 @@ This threefold division is a research hypothesis, not an established formal divi
 
 Jesus identifies the messenger of Malachi and declares in Matthew 11:13 that all the prophets and the law prophesied until John. The sequence leads naturally to the Gospels. The disciples are invited to receive the One for whom the way has been prepared.
 
+
+
+[Return to BKV Research]({{ '/research/' | relative_url }})

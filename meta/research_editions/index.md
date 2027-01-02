@@ -1,7 +1,10 @@
 ---
 title: "BKV Research Editions"
 permalink: /meta/research-editions/
+updated: "2027-01-01"
 ---
+
+{% include study-nav.html active="reference" %}
 
 # BKV Research Editions
 

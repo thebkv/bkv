@@ -1,7 +1,10 @@
 ---
 title: "Reference Library"
 permalink: /meta/
+updated: "2027-01-01"
 ---
+
+{% include study-nav.html active="reference" %}
 
 # Reference Library
 
@@ -16,7 +19,7 @@ For a truly perfect concordance, see the Bible itself.
 
 ## BKV Research Editions
 
-Original contemporary translations of historical spiritual writings, selected readings, and independent BKV research.
+Original contemporary translations of historical spiritual writings and selected readings. For original BKV investigations, see the [BKV Research directory]({{ '/research/' | relative_url }}).
 
 
 ## RE001 — On Sacred Scripture

@@ -1,0 +1,7 @@
+<nav id="top" class="bkv-study-nav" aria-label="Study navigation">
+  <a href="{{ '/' | relative_url }}"{% if include.active == 'home' %} aria-current="location"{% endif %}>Bible index</a>
+  <a href="{{ '/introduction/' | relative_url }}"{% if include.active == 'introduction' %} aria-current="location"{% endif %}>Introduction</a>
+  <a href="{{ '/principles/' | relative_url }}"{% if include.active == 'principles' %} aria-current="location"{% endif %}>Principles</a>
+  <a href="{{ '/research/' | relative_url }}"{% if include.active == 'research' %} aria-current="location"{% endif %}>Research</a>
+  <a href="{{ '/meta/' | relative_url }}"{% if include.active == 'reference' %} aria-current="location"{% endif %}>Reference</a>
+</nav>

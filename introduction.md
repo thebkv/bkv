@@ -2,7 +2,10 @@
 layout: default
 title: Introduction
 permalink: /introduction/
+updated: "2027-01-01"
 ---
+
+{% include study-nav.html active="introduction" %}
 
 # Introduction
 
@@ -37,4 +40,6 @@ kingdom of God within him.
 ## How We Study
 
 - [Foundational Principles]({{ '/principles/' | relative_url }})
+- [BKV Research]({{ '/research/' | relative_url }})
+- [Bible chapter index]({{ '/' | relative_url }})
 - [Reference Library]({{ '/meta/' | relative_url }})

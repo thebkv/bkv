@@ -4,7 +4,7 @@ This repository is the public Bible Key Vision site. Write for the disciple who 
 
 Before writing or revising BKV chapters:
 
-1. Read [principles.md](principles.md), starting with P000, The Savior Test. Read the [editorial charter](_bkv_workflow/savior-test-charter.md).
+1. Read the [Foundational Principles directory](principles.md), starting with [P000, The Savior Test](principles/p000.md); read the individual principle pages or the [combined reading](principles/full.md) for the full text. Read the [editorial charter](_bkv_workflow/savior-test-charter.md).
 2. Read the book's chapter 00, existing research and existing chapter pages. Preserve discoveries already established in BKV. Distinguish current public pages, historical drafts, working glosses and confirmed findings.
 3. Consult the KJV directly, including the surrounding verses and the relevant teachings or demonstrations of Jesus. Follow the current charter rather than the older VBV template when producing Savior Test chapters.
 4. Begin the interpretation with Jesus and work backward. Establish the natural reading as a checksum, then investigate the functional roles of the decisive details within the disciple. State an inward MSFR, not a narrative summary, and distinguish provisional associations from established findings. Never attach an unrelated quotation simply to meet the format.
@@ -16,3 +16,5 @@ Before writing or revising BKV chapters:
 Avoid em dashes in prose, the words quiet/quietly, abstract agency, meta-commentary about what a text is doing, aphoristic contrasts, fragments, artificial hooks, and jargon. Keep subjects and verbs direct. Use KJV. Use names and meanings as clues, not as automatic substitutions.
 
 The user has final editorial authority. Record later corrections in the relevant chapter and, when they establish a generalizable rule, in the charter or principles as appropriate.
+
+The individual `principles/p00N.md` pages are the canonical editorial principle text. When a principle changes, keep its directory summary and the combined reading at `principles/full.md` in sync, retaining the permanent P-number and the legacy fragment link. Add substantive public studies to `research.md` rather than hiding their only link in a principle.
