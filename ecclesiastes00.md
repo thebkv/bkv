@@ -14,7 +14,7 @@ permalink: /ecclesiastes00/
 
 ## FROM VANITY TO THE CREATOR
 
-**MSFR:** The Father leads the disciple to examine the kingdom he has tried to build for himself under the sun. The disciple discovers that the Creator who gave him life also gives him the wisdom and power to enjoy his inheritance.
+**MSFR:** The Father leads the disciple to examine the kingdom he has attempted to build under the sun through his own understanding and power. He comes to recognize that the life, wisdom, and power to partake of his inheritance come from the Creator who gave him the spirit.
 
 ### The name of the book
 
