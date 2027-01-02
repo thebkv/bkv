@@ -1487,9 +1487,6 @@ We may spend our entire lives studying Scripture and still find ourselves discov
 | P002 | Children as Aspects of the Disciple | Inward identity and biblical symbolism           |
 | P003 | The Name Reveals the Subject        | Names and the essential nature of biblical books |
 
-P003 is now saved in memory for use across conversations. The Markdown file has not yet been updated.
-
-This principle should become a standing step in our **Book 00 research process**, particularly when establishing the spiritual purpose of a book before writing its individual chapters.
 
 ___  
 ## Maintenance
